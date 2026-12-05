@@ -1,0 +1,662 @@
+=== p1
+285
+B.1 Contactors, Relays, Starters Thermal Overload RelaysP-
+Operation environment  
+Ambient temperature
+Atmospheric conditions
+Shock and vibration
+Altitude
+Installation conditions
+Not exceeding 2000m above sea level
+The angle between the installation surface and the vertical surface should not 
+exceed ±5°.
+Operation temperature limits: -35℃ ~+70℃ . Normal operation temperature range: 
+-5℃ ~+40℃ . The 24-hour average temperature should not exceed +35℃ .
+For use beyond the normal operation temperature range, see "Instructions for use 
+in abnormal conditions" in the annex.
+The relative humidity should not exceed 50% at the upper temperature limit of 
++70℃ . A higher relative humidity is allowed at a lower temperature, e.g. 90% at 
++20℃ . Special precautions should be taken against occasional condensation due 
+to humidity variations.
+The anti-shock performance conforms to the allowable acceleration of IEC60068-2-7： 15gn-
+11m；The anti-vibration performance conforms to the allowable acceleration of IEC60068-2-
+6 : 6gn
+Type
+Installation type 
+Pollution degree 
+Compliant standards 
+Certification mark 
+Enclosure protection degree  
+Operation and installation conditions 
+Ⅲ 
+3 
+IEC/EN 60947-4-1, IEC/EN 60947-5-1 
+CE 
+IP20 (NXR-12, 25, 38, 100)  
+Applicable scope
+Structural characteristics
+NXR Series Thermal Overload Relays
+        NXR thermal overload relays (hereinafter abbreviated as thermal relays) are suitable for 
+overload and phase loss protection for uninterrupted or intermittent AC motors with AC 
+frequency of 50 Hz/60 Hz, a voltage up to 690 V , and a current of (0.1-630)A.
+        The thermal relays also provide temperature compensation, action indication, automatic 
+and manual reset, stop, and testing functions. The products are characterized by stable and 
+reliable performance. The thermal relays can be plugged into contactors or installed indepe-
+ndently.
+        Compliant standards: IEC/EN 60947-4-1, IEC/EN 60947-5-1.
+● Three-phase bi-metal sheet type or electronic type (NXR-200, NXR-630)Tripping 
+● With phase loss protection
+● With a device for continuous adjustment of setting current
+● With temperature compensation
+● With action indication
+● With testing mechanism
+● With stop bottom
+● With manual and automatic reset button (NXR-200 and NXR-630 only have manual reset)
+● With one NO contact and one NC contact that are electrically separable
+● Installation method: Plugged into contactor (NXR-12, 25, 38, 100) or installed independently 
+       (NXR-200, 630)
+●  Protection characteristics
+
+=== p2
+286
+NXR  
+Thermal overload  
+relay model  
+7 － 10A  
+Setting current range  
+See the table  
+12  
+Frame current  
+12 
+25 
+38 
+100 
+200 
+630  
+Frame  
+12  
+Setting current 
+0.1-0.16A 
+0.16-0.25A 
+0.25-0.4A 
+0.4-0.63A 
+0.63-1A 
+1-1.6A 
+1.25-2A 
+1.6-2.5A 
+2.5-4A 
+4-6A 
+5.5-8A 
+7-10A 
+9-12A  
+Frame 
+25  
+Setting current 
+0.1-0.16A 
+0.16-0.25A 
+0.25-0.4A 
+0.4-0.63A 
+0.63-1A 
+1-1.6A 
+1.25-2A 
+1.6-2.5A 
+2.5-4A 
+4-6A 
+5.5-8A 
+7-10A 
+9-13A 
+12-18A 
+17-25A
+Type Designation 
+MB mounting base
+MB-4  
+Incorporate with NXR-100 to be an
+independant mounted product  
+MB-2  Incorporate with NXR-25 to be an
+independant mounted product  
+ Type                                                          Application  
+MB-1  
+MB-3  
+Incorporate with NXR-12 to be an
+independant mounted product  
+Incorporate with NXR-38 to be an
+independant mounted product  
+Selection example:
+"NXR-25 7-10A" represents a NXR 3P thermal overload relay with a frame current class of 25 and a setting 
+current range between 7A and 10A.
+Frame  
+                           23-32A
+                           30-38A
+75-225A
+125-400A
+200-630A
+38
+100
+200
+630
+Setting current
+23-32A
+30-40A
+37-50A
+48-65A
+55-70A
+63-80A
+80-93A
+80-100A
+
+=== p3
+287
+B.1 Contactors, Relays, Starters Thermal Overload RelaysP-
+Quick selection and matching table  
+Product appearance  
+NXR-12  
+NXR-25  
+NXR-38  
+NXR-100  
+NXR-200  
+NXR-630  
+Rated current A  
+0.1~0.16 
+0.16~0.25 
+0.25~0.4 
+0.4~0.63 
+0.63~1 
+1~1.6 
+1.25~2 
+1.6~2.5 
+2.5~4 
+4~6 
+5.5~8 
+7~10 
+9~12  
+0.1~0.16 
+0.16~0.25 
+0.25~0.4 
+0.4~0.63 
+0.63~1 
+1~1.6 
+1.25~2 
+1.6~2.5 
+2.5~4 
+4~6 
+5.5~8 
+7~10 
+9~13 
+12~18  
+17~25  
+23~32  
+30~38  
+23~32 
+30~40 
+37~50 
+48~65 
+55~70 
+63~80 
+80~93  
+80~100  
+75~225
+125~400  
+200~630  
+Specification of matching fuse  
+(RT16 recommended) A  
+gG
+2 
+2 
+2 
+2 
+4 
+4 
+6 
+6 
+10 
+16 
+20 
+20 
+25  
+2 
+2 
+2 
+2 
+4 
+4 
+6 
+6 
+10 
+16 
+20 
+20 
+25 
+35  
+50  
+63  
+80   
+63 
+100 
+100 
+100 
+125 
+125 
+160  
+160  
+315  
+800  
+800  
+Model of matching contactor  
+NXC-06M, 09M, 12M  
+NXC-06, 09, 12, 16, 18, 22, 25, 32, 38  
+NXC-25, 32, 38   
+NXC-40, 50, 65, 75, 85, 100  
+NXC-120, 160, 185, 225  
+NXC-265, 330, 400, 500, 630  
+
+=== p4
+288
+min
+Multiples of setting current
+Thermal relay time Vs current characteristics curve (+20℃ )
+s
+Trip characteristics  
+DC-13 220V rated current A  
+AC-15 380V/400V/415V rated current A  
+Conductor  
+cross
+section  
+mm
+2
+Single-core or stranded wire  
+Protection characteristics  
+NXR-12 
+12 
+690 
+8000
+6000 
+Frond IP20 
+Yes 
+Yes 
+Yes 
+Yes 
+Yes 
+Yes 
+Plugged 
+1NO+1NC 
+1.5 
+0.2 
+1~4  
+NXR-25 
+25  
+690  
+8000
+6000 
+Frond IP20 
+Yes 
+Yes 
+Yes 
+Yes 
+Yes 
+Yes 
+Plugged 
+1NO+1NC  
+1.5 
+0.2  
+1~6   
+NXR-38 
+38 
+690 
+8000
+6000 
+Frond IP20 
+Yes 
+Yes 
+Yes 
+Yes 
+Yes 
+Yes 
+Plugged 
+1NO+1NC  
+1.5 
+0.2  
+4~10  
+NXR-100 
+100 
+690 
+8000
+6000 
+Frond IP20 
+Yes 
+Yes 
+Yes 
+Yes 
+Yes 
+Yes 
+Plugged 
+1NO+1NC 
+1.5 
+0.2 
+4~35  
+NXR-200 
+200 
+690 
+8000
+6000 
+- 
+Yes 
+Manual 
+Yes 
+Yes 
+Yes 
+Yes 
+Independent 
+1NO+1NC  
+1.5 
+0.2  
+25~95  
+NXR-630 
+630 
+690 
+8000
+6000 
+- 
+Yes 
+Manual 
+Yes 
+Yes 
+Yes 
+Yes 
+Independent 
+1NO+1NC  
+1.5 
+0.2  
+50~2×185  
+Parameters   
+3-phase
+3-phase
+2-phase
+2-phase
+Cold state
+Hot state
+120
+100
+80
+60
+20
+40
+10
+8
+6
+4
+2
+1
+40
+20
+10
+8
+6
+4
+2
+1
+0.8 11.2 1.5 2 3 4 5 6 7 8 9 10
+                   Item                                                                               Multiples of setting current                                            tripping                                                    Test conditions
+Overload protection
+Phase loss protection
+1                                      1.05                                                                                    Without action in 2 hours                                 Start from cold state 
+2                                      1.2                                                                                      Act within 2 hours                                            Start from hot state (after No. 1)               
+6                                      1.15                                           0                                       Act within 2 hours                                            Start from hot state (after No. 5)               
+4                                      7 .2                                                                                      2s＜ Tp≤10s                                                   Start from cold state
+   Any two phases                          The other phase
+3                                      1.5                                                                                      Act within 2 minutes                                         Start after thermal equilibrium is reached under                                                                                                                                                                                                                         setting current
+ Without action in 2 hours                                 Start from cold state
+1.0                                             0.9
+5
+Main circuit
+Auxiliary 
+circuit
+Wiring screw M3.5                        M4                          M4                           M10                            M8                          M10
+1.2                           1.7                           1.7                           10                              10                           20
+1~2.5                      1~2.5                       1~2.5                       1~2.5                        1~2.5                   1~2.5
+M3.5                       M3.5                         M3.5                        M3.5                            M3.5                      M3.5
+0.8                          0.8                            0.8                            0.8                              1.2                        1.2
+Tightening torque(N·m)
+Single-core or stranded wire
+Wiring screw
+Tightening torque(N·m)
+=== p5
+289
+B.1 Contactors, Relays, Starters Thermal Overload RelaysP-
+Moveable conductive rod  
+Setting current adjustment range  
+Test button  
+Protective cover  
+NO contact wiring position  
+Thermal overload relay model  
+Manual / automatic reset selection switch  
+Stop button  
+NC contact wiring position  
+Main circuit wiring position  
+NXR-12     
+Product front view  
+Dimensions and installation  
+Dimensions and installation  
+
+=== p6
+290
+NXR-25
+NXR-38     
+NXR-100     
+Dimensions and installation  
+Dimensions and installation  
+Dimensions and installation  
+
+=== p7
+291
+-P Thermal Overload RelaysB.1 Contactors, Relays, Starters
+NXR-200   
+NXR-630    
+NXC-06M~12M + NXR-12
+Dimensions and installation  
+Dimensions and installation  
+Dimensions and installation  
+104±0.35
+7+0.5
+ 0
+4× 7+0.5
+ 0
+48±0.3 48±0.3
+128±0.4
+158.6±0.7
+127±0.7
+155±0.7
+5
+55±0.3(630A) 55±0.3(630A)
+30
+6±0.5
+47.7±0.5
+161.3±0.9
+48±0.3(400A) 48±0.3(400A)
+M10
+=== p8
+292
+NXR-25~38+ NXR-25
+NXR-06~22+ NXR-25
+NXR-25~38+ NXR-38
+Dimensions and installation  
+Dimensions and installation  
+Dimensions and installation  
+
+=== p9
+293
+B.1 Contactors, Relays, Starters Thermal Overload RelaysP-
+NXR-12 + MB-1
+NXC-75~100 + NXR-100
+NXC-40~65 + NXR-100
+Dimensions and installation  
+Dimensions and installation  
+Dimensions and installation  
+
+=== p10
+294
+NXR-38+ MB-3
+NXR-25+ MB-2
+NXR-100+ MB-4
+Dimensions and installation  
+Dimensions and installation  
+Dimensions and installation  
+
+=== p11
+295
+B.1 Contactors, Relays, Starters Thermal Overload RelaysP-
+Operation ambient temperature 
+Temperature compensation coefficients for NXR-12, 25, 38, 100  
+Multiple of stable current 
+Multiple of trip current  
+-35℃ 
+1.05 
+1.4  
++70℃ 
+0.9 
+1.2  
+Wiring diagrams 
+NXR-12~100  
+1/L1   3/L2     5/L3  
+96
+96
+98
+98
+95
+95
+97
+97
+2/T1   4/T2    6/T3  
+ NXR-200~630  
+Annex I: Instructions for use in abnormal conditions
+1/L1     3/L2     
+2/T1     4/T2     
+5/L3  
+6/T3  
+● IEC/EN 60947-4-1 standard defines normal operation temperature range for products. Use of products in the normal range will not cause significant 
+    impact on their performance.
+● At an operation temperature higher than +40℃ , the tolerable temperature rise of products needs to be reduced. The rated operation current should 
+    be adjusted to prevent product damage, shortened service life, lower reliability, or impact on action characteristics.At a temperature lower than -5℃ , 
+    impact of changes to the heat dissipation system on the action characteristics of the products should be considered.
+● The temperature compensation coefficients at an ambient temperature higher than +40℃ and lower than -5℃ are given below. The compensation 
+     coefficients corresponding to -35℃ and +70℃ environments are given in the table below. No corrections are required for NXR-200 and NXR-630.
+=== p12
+296
+1.5  
+1.4  
+1.3  
+1.2  
+1.1  
+1.0  
+0.9  
+0.8  
+Setting multiple of the overload current  
+-40            -30            -20          -10             0            10            20            30           40            50            60 70            80
+Ambient temperature ℃  
+NXR-12, 25, 38, 100  
+Temperature compensation curve
+=== p13
+297
+B.1 Contactors, Relays, Starters Thermal Overload RelaysP-
+NXR 25 9~13A
+Frame Size Setting Current ScopeProduct Series
+12
+25
+38
+100
+200
+630
+Frame Size 12:
+  0.1~0.16A
+  0.16~0.25A
+  0.25~0.4A
+  0.4~0.63A
+  0.63~1A
+  1~1.6A
+  1.25~2A
+  1.6~2.5A
+  2.5~4A
+  4~6A
+  5.5~8A
+  7~10A
+  9~12A
+Frame Size 25:
+  0.1~0.16A
+  0.16~0.25A
+  0.25~0.4A
+  0.4~0.63A
+  0.63~1A
+  1~1.6A
+  1.25~2A
+  1.6~2.5A
+  2.5~4A
+  4~6A
+  5.5~8A
+  7~10A
+  9~13A
+  12~18A
+  17~25A
+Frame Size 38:
+  23~32A
+  30~38A
+Frame Size 93:
+  23~32A
+  30~40A
+  37~50A
+  48~65A
+  55~70A
+  63~80A
+  80~93A
+  80~100A
+Frame Size 200: 
+75-225A 
+Frame Size 630: 
+125-400A 
+200-630A
+=== p14
+298
+-PThermal Overload Relays B.1 Contactors, Relays, Starters
+Frame Size Setting Current Model Description Code
+12A 0.1-0.16A NXR-12 0.1-0.16A 837092
+12A 0.16-0.25A NXR-12 0.16-0.25A 837093
+12A 0.25-0.4A NXR-12 0.25-0.4A 837094
+12A 0.4-0.63A NXR-12 0.4-0.63A 837095
+12A 0.63-1A NXR-12 0.63-1A 837096
+12A 1-1.6A NXR-12 1-1.6A 837097
+12A 1.25-2A NXR-12 1.25-2A 837098
+12A 1.6-2.5A NXR-12 1.6-2.5A 837099
+12A 2.5-4A NXR-12 2.5-4A 837100
+12A 4-6A NXR-12 4-6A 837101
+12A 5.5-8A NXR-12 5.5-8A 837102
+12A 7-10A NXR-12 7-10A 837103
+12A 9-12A NXR-12 9-12A 837104
+25A 0.1-0.16A NXR-25 0.1-0.16A 837105
+25A 0.16-0.25A NXR-25 0.16-0.25A 837106
+25A 0.25-0.4A NXR-25 0.25-0.4A 837107
+25A 0.4-0.63A NXR-25 0.4-0.63A 837108
+25A 0.63-1A NXR-25 0.63-1A 837109
+25A 1-1.6A NXR-25 1-1.6A 837110
+25A 1.25-2A NXR-25 1.25-2A 837111
+25A 1.6-2.5A NXR-25 1.6-2.5A 837112
+25A 2.5-4A NXR-25 2.5-4A 837113
+25A 4-6A NXR-25 4-6A 837114
+25A 5.5-8A NXR-25 5.5-8A 837115
+25A 7-10A NXR-25 7-10A 837116
+25A 9-13A NXR-25 9-13A 837117
+25A 12-18A NXR-25 12-18A 837118
+25A 17-25A NXR-25 17-25A 837119
+38A 23A-32A NXR-38 23A-32A 837120
+38A 30A-38A NXR-38 30A-38A 837121
+100A 23A-32A NXR-100 23A-32A 837122
+100A 30A-40A NXR-100 30A-40A 837123
+100A 37A-50A NXR-100 37A-50A 837124
+100A 48A-65A NXR-100 48A-65A 837125
+100A 55A-70A NXR-100 55A-70A 837126
+100A 63A-80A NXR-100 63A-80A 837127
+100A 80A-93A NXR-100 80A-93A 837128
+100A 80A-100A NXR-100 80A-100A 837129
+200A 75-225A 837039
+630A 125-400A
+ NXR-200 75A-225A 
+NXR-630 125A-400A 837041
+630A 200-630A NXR-630 200A-630A 837042
+NXR Relay 12~630A

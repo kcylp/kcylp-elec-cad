@@ -1,0 +1,4 @@
+# kcylp-elec-cad: optional, only for maintaining the part-number catalog (extracting from vendor PDFs)
+# keep this file ASCII-only: older pip reads it with the system code page (GBK on Chinese Windows)
+pymupdf>=1.23
+pypdf>=4.0

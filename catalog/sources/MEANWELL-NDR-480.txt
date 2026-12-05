@@ -1,0 +1,259 @@
+=== p1
+File Name:NDR-480-SPEC   2026-11-30
+■ 
+
+
+
+
+
+℃℃
+
+
+
+
+■ 
+‧
+‧
+‧
+
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+■  ■ 
+480W Single Output Industrial DIN RAIL NDR-480  seri es
+
+
+
+
+Bauar
+Sicherheit
+egel gema
+t gepruft
+od
+be
+www.
+ID 2000000000
+tuv.com
+wac g
+o s
+
+ BS EN/EN62368-1 IEC62368-1TPTC004
+https://www.meanwell.com/serviceGTIN.aspx
+■ 
+THOMAS SAMUEL
+THOMAS SAMUEL
+IS13252
+(except 48V)
+User’s Manual
+Scan or Click
+=== p2
+File Name:NDR-480-SPEC   2026-11-30
+SPECIFICATION 
+480W Single Output Industrial DIN RAIL NDR-480  seri es
+MODEL
+DC VOLTAGE
+RATED CURRENT
+CURRENT RANGE
+RATED POWER
+OUTPUT VOLTAGE ADJ. RANGE
+LINE REGULATION
+LOAD REGULATION
+SETUP, RISE TIME
+HOLD UP TIME (Typ.)
+VOLTAGE RANGE          Note.4
+FREQUENCY RANGE
+EFFICIENCY (Typ.)         INPUT
+INRUSH CURRENT (Typ.)
+LEAKAGE CURRENT
+OVER TEMPERATURE
+SAFETY STANDARDS
+WORKING TEMP.          
+WORKING HUMIDITY
+STORAGE TEMP., HUMIDITY
+TEMP. COEFFICIENT
+VIBRATION
+MTBF
+DIMENSIONOTHERS
+NOTE
+PACKING
+OVERLOAD
+OVER VOLTAGE
+AC CURRENT (Typ.)
+1500ms, 100ms/230VAC          3000ms, 100ms/115VAC at full load
+16ms/230VAC          16ms/115VAC at full load
+90 ~ 264VAC          127 ~ 370VDC
+47 ~ 63Hz
+4.8A/115VAC          2.4A/230VAC
+29 ~ 33V
+92.5%
+56 ~ 65V
+92.5%
+20A/115VAC          35A/230VAC
+<2mA / 240VAC
+Protection type : Shut down o/p voltage, re-power on to recover 
+Shut down o/p voltage, recovers automatically after temperature goes down
+Ul508  TUV BS EN/EN62368-1   ,  approved, , EAC TP TC 004 ,BSMI CNS15598-1  IS13252(Part1)/IEC60950-1(except for 48V) ;
+(meet  EN60204-1)BS EN/
+Compliance to BS EN/EN550 2 (CISPR 2),BS EN/EN61204-3 Class B,BS EN/3 3 EN61000-3-2,-3,EAC TP TC 020,CNS15936 Class B
+Compliance to EN61000-4-2,3,4,5,6,8,11, EN55035, EN61000-6-2 ( EN50082-2), EN61204-3, BS EN/ BS EN/ BS EN/ BS EN/ BS EN/
+heavy industry level,    EAC TP TC 020
+-20 ~ +70℃ (Refer to "Derating Curve")
+20 ~ 95% RH non-condensing
+-40 ~ +85℃, 10 ~ 95% RH
+±0.03%/℃ (0 ~ 50℃)
+Component:10 ~ 500Hz, 2G 10min./1cycle, 60min. each along X, Y, Z axes; Mounting: Compliance to IEC60068-2-6
+85.5*125.2*128.5mm (W*H*D)
+1.5Kg; 8pcs/13Kg/0.9CUFT
+NDR-480-24 NDR-480-48
+24V 48V
+20A 10A
+0 ~ 20A 0 ~ 10A
+480W 480W
+150mVp-p 150mVp-p
+24 ~ 28V 48 ~ 55V
+±1.0% ±1.0%
+±0.5% ±0.5%
+±1.0% ±1.0%
+WITHSTAND VOLTAGE
+ISOLATION RESISTANCE
+I/P-O/P:3KVAC     I/P-FG:2KVAC     O/P-FG:0.5KVAC
+I/P-O/P, I/P-FG, O/P-FG:>100M Ohms / 500VDC / 25℃/ 70% RH
+ENVIRONMENT
+SAFETY &
+EMC
+(Note 4)
+PROTECTION
+RIPPLE & NOISE (max.)  Note.2
+VOLTAGE TOLERANCE  Note.3
+℃
+  μF μF
+
+
+
+
+
+For guidance on how to perform these EMC tests, please refer to “EMI testing of component power supplies.”
+      (as available on https://www.meanwell.com//Upload/PDF/EMI_statement_en.pdf )
+ ℃℃
+
+https://www.meanwell.com/serviceDisclaimer.aspx※：
+EMC IMMUNITY
+EMC EMISSION
+105 ~ 130% rated output power
+Protection type : Constant current limiting, unit will shut down after 3 sec., re-power on to recover
+POWER FACTOR (Typ.) PF>0.98/115VAC, PF>0.94/230VAC at full load 
+1041.6K hrs min.      Telcordia SR-332 (Bellcore) ; 146.8K hrs min.      MIL-HDBK-217F (25℃)
+=== p3
+File Name:NDR-480-SPEC   2026-11-30
+AMBIENT TEMPERATURE (℃)
+LOAD (%)
+-20 0 10 20 30 40 50 60 70
+20
+40
+50
+60
+80
+100
+(VERTICAL)
+INPUT VOLTAGE (V) 60Hz
+90 100 125 135 145 155 165 175 180 200 230 264
+100
+90
+80
+70
+60
+50
+40
+LOAD (%)LOAD (%)
+DETECTION
+PWM CIRCUIT
+O.L.P.UVP
+O.T.P.
+EMI FILTER
+RECTIFIERS
+POWER
+SWITCHING
+FILTER
+&
+RECTIFIERS +V
+-VI/P
+FG
+CONTROL
+O.V.P.
+&
+O.C.P.
+PFC
+PFC
+CIRCUIT
+CONTROL
+PFC fosc : 85KHz
+PWM fosc : 65KHz
+480W Single Output Industrial DIN RAIL NDR-480  seri es
+Derating Curve Output derating VS input voltage
+Block Diagram
+=== p4
+File Name:NDR-480-SPEC   2026-11-30
+Mechanical SpecificationMechanical Specification
+Installation Instruction
+ADMISSIBLE DIN-RAIL:TS35/7.5 OR TS35/15
+(For reference only. Not included with unit.)
+Back View
+Case No.984D  
+Terminal Pin No.  Assignment (TB1)
+Terminal Pin No.  Assignment (TB2)
+Pin No.
+Pin No.
+1
+2
+1,2
+3,4
+3
+Assignment
+Assignment
+FG
+AC/L or DC +
+AC/N or DC -
+DC OUTPUT +V
+DC OUTPUT-V
+Side ViewSide View Front View
+Top View
+Bottom View
+85.5
+1 2 3 4
+1 2 3
+TB2
+TB1
+125.2
+480W Single Output Industrial DIN RAIL NDR-480  seri es
+This series fits DIN rail TS35/7.5 or TS35/15. 
+For installation details, please refer to the Instruction manual. 
+35
+36
+128.5
+(Unit: mm , tolerance ± 1mm)
+DC OK
+
++V ADJ
+=== p5
+File Name:NDR-480-SPEC   2026-11-30
+480W Single Output Industrial DIN RAIL NDR-480  seri es
+Installation Manual
+Please refer to : http://www.meanwell.com/manual.html
+Unit : mm
+Q’TY/Box
+(PCS)
+Total Q’TY/
+Carton(PCS)
+One Carton
+G.W. Standard  Packing One Box
+G.W.
+CARTON
+Packing
+1 1.5Kg 8 13Kg
+L  x W  x H356 260 318

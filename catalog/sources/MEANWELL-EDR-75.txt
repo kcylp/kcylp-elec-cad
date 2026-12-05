@@ -1,0 +1,254 @@
+=== p1
+File Name:EDR-75-SPEC   2026-03-31
+■ 
+
+
+
+
+
+℃℃
+
+
+
+
+‧
+‧
+
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+75W Single Output Industrial DIN RAIL EDR-75  seri es
+
+
+
+
+■ 
+■  ■ 
+Bauar
+Sicherheit
+egel gema
+t gepruft
+od
+be
+www.
+ID 2000000000
+tuv.com
+wac g
+o s
+
+ TPTC004 BS EN/EN62368-1 IEC62368-1
+https://www.meanwell.com/serviceGTIN.aspx
+■ 
+User’s Manual
+Click Me
+=== p2
+File Name:EDR-75-SPEC   2026-03-31
+OUTPUT
+INPUT
+PROTECTION
+SPECIFICATION 
+75W Single Output Industrial DIN RAIL EDR-75  seri es
+MODEL
+DC VOLTAGE
+RATED CURRENT
+CURRENT RANGE
+RATED POWER
+VOLTAGE ADJ. RANGE
+LINE REGULATION
+LOAD REGULATION
+SETUP, RISE TIME
+HOLD UP TIME (Typ.)
+VOLTAGE RANGE            Note.6
+FREQUENCY RANGE
+EFFICIENCY (Typ.)         
+INRUSH CURRENT (Typ.)
+LEAKAGE CURRENT
+OVER TEMPERATURE
+WORKING TEMP.          
+WORKING HUMIDITY
+STORAGE TEMP., HUMIDITY
+NOTE
+OVERLOAD
+OVER VOLTAGE
+AC CURRENT (Typ.)
+1200ms, 60ms/230VAC          2000ms, 60ms/115VAC at full load
+60ms/230VAC          12ms/115VAC at full load
+90 ~ 264VAC          127 ~ 370VDC     [DC input operation possible by connecting AC/L(+), AC/N(-)]
+47 ~ 63Hz
+85.5%
+1.45A/115VAC          0.9A/230VAC
+29 ~ 33V
+87.5%
+56 ~ 65V
+88.5%
+20A/115VAC          35A/230VAC
+<1mA / 240VAC
+14 ~ 17V
+Protection type : Shut down o/p voltage, re-power on to recover 
+Shut down o/p voltage, re-power on to recover 
+Ul508, TUV BS EN/EN62368-1, , BSMI CNS15598-1 approved;(meet  BS EN/EN60204-1)EAC TP TC 004
+Compliance to BS EN/EN55032 (CISPR32) Class A, BS EN/EN61000-3-2,-3,    CNS15936 Class AEAC TP TC 020,  
+Compliance to EN61000-4-2,3,4,5,6,8,11, EN55035, EN61000-6-2 ( EN50082-2), BS EN/ BS EN/ BS EN/ BS EN/
+heavy industry level,    EAC TP TC 020
+-20 ~ +60℃ (Refer to "Derating Curve")
+20 ~ 95% RH non-condensing
+-40 ~ +85℃, 10 ~ 95% RH
+±0.03%/℃ (0 ~ 50℃)
+Component:10 ~ 500Hz, 2G 10min./1cycle, 60min. each along X, Y, Z axes; Mounting: Compliance to IEC60068-2-6
+32*125.2*102mm (W*H*D)
+0.51Kg; 28pcs/15.3Kg/1.22CUFT
+EDR-75-24 EDR-75-48
+24V 48V
+3.2A 1.6A
+0 ~ 3.2A 0 ~ 1.6A
+76.8W 76.8W
+120mVp-p 150mVp-p
+24 ~ 28V 48 ~ 55V
+±1.0% ±1.0%
+±0.5% ±0.5%
+±1.0% ±1.0%
+EDR-75-12
+12V
+6.3A
+0 ~ 6.3A
+75.6W
+80mVp-p
+12 ~ 14V
+±2.0%
+±0.5%
+±1.0%
+I/P-O/P:3KVAC     I/P-FG:2KVAC     O/P-FG:0.5KVAC
+I/P-O/P, I/P-FG, O/P-FG:>100M Ohms / 500VDC / 25℃/ 70% RH
+ENVIRONMENT
+RIPPLE & NOISE (max.)   Note.2
+VOLTAGE TOLERANCE    Note.3
+1. All parameters NOT specially mentioned are measured at 230VAC input, rated load and 25℃ of ambient temperature.
+2. Ripple & noise are measured at 20MHz of bandwidth by using a 12" twisted pair-wire terminated with a 0.1μ  & 47μ  parallel capacitor.F F 
+3. Tolerance : includes set up tolerance, line regulation and load regulation.
+4. The power supply is considered a component which will be installed into a final equipment. The final equipment must be re-confirmed that it
+    still meets EMC directives.(as available on https://www.meanwell.com//Upload/PDF/EMI_statement_en.pdf )
+5. Installation clearances : 40mm on top, 20mm on the bottom, 5mm on the left and right side are recommended when loaded permanently with
+    full power. In case the adjacent device is a heat source, 15mm clearance is recommended.
+6. Derating may be needed under low input voltage. Please check the derating curve for more details.
+7. The ambient temperature derating of 3.5℃/1000m with fanless models and of 5℃/1000m with fan models for operating altitude higher than  
+    2000m(6500ft).
+※ Product Liability Disclaimer For detailed information, please refer to https://www.meanwell.com/serviceDisclaimer.aspx：
+105 ~ 130% rated output power
+Protection type : Constant current limiting, recovers automatically after fault condition is removed
+TEMP. COEFFICIENT
+SAFETY STANDARDS
+VIBRATION
+MTBF
+DIMENSIONOTHERS
+PACKING
+WITHSTAND VOLTAGE
+ISOLATION RESISTANCE
+SAFETY &
+EMC
+(Note 4)
+EMC IMMUNITY
+EMC EMISSION
+2777.2K hrs min.      Telcordia SR-332 (Bellcore) ; 506.6K hrs min.      MIL-HDBK-217F (25℃)
+=== p3
+File Name:EDR-75-SPEC   2026-03-31
+INPUT VOLTAGE (V) 60Hz
+90 100 125 135 145 155 165 175 180 200 230 264
+100
+90
+80
+70
+60
+50
+40
+LOAD (%)
+175
+LOAD (%)
+AMBIENT TEMPERATURE (℃)
+LOAD (%)
+-20 0-10 10 20 30 40 45 50 60 70
+20
+40
+50
+60
+80
+100
+12V,24V,48V(115VAC)
+12V(230VAC)
+24V,48V(230VAC)
+115VAC
+230VAC
+(VERTICAL)
+fosc : 85KHz
+DETECTION
+PWM CIRCUIT
+O.L.P.
+O.T.P.
+EMI FILTER
+RECTIFIERS
+POWER
+SWITCHING
+FILTER
+&
+RECTIFIERS +V
+-VI/P
+FG
+CONTROL
+O.V.P.
+&
+O.C.P.
+75W Single Output Industrial DIN RAIL EDR-75  seri es
+Derating Curve Static Characteristics
+Block Diagram
+=== p4
+File Name:EDR-75-SPEC   2026-03-31
+75W Single Output Industrial DIN RAIL EDR-75  seri es
+Mechanical Specification
+Installation Instruction
+Case No.221           
+ADMISSIBLE DIN rail:TS35/7.5 OR TS35/15
+(For reference only. Not included with unit.)
+102
+35
+32
+2 3 41
+TB1
+2 31
+TB2
+125.2
+DC OK
++V ADJ.
+Back View
+Terminal Pin No.  Assignment (TB1)
+Terminal Pin No.  Assignment (TB2)
+Pin No.
+Pin No.
+1
+2
+1,2
+3,4
+3
+Assignment
+Assignment
+FG
+AC/L or DC +
+AC/N or DC -
+DC OUTPUT -V
+DC OUTPUT+V
+Side ViewSide View Front View
+Top View
+Bottom View
+(48V only)
+(12V,24V only)
+This series fits DIN rail TS35/7.5 or TS35/15. 
+For installation details, please refer to the Instruction manual. 
+Installation Manual
+Please refer to : http://www.meanwell.com/manual.html
+35
+(Unit: mm , tolerance ± 1mm)

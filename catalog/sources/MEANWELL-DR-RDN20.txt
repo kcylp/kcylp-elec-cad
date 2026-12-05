@@ -1,0 +1,168 @@
+=== p1
+SPECIFICATION
+MODEL
+MTBF
+DIMENSION
+NOTE
+PACKING
+℃
+  
+     
+(as available on http://www.meanwell.com)
+℃℃
+※： https://www.meanwell.com/serviceDisclaimer.aspx
+File Name:DR-RDN20-SPEC   2022-02-28
+20A Power Supply Redundancy Module DR-RDN20
+■
+OUTPUT
+INPUT
+OTHERS
+ENVIRONMENT
+DR-RDN20
+REVERSE VOLTAGE (max.)
+OUTPUT CURRENT (max.)
+VOLTAGE DROP
+LED INDICATORS
+INPUT VOLTAGE RANGE
+NUMBER OF INPUTS
+INPUT CURRENT (max.)
+INPUT VOLTAGE ALARM
+WORKING TEMP.
+WORKING HUMIDITY
+STORAGE TEMP., HUMIDITY
+VIBRATION
+RELAY CONTACT RATING (max.)
+30V
+20A
+0.6V
+Two green LEDs indicating each input is "OK or fail"
+21 ~ 28V
+Two 
+20A per input
+When input is > 20V(±5%) or < 30V(±5%) relay contacts
+30VDC, 1A 
+-40 ~ +70℃
+20 ~ 90% RH non condensing
+-40 ~ +85℃, 10 ~  95% RH
+10 ~ 500Hz, 2G 10min./1cycle, period for 60min. each along X, Y, Z axes ; Mouning: Compliance to IEC60068-2-6
+FUNCTION
+55.5*125.2*100mm (W*H*D)
+0.5Kg; 20pcs/11Kg/1.49CUFT
+‧
+‧
+‧
+
+‧
+‧
+WITHSTAND VOLTAGE
+ISOLATION RESISTANCE Terminal-Chassis :>100M Ohms / 500VDC / 25℃/ 70% RH
+Terminal-Chassis :0.5KVAC, Relay Contacts-Terminal :0.5KVACSAFETY &
+EMC
+(Note 2) Compliance to EN55032 (CISPR32) Class B, EN61000-3-2,-3,    EAC TP TC 020
+Compliance to EN61000-4-2,3,4,5,6,8,11, heavy industry level,    EAC TP TC 020
+PSU
+PSU PSU
+PSU PSU PSUPSU PSU PSU PSU
+Load
+Load
+Load
+Vout
+DR-RDN20
+DR-RDN20 DR-RDN20
+DR-RDN20 DR-RDN20 DR-RDN20
+Vout Vout Vout
+Vout Vout
+Vin A
+Vin A Vin A
+Vin A Vin AVin B
+Vin B Vin B
+Vin B
+..............
+Vin B
+1. 1+1 Redundancy
+Using 1 more PSU as the redundant unit
+3. Single Use: Connecting only one PSU to one DR-RDN20 to reduce the stress of the diodes and hence increase the reliability
+2. 1+N Redundancy: Using more PSUs as the redundant units to increase the reliability
+Typical Application Notes
+EMC IMMUNITY
+EMC EMISSION
+SAFETY STANDARDS UL508, AS/NZS 62368.1,  approvedEAC TP TC 004
+AS/NZS62368-1 TPTC004 UL508
+User’s Manual
+
+■ 
+2315.6K hrs min.      Telcordia SR-332 (Bellcore) ; 996.9K hrs min.      MIL-HDBK-217F (25℃)
+=== p2
+Case No.923C      Unit:mmMechanical Specification
+DR-RDN20
+Block Diagram
+B
+Vout+
+Vin/Vout-
+Vin B+
+Vin A+
+RELAY
+A
+RELAY
++
+Alarm B
+B2
+A2
+B1
+A1
++
+Alarm A
+AMBIENT TEMPERATURE (℃)
+LOAD (%)
+-40 0 10 20 30 45 50 60 70
+20
+40
+60
+80
+100
+(VERTICAL)
+Terminal Pin No.  Assignment (TB1)
+Terminal Pin No.  Assignment (TB2)
+Pin No.
+Pin No.
+3
+4
+Assignment
+Assignment
+Vout+
+Vout-
+Alarm B1
+Alarm B2
+Alarm A1
+Alarm A2
+Vin B+
+Vin A+
+Vin-
+ADMISSIBLE DIN-RAIL:TS35/7.5 OR TS35/15
+35
+55.5
+1
+2
+3
+4
+5
+6
+TB1
+1
+2
+3
+4
+TB2
+LED
+125.2
+100
+1
+2
+2
+1
+6
+5
+3,4
+Derating Curve
+20A Power Supply Redundancy Module
+File Name:DR-RDN20-SPEC   2022-02-28

@@ -1,0 +1,244 @@
+=== p1
+File Name:SDR-75-SPEC   2025-06-09
+SPECIFICATION
+MODEL
+DC VOLTAGE
+RATED CURRENT
+CURRENT RANGE
+RATED POWER
+PEAK CURRENT
+PEAK POWER  Note.6
+OUTPUT
+VOLTAGE ADJ. RANGE
+LINE REGULATION
+LOAD REGULATION
+SETUP, RISE TIME
+HOLD UP TIME (Typ.)
+VOLTAGE RANGE          Note.7
+FREQUENCY RANGE
+EFFICIENCY (Typ.)         INPUT
+INRUSH CURRENT (Typ.)
+LEAKAGE CURRENT
+OVER TEMPERATURE
+SAFETY STANDARDS
+WORKING TEMP.          
+WORKING HUMIDITY
+STORAGE TEMP., HUMIDITY
+TEMP. COEFFICIENT
+VIBRATION
+MTBF
+DIMENSIONOTHERS
+NOTE
+PACKING
+OVERLOAD
+OVER VOLTAGE
+AC CURRENT (Typ.)
+1500ms, 60ms/230VAC          3000ms, 60ms/115VAC at full load
+80ms/230VAC          20ms/115VAC at full load
+88 ~ 264VAC          124 ~ 370VDC   [DC input operation possible by connecting AC/L(+),AC/N(-)]   
+47 ~ 63Hz
+88.5%
+1.4A/115VAC          0.85A/230VAC
+29 ~ 33V
+89%
+56 ~ 65V
+90%
+30A/115VAC          50A/230VAC
+<1mA / 240VAC
+Normally w  more than 3  and then shut down o/p voltage, re-powr on to recoverorks within 110 ~ 150% rated output power for seconds
+14 ~ 17V
+150 ~ 170% rated power, constant current limiting with auto-recovery within 3 seconds, and then shut down o/p voltage after 3 seconds, re-powr on to recover
+Protection type : Shut down o/p voltage, re-power on to recover 
+100℃±10℃ (RTH2) detect on main of power transistor
+Protection type : Shut down o/p voltage,  after temperature goes down re-powr on to recover
+UL508, TUV BS EN/EN62368-1, AS/NZS 62368.1,  approved, design refer to GLEAC TP TC 004
+Compliance to BS EN/EN55032 (CISPR32). BS EN/EN61204-3 Class B, BS EN/EN61000-3-2,-3,    EAC TP TC 020
+Compliance to EN61000-4-2,3,4,5,6,8,11, EN55035, EN61000-6-2 ( EN50082-2), BS EN/ BS EN/ BS EN/ BS EN/
+BS EN/    EN61204-3, heavy industry level, , SEMI F47 approvedEAC TP TC 020
+-30 ~ +70℃ (Refer to "Derating Curve")
+20 ~ 95% RH non-condensing
+-40 ~ +85℃, 10 ~ 95% RH
+±0.03%/℃ (0 ~ 60℃)
+Component:10 ~ 500Hz, 2G 10min./1cycle, 60min. each along X, Y, Z axes; Mounting: Compliance to IEC60068-2-6
+32*125.2*102mm (W*H*D)
+0.51Kg; 28pcs/15.3Kg/1.23CUFT
+SDR-75-24 SDR-75-48
+24V 48V
+3.2A 1.6A
+0 ~ 3.2A 0 ~ 1.6A
+76.8W 76.8W
+4.69A 2.34A
+100mVp-p 120mVp-p
+24 ~ 28V 48 ~ 55V
+±1.0% ±1.0%
+±0.5% ±0.5%
+±1.0% ±1.0%
+SDR-75-12
+12V
+6.3A
+0 ~ 6.3A
+75.6W
+9.375A
+112.5W (3 sec.)
+100mVp-p
+12 ~ 14V
+±1.0%
+±0.5%
+±1.0%
+■
+SDR-75 series
+WITHSTAND VOLTAGE
+ISOLATION RESISTANCE
+I/P-O/P:3KVAC     I/P-FG:2KVAC     O/P-FG:0.5KVAC
+I/P-O/P, I/P-FG, O/P-FG:>100M Ohms / 500VDC / 25℃/ 70% RH
+ENVIRONMENT
+SAFETY &
+EMC
+(Note 4)
+PROTECTION
+RIPPLE & NOISE (max.)  Note.2
+VOLTAGE TOLERANCE  Note.3
+℃
+  μF μF
+
+
+(as available on https://www.meanwell.com//Upload/PDF/EMI_statement_en.pdf )
+
+
+
+
+    ℃ ℃
+※：https://www.meanwell.com/serviceDisclaimer.aspx
+75W Single Output Industrial DIN RAIL with Power Supply
+
+
+
+
+
+
+
+
+
+
+EMC IMMUNITY
+EMC EMISSION
+;(meet  BS EN/EN60204-1)
+PQSEMI F47
+Bauar
+Sicherheit
+egel gema
+t gepruft
+od
+be
+www.
+ID 2000000000
+tuv.com
+wac g
+o s
+BS EN/EN62368-1 IEC62368-1TPTC004AS/NZS62368-1 UL508
+User’s Manual
+https://www.meanwell.com/serviceGTIN.aspx
+■ 
+2670.8K hrs min.      Telcordia SR-332 (Bellcore) ; 479.8K hrs min.      MIL-HDBK-217F (25℃)
+=== p2
+File Name:SDR-75-SPEC   2025-06-09
+Mechanical Specification
+Block Diagram
+Case No. 221A
+DETECTION
+PWM & PFC CIRCUIT
+O.L.P.
+EMI FILTER
+RECTIFIERS
+POWER
+SWITCHING
+FILTER
+&
+RECTIFIERS +V
+-VI/P
+FG
+CONTROL
+O.V.P.
+&
+O.C.P.
+O.T.P.
+Terminal Pin No.  Assignment (TB1)
+Terminal Pin No.  Assignment (TB2)
+Pin No.
+Pin No.
+1
+2
+1,2
+3,4
+3
+Assignment
+Assignment
+FG
+AC/L OR DC(+) 
+AC/N OR DC(-)
+DC OUTPUT -V
+DC OUTPUT+V
+ADMISSIBLE DIN-RAIL:TS35/7.5 OR TS35/15
+35
+fosc : 85KHz
+SDR-75 series75W Single Output Industrial DIN RAIL with Power Supply
+2
+3
+4
+1
+TB12
+3
+1
+TB2
+125.2
+DC OK
++V ADJ.
+102
+32
+(Unit: mm , tolerance ± 1mm)
+=== p3
+File Name:SDR-75-SPEC   2025-06-09
+-30 -25 0
+Continuous
+For 3 sec. (typ.)
+10 20 30 40 50 55 60 70
+60
+75
+100
+125
+150
+(VERTICAL)
+12V
+12V
+Others
+Others
+230VAC
+Input only
+SDR-75 series75W Single Output Industrial DIN RAIL with Power Supply
+INPUT VOLTAGE (V) 60Hz
+LOAD (%)
+AMBIENT TEMPERATURE (℃)
+LOAD (%)
+100
+40
+88 110
+50
+60
+70
+80
+155135 230 264
+90
+100
+Output derating VS input voltageDerating Curve
+112.5W
+( 1 ) ( 2 )
+75W
+100 sec. 3 sec.
+112.5W
+37.5W
+15 sec. 3 sec.
+Peak Loading
+75W
+100 sec. 3 sec.
+37.5W
+15 sec. 3 sec.

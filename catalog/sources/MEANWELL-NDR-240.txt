@@ -1,0 +1,265 @@
+=== p1
+File Name:NDR-240-SPEC   2026-11-30
+■ 
+
+
+
+
+
+℃℃
+
+
+
+
+■ 
+‧
+‧
+‧
+
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+■  ■ 
+240W Single Output Industrial DIN RAIL NDR-240  seri es
+
+
+
+
+Bauar
+Sicherheit
+egel gema
+t gepruft
+od
+be
+www.
+ID 2000000000
+tuv.com
+wac g
+o s
+
+ IEC62368-1TPTC004 BS EN/EN62368-1
+https://www.meanwell.com/serviceGTIN.aspx
+■ 
+K60950-1
+(for 48V only)
+THOMAS SAMUEL
+THOMAS SAMUEL
+(NOTE 8)
+IS13252
+User’s Manual
+Scan or Click
+=== p2
+File Name:NDR-240-SPEC   2026-11-30
+SPECIFICATION 
+240W Single Output Industrial DIN RAIL NDR-240  seri es
+MODEL
+DC VOLTAGE
+RATED CURRENT
+CURRENT RANGE
+RATED POWER
+OUTPUT VOLTAGE ADJ. RANGE
+LINE REGULATION
+LOAD REGULATION
+SETUP, RISE TIME
+HOLD UP TIME (Typ.)
+VOLTAGE RANGE           Note.4
+FREQUENCY RANGE
+EFFICIENCY (Typ.)         INPUT
+INRUSH CURRENT (Typ.)
+LEAKAGE CURRENT
+OVER TEMPERATURE
+SAFETY STANDARDS
+WORKING TEMP.          
+WORKING HUMIDITY
+STORAGE TEMP., HUMIDITY
+TEMP. COEFFICIENT
+VIBRATION
+MTBF
+DIMENSIONOTHERS
+NOTE
+PACKING
+OVERLOAD
+OVER VOLTAGE
+AC CURRENT (Typ.)
+1500ms, 100ms/230VAC          3000ms, 100ms/115VAC at full load
+28ms/230VAC          22ms/115VAC at full load
+90 ~ 264VAC          127 ~ 370VDC
+47 ~ 63Hz
+2.5A/115VAC          1.3A/230VAC
+29 ~ 33V
+88.5%
+56 ~ 65V
+90%
+20A/115VAC          35A/230VAC
+<1mA / 240VAC
+Protection type : Shut down o/p voltage, re-power on to recover 
+Shut down o/p voltage, recovers automatically after temperature goes down
+UL508, TUV BS EN/EN62368-1, , BSMI CNS14336-1, BIS IS13252(Part1): 2010/IEC 60950-1:2005(NOTE 8) , EAC TP TC 004
+KC K60950-1(for 48V only)approved;
+Compliance to BS EN/EN55032 (CISPR32), BS EN/EN61204-3 Class B, BS EN/EN61000-3-2,-3,    EAC TP TC 020, CNS13438,
+KSC 9832(for 48V only)
+Compliance to EN61000-4-2,3,4,5,6,8,11, EN55035, EN61000-6-2 ( EN50082-2), BS EN/ BS EN/ BS EN/ BS EN/
+BS EN/    (for 48V only)EN61204-3, heavy industry level, EAC TP TC 020,KSC 9835
+-20 ~ +70℃ (Refer to "Derating Curve")
+20 ~ 95% RH non-condensing
+-40 ~ +85℃, 10 ~ 95% RH
+±0.03%/℃ (0 ~ 50℃)
+Component:10 ~ 500Hz, 2G 10min./1cycle, 60min. each along X, Y, Z axes; Mounting: Compliance to IEC60068-2-6
+63*125.2*113.5mm (W*H*D)
+1Kg; 12pcs/13Kg/1.22CUFT
+NDR-240-24 NDR-240-48
+24V 48V
+10A 5A
+0 ~ 10A 0 ~ 5A
+240W 240W
+150mVp-p 150mVp-p
+24 ~ 28V 48 ~ 55V
+±1.0% ±1.0%
+±0.5% ±0.5%
+±1.0% ±1.0%
+WITHSTAND VOLTAGE
+ISOLATION RESISTANCE
+I/P-O/P:3KVAC     I/P-FG:2KVAC     O/P-FG:0.5KVAC
+I/P-O/P, I/P-FG, O/P-FG:>100M Ohms / 500VDC / 25℃/ 70% RH
+ENVIRONMENT
+SAFETY &
+EMC
+(Note 4)
+PROTECTION
+RIPPLE & NOISE (max.)  Note.2
+VOLTAGE TOLERANCE  Note.3
+℃
+  μF μF
+
+
+
+
+
+
+(as available on https://www.meanwell.com//Upload/PDF/EMI_statement_en.pdf )
+    ℃ ℃
+
+
+※：https://www.meanwell.com/serviceDisclaimer.aspx
+EMC IMMUNITY
+EMC EMISSION
+105 ~ 130% rated output power
+Protection type : Constant current limiting, recovers automatically after fault condition is removed
+POWER FACTOR (Typ.) PF>0.98/115VAC, PF>0.95/230VAC at full load 
+(meet  BS EN/EN60204-1)
+1645.2K hrs min.      Telcordia SR-332 (Bellcore) ; 230.2K hrs min.      MIL-HDBK-217F (25℃)
+=== p3
+File Name:NDR-240-SPEC   2026-11-30
+AMBIENT TEMPERATURE (℃)
+LOAD (%)
+-20 0 10 20 30 40 50 60 70
+20
+40
+50
+60
+80
+100
+(VERTICAL)
+INPUT VOLTAGE (V) 60Hz
+90 100 125 135 145 155 165 175 180 200 230 264
+100
+90
+80
+70
+60
+50
+40
+LOAD (%)
+175
+LOAD (%)
+DETECTION
+PWM & PFC CIRCUIT
+O.L.P.
+O.T.P.
+EMI FILTER
+RECTIFIERS
+POWER
+SWITCHING
+FILTER
+&
+RECTIFIERS +V
+-VI/P
+FG
+CONTROL
+O.V.P.
+&
+O.C.P.
+PFC
+CIRCUIT
+fosc : 70KHz
+240W Single Output Industrial DIN RAIL NDR-240  seri es
+Derating Curve Output derating VS input voltage
+Block Diagram
+=== p4
+File Name:NDR-240-SPEC   2026-11-30
+Mechanical SpecificationMechanical Specification
+Installation Instruction
+ADMISSIBLE DIN-RAIL:TS35/7.5 OR TS35/15
+(For reference only. Not included with unit.)
+Back View
+Case No.979C   
+Terminal Pin No.  Assignment (TB1)
+Terminal Pin No.  Assignment (TB2)
+Pin No.
+Pin No.
+1
+2
+1,2
+3,4
+3
+Assignment
+Assignment
+FG
+AC/L or DC +
+AC/N or DC -
+DC OUTPUT -V
+DC OUTPUT+V
+Side ViewSide View Front View
+Top View
+Bottom View
+36
+113.5
+125.2
+63
+2 3 4
+TB2
+1
+TB1
+1 2 3
+240W Single Output Industrial DIN RAIL NDR-240  seri es
+This series fits DIN rail TS35/7.5 or TS35/15. 
+For installation details, please refer to the Instruction manual. 
+35
+(Unit: mm , tolerance ± 1mm)
+DC OK
++V ADJ
+
+=== p5
+File Name:NDR-240-SPEC   2026-11-30
+240W Single Output Industrial DIN RAIL NDR-240  seri es
+Installation Manual
+Please refer to : http://www.meanwell.com/manual.html
+Packing
+Q’TY/Box
+(PCS)
+1 2.32Kg 4 10.3Kg
+Total Q’TY/
+Carton(PCS)
+One Carton
+G.W. Standard  Packing One Box
+G.W.
+Unit : mm
+CARTON
+L  x W3  x H445 40 204

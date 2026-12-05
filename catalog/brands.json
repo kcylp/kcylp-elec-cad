@@ -1,0 +1,940 @@
+{
+ "updated": "2026-12-05",
+ "note": "status: verified=型号已在库且可自动出BOM；partial=部分系列已核验；pending=待抓取/待核验（不会自动选用）；browser_required=官网防护需人工浏览器核验。",
+ "brands": [
+  {
+   "id": "CHINT",
+   "name": "正泰",
+   "maker": "浙江正泰电器股份有限公司",
+   "tier": 1,
+   "status": "verified",
+   "series": [
+    {
+     "name": "NXB-63 小型断路器",
+     "type": "MCB",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "NXBLE-63 剩余电流断路器",
+     "type": "RCBO",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "NXB-125 小型断路器",
+     "type": "MCB",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "NXM 塑壳断路器",
+     "type": "MCCB",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "NXZMN 双电源自动转换开关",
+     "type": "ATS",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "NXC 交流接触器",
+     "type": "CONTACTOR",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "NXR 热过载继电器",
+     "type": "THERMAL",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "NS2 电动机保护断路器",
+     "type": "MPCB",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "NXJ 中间继电器",
+     "type": "RELAY",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "NH40 隔离开关",
+     "type": "ISOLATOR",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "RT28 熔断器",
+     "type": "FUSE",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "NXU-II 浪涌保护器",
+     "type": "SPD",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "NP8/ND16 按钮指示灯",
+     "type": "HMI-PART",
+     "status": "pending",
+     "note": "型号码位规则待补"
+    },
+    {
+     "name": "DZ47s/小型断路器(德力西同款对照)",
+     "type": "MCB",
+     "status": "n/a",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "DELIXI",
+   "name": "德力西",
+   "maker": "德力西电气有限公司",
+   "tier": 1,
+   "status": "verified",
+   "series": [
+    {
+     "name": "CDM3S 塑壳断路器",
+     "type": "MCCB",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "CJX2s 交流接触器",
+     "type": "CONTACTOR",
+     "status": "pending",
+     "note": "需官网原件核对"
+    },
+    {
+     "name": "DZ47s 小型断路器",
+     "type": "MCB",
+     "status": "pending",
+     "note": "官网WAF"
+    },
+    {
+     "name": "CDW1 万能式断路器",
+     "type": "ACB",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "JRS1Ds 热继电器",
+     "type": "THERMAL",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "CDRA 软起动器",
+     "type": "SOFTSTARTER",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "SIEMENS",
+   "name": "西门子",
+   "maker": "西门子(中国)有限公司",
+   "tier": 1,
+   "status": "partial",
+   "series": [
+    {
+     "name": "S7-1200 G2 CPU/SM/SB/CM/CP",
+     "type": "PLC",
+     "status": "verified",
+     "note": "S7-1200 G2 系统手册逐页"
+    },
+    {
+     "name": "S7-1500 / ET 200 / S7-1200 G1（TST 选型表）",
+     "type": "PLC",
+     "status": "verified",
+     "note": "1086 条"
+    },
+    {
+     "name": "S7-200 SMART",
+     "type": "PLC",
+     "status": "verified",
+     "note": "46 条"
+    },
+    {
+     "name": "SITOP 电源",
+     "type": "PSU",
+     "status": "verified",
+     "note": "157 条"
+    },
+    {
+     "name": "SCALANCE 工业交换机",
+     "type": "SWITCH",
+     "status": "verified",
+     "note": "204 条"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "INOVANCE",
+   "name": "汇川",
+   "maker": "深圳市汇川技术股份有限公司",
+   "tier": 1,
+   "status": "partial",
+   "series": [
+    {
+     "name": "AM400/AM600 中型 PLC",
+     "type": "PLC",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "AM320/AM521/AM522",
+     "type": "PLC",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "Easy 系列",
+     "type": "PLC",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "H5U",
+     "type": "PLC",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "GL10/GL20/GR10/GE20 扩展模块",
+     "type": "PLC_IO",
+     "status": "verified",
+     "note": "官方物料编码 0144xxxx/0148xxxx"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "HUCEEN",
+   "name": "汇辰",
+   "maker": "深圳市汇辰自动化技术有限公司",
+   "tier": 1,
+   "status": "partial",
+   "series": [
+    {
+     "name": "H7-1200 CPU/模块",
+     "type": "PLC",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "E7/E5/E3 200SMART",
+     "type": "PLC",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "H7-300 模块",
+     "type": "PLC",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "Hpanel HMI",
+     "type": "HMI",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "HBox 物联网关",
+     "type": "GATEWAY",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": "官网产品目录PDF为图片版，需逐页目读录入"
+  },
+  {
+   "id": "ODOT",
+   "name": "零点",
+   "maker": "四川零点自动化系统有限公司",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "C系列 分布式IO",
+     "type": "IO",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "D系列 冗余IO + DU03L",
+     "type": "IO",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "CL系列 高性价比IO",
+     "type": "IO",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "BN系列 一体式IO",
+     "type": "IO",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PALOCN",
+   "name": "帕罗肯",
+   "maker": "帕罗肯科技",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "MINI 信号隔离器",
+     "type": "ISOLATOR",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "无源隔离器",
+     "type": "ISOLATOR",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "热电偶/热电阻隔离器",
+     "type": "ISOLATOR",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "配电隔离器",
+     "type": "ISOLATOR",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "频率/脉冲隔离器",
+     "type": "ISOLATOR",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": "官网不可达，需浏览器核验"
+  },
+  {
+   "id": "KYLAND",
+   "name": "东土",
+   "maker": "北京东土科技股份有限公司",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "KIEN 系列工业交换机",
+     "type": "SWITCH",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "Opal 系列",
+     "type": "SWITCH",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "SICOM 系列",
+     "type": "SWITCH",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "工业防火墙/网关",
+     "type": "GATEWAY",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "SIEMENS-SCALANCE",
+   "name": "西门子交换机",
+   "maker": "西门子(中国)有限公司",
+   "tier": 1,
+   "status": "verified",
+   "series": [
+    {
+     "name": "SCALANCE XB/X/XC/XP",
+     "type": "SWITCH",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "MOXA",
+   "name": "MOXA",
+   "maker": "摩莎科技",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "EDS 系列工业交换机",
+     "type": "SWITCH",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "ioLogik 远程IO",
+     "type": "IO",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "NPort 串口服务器",
+     "type": "GATEWAY",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": "官网403，需浏览器核验"
+  },
+  {
+   "id": "PHOENIX",
+   "name": "菲尼克斯",
+   "maker": "菲尼克斯电气(中国)",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "UK/UT 端子",
+     "type": "TERMINAL",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "QUINT 开关电源",
+     "type": "PSU",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "MINI MCR 信号隔离器",
+     "type": "ISOLATOR",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "PLC-RSC 继电器",
+     "type": "RELAY",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": "官网403，需浏览器核验"
+  },
+  {
+   "id": "FUJI",
+   "name": "富士",
+   "maker": "富士电机(中国)",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "HH5 小型继电器",
+     "type": "RELAY",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "SC 交流接触器",
+     "type": "CONTACTOR",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "BW 塑壳断路器",
+     "type": "MCCB",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "G1 变频器",
+     "type": "VFD",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "IDEC",
+   "name": "和泉",
+   "maker": "和泉电气(IDEC)",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "HW 系列按钮",
+     "type": "BUTTON",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "AV 指示灯",
+     "type": "LAMP",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "RJ 继电器",
+     "type": "RELAY",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "HS5 安全开关",
+     "type": "SAFETY",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "MCGS",
+   "name": "昆仑通态",
+   "maker": "北京昆仑通态自动化软件科技有限公司",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "TPC 10寸/15寸触摸屏",
+     "type": "HMI",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "MCGS Pro 组态",
+     "type": "SOFTWARE",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": "官网DNS不可达，需浏览器核验"
+  },
+  {
+   "id": "ROCKWELL",
+   "name": "AB(罗克韦尔)",
+   "maker": "罗克韦尔自动化",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "CompactLogix 5380",
+     "type": "PLC",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "ControlLogix",
+     "type": "PLC",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "1734 Point I/O",
+     "type": "IO",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "Micro800",
+     "type": "PLC",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": "官网403，需浏览器核验"
+  },
+  {
+   "id": "MITSUBISHI",
+   "name": "三菱",
+   "maker": "三菱电机(中国)",
+   "tier": 1,
+   "status": "partial",
+   "series": [
+    {
+     "name": "iQ-F (FX5)",
+     "type": "PLC",
+     "status": "verified",
+     "note": "样本 Products List"
+    },
+    {
+     "name": "iQ-R",
+     "type": "PLC",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "Q 系列",
+     "type": "PLC",
+     "status": "verified",
+     "note": ""
+    },
+    {
+     "name": "L 系列",
+     "type": "PLC",
+     "status": "verified",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "SANTAK",
+   "name": "山特",
+   "maker": "山特电子(深圳)",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "Castle 1-3kVA UPS",
+     "type": "UPS",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "C6K/C10K 在线式",
+     "type": "UPS",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "EAST",
+   "name": "易事特",
+   "maker": "易事特集团",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "EA 系列 UPS",
+     "type": "UPS",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "EPS 应急电源",
+     "type": "EPS",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "AST",
+   "name": "AST 供电",
+   "maker": "AST",
+   "tier": 2,
+   "status": "pending",
+   "series": [
+    {
+     "name": "AST 电源/供电单元",
+     "type": "PSU",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": "品牌全称待确认"
+  },
+  {
+   "id": "XINXING",
+   "name": "新星开关电源",
+   "maker": "新星电源",
+   "tier": 2,
+   "status": "pending",
+   "series": [
+    {
+     "name": "导轨式开关电源",
+     "type": "PSU",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "MEANWELL",
+   "name": "明纬",
+   "maker": "明纬企业",
+   "tier": 1,
+   "status": "partial",
+   "series": [
+    {
+     "name": "HDR/MDR/EDR/NDR/SDR 导轨电源",
+     "type": "PSU",
+     "status": "verified",
+     "note": "62 条，逐份规格书"
+    },
+    {
+     "name": "DR-RDN20 冗余模块 / DRC 带充电电源",
+     "type": "PSU",
+     "status": "pending",
+     "note": "规格书已存档，未入库"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "DELTA",
+   "name": "台达",
+   "maker": "台达电子",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "DVP/AS PLC",
+     "type": "PLC",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "VFD-M/MS300 变频器",
+     "type": "VFD",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "DOP HMI",
+     "type": "HMI",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "OMRON",
+   "name": "欧姆龙",
+   "maker": "欧姆龙(中国)",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "MY/G2R 继电器",
+     "type": "RELAY",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "E2E 接近开关",
+     "type": "SENSOR",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "CP 系列PLC",
+     "type": "PLC",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "SCHNEIDER",
+   "name": "施耐德",
+   "maker": "施耐德电气(中国)",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "iC65 小型断路器",
+     "type": "MCB",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "NSX 塑壳",
+     "type": "MCCB",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "LC1D 接触器",
+     "type": "CONTACTOR",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "ATV 变频器",
+     "type": "VFD",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ABB",
+   "name": "ABB",
+   "maker": "ABB(中国)",
+   "tier": 1,
+   "status": "pending",
+   "series": [
+    {
+     "name": "S200 小型断路器",
+     "type": "MCB",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "Tmax 塑壳",
+     "type": "MCCB",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "AX 接触器",
+     "type": "CONTACTOR",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "ACS 变频器",
+     "type": "VFD",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "WAGO",
+   "name": "万可",
+   "maker": "万可电子",
+   "tier": 2,
+   "status": "pending",
+   "series": [
+    {
+     "name": "TOPJOB S 端子",
+     "type": "TERMINAL",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "WEIDMULLER",
+   "name": "魏德米勒",
+   "maker": "魏德米勒",
+   "tier": 2,
+   "status": "pending",
+   "series": [
+    {
+     "name": "A系列端子",
+     "type": "TERMINAL",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "ACT20 隔离器",
+     "type": "ISOLATOR",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURCK",
+   "name": "图尔克",
+   "maker": "图尔克",
+   "tier": 2,
+   "status": "pending",
+   "series": [
+    {
+     "name": "IM 隔离器",
+     "type": "ISOLATOR",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "name": "BL20 IO",
+     "type": "IO",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "INVT",
+   "name": "英威腾",
+   "maker": "英威腾",
+   "tier": 2,
+   "status": "pending",
+   "series": [
+    {
+     "name": "GD 变频器",
+     "type": "VFD",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "YUDIAN",
+   "name": "宇电",
+   "maker": "厦门宇电",
+   "tier": 2,
+   "status": "pending",
+   "series": [
+    {
+     "name": "AI 系列温控仪表",
+     "type": "METER",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "HRGS",
+   "name": "虹润",
+   "maker": "虹润仪表",
+   "tier": 2,
+   "status": "pending",
+   "series": [
+    {
+     "name": "OHR 系列仪表",
+     "type": "METER",
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

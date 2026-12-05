@@ -1,0 +1,214 @@
+=== p1
+Product overview
+for SIMATIC S7-1200 G2
+=== p2
+Page 1 from 4
+Product overview for SIMATIC S7-1200 G2
+© Siemens 2012 - 2026 Export date 12/5/2026
+SIMATIC S7-1200 G2 Basic Controller
+Flexibly adaptable to your requirements
+SIMATIC S7-1200 G2 controllers are the intelligent choice for compact automation solutions with integrated IOs and communication and technology functions for 
+automation tasks in the low to medium performance range. They are available in standard and fail-safe versions.
+https://www.siemens.com/s7-1200G2
+System overview
+The scalable SIMATIC S7-1200 G2 controllers have integrated inputs and outputs as well as communication options and are modularly expandable. Digitaland analog 
+input and output modules as well as a wide variety of communications modules enable flexible adaptation to the respective automation task. Thanks to integrated Motion 
+Control functions, the controller family can be used for a wide range of applications in machine building, industry and special automation projects. Additional technology 
+such as high-speed counters, pulse width modulation and pulse sequence outputs, makes possible applications such as temperature control, pump and fan control, 
+conveyor technology and even packaging machines.
+Efficient engineering
+• The seamless integration of SIMATIC controllers into the shared engineering framework, TIA Portal, enables consistent data management, the smart library concept 
+and a uniform operating philosophy. This makes it particularly easy to use the universally available functions.
+High -performance controller
+• State-of-the-art processing power, dedicated data communication and ample memory ensure high efficiency and scalability of all SIMATIC controllers.
+Efficient Motion Control
+• From simple Motion Control applications such as moving and positioning individual axes to more complex processing and handling applications with multiple 
+coordinated motion axes. The integrated Motion Control functions in every SIMATIC S7-1200 G2 controller enable a multitude of applications in the low to medium 
+performance range.
+Safety Integrated
+• The SIMATIC S7-1200 G2 Basic Controller can be easily expanded with fail-safe modules thanks to its modular signal board and signal module concept. Fail-safe 
+automation is very easy to program, and PROFIsafe devices are connected via PROFINET.
+Manifold diagnostics
+• Integrated diagnostic functionality without additional programming effort with a uniform display concept – plain text information for error messages is available in TIA 
+Portal, on the HMI and in the web server and can be retrieved via a smart query using Near Field Communication (NFC) and a mobile app. Commissioning times are 
+shorter and production downtimes are minimized.
+Security Integrated
+• Secure communication, know-how protection, copy protection and access protection prevent manipulation and the opening and duplication of blocks by unauthorized 
+persons, thus making cyber security a standard component of your automation.
+A few steps to the right controller
+Type of configuration, system performance, programming, Motion Control, system architecture, Do you already know which functions and performance features your 
+controller should have? Then our function check will take you directly to the right SIMATIC controller in a few steps.
+https://www.siemens.com/controller
+=== p3
+Product overview for SIMATIC S7-1200 G2
+Page 2 from 4© Siemens 2012 - 2026 Export date 12/5/2026
+: Safety-related component
+* By clicking on the article number, you will be taken to the product in the TIA Selection Tool cloud.
+Central processing units
+Article number
+CPU 1212C
+6ES7212-1BG50-0XB0CPU 1212C, AC/DC/RLY, 8DI/6DO
+6ES7212-1AG50-0XB0CPU 1212C ,DC/DC/DC, 8DI/6DQ
+6ES7212-1HG50-0XB0CPU 1212C ,DC/DC/RLY, 8DI/6DO
+6ES7212-1AF50-0XB0CPU 1212FC ,DC/DC/DC, 8DI/6DQ
+6ES7212-1HF50-0XB0CPU 1212FC ,DC/DC/RLY, 8DI/6DO
+CPU 1214C
+6ES7214-1BH50-0XB0CPU 1214C, AC/DC/RLY, 14DI/10DO
+6ES7214-1AH50-0XB0CPU 1214C, DC/DC/DC, 14DI/10DO
+6ES7214-1HH50-0XB0CPU 1214C, DC/DC/RLY, 14DI/10DO
+6ES7214-1AF50-0XB0CPU 1214FC ,DC/DC/DC, 14DI/10DQ
+6ES7214-1HF50-0XB0CPU 1214FC ,DC/DC/RLY, 14DI/10DO
+6AG1214-1AH50-7XB0SIPLUS S7-1200 CPU 1214C DC/DC/DC
+6AG1214-1BH50-7XB0SIPLUS S7-1200 CPU 1214C AC/DC/RLY
+6AG1214-1HH50-7XB0SIPLUS S7-1200 CPU 1214C DC/DC/RLY
+6AG2214-1AH50-4XB0SIPLUS S7-1200 CPU 1214C DC/DC/DC RAIL
+6AG2214-1HH50-4XB0SIPLUS S7-1200 CPU 1214C DC/DC/RLY RAIL
+Signal boards
+Article number
+Digital inputs
+6ES7221-3BF50-0XB0SB 1221 Signal Board, 8DI 24VDC 100kHz
+Digital outputs
+6ES7222-5BF50-0XB0SB 1222 Signal Board, 8DQ 24VDC 100kHz
+Digital inputs/outputs
+6ES7223-7BF50-0XB0SB 1223 Signal Board, 4DI/4DQ 24V 100kHz
+6ES7223-7AF50-0XB0SB 1223 Signal Board, 4DI/4DQ 5V 200kHz
+Analog inputs
+6ES7231-4HD50-0XB0SB 1231 Signal Board, 4AI
+6ES7231-5PB50-0XB0SB 1231 RTD, AI 2x RTD
+6ES7231-5QD50-0XB0SB 1231 TC, AI 4x TC
+Analog outputs
+6ES7232-4HD50-0XB0SB 1232 Signal Board , 4AQ
+Analog inputs/outputs
+6ES7233-4HD50-0XB0SB 1233 Analog I/O, 2AI/2AQ
+Communication boards
+Article number
+6ES7241-1CA50-0XB0CB 1241 Comm Board, RS485
+ 
+=== p4
+Product overview for SIMATIC S7-1200 G2
+Page 3 from 4© Siemens 2012 - 2026 Export date 12/5/2026
+: Safety-related component
+* By clicking on the article number, you will be taken to the product in the TIA Selection Tool cloud.
+Battery boards
+Article number
+6ES7297-4AX50-0XA0BB 1297 Battery Board CPU S7-1200 G2
+ 
+Digital modules
+Article number
+Digital input SM 1221
+6ES7221-1BH50-0XB0SM 1221 Digital Input , 16DI
+6AG1221-1BH50-7XB0SIPLUS S7-1200 SM1221 16DI
+6AG2221-1BH50-4XB0SIPLUS S7-1200 SM1221 16DI RAIL
+Digital output SM 1222
+6ES7222-5BH50-0XB0SM 1222 Digital Output, 16DQ
+6ES7222-5HH50-0XB0SM 1222 Digital Output, 16RLY
+6AG1222-5BH50-7XB0SIPLUS S7-1200 SM1222 16DQ
+6AG1222-5HH50-7XB0SIPLUS S7-1200 SM1222 16DQ RLY
+6AG2222-5BH50-4XB0SIPLUS S7-1200 SM1222 16DQ RAIL
+6AG2222-5HH50-4XB0SIPLUS S7-1200 SM1222 16DQ RLY RAIL
+Digital I/O SM 1223
+6ES7223-5BH50-0XB0SM 1223 Digital I/O, 8DI/8DO
+6ES7223-5PH50-0XB0SM 1223 Digital I/O, 8DI/8RLY
+6ES7223-5BL50-0XB0SM 1223 Digital I/O, 16DI/16DO
+6ES7223-5BL50-1XB0SM 1223 Digitale E/A, 16DI/16DO Sink
+6ES7223-5PL50-0XB0SM 1223 Digital I/O, 16DI/16RLY
+6AG1223-5BH50-7XB0SIPLUS S7-1200 SM1223 8DI / 8DQ
+6AG1223-5PH50-7XB0SIPLUS S7-1200 SM1223 8DI / 8DQ RLY
+6AG2223-5BH50-4XB0SIPLUS S7-1200 SM1223 8DI / 8DQ RAIL
+6AG2223-5PH50-4XB0SIPLUS S7-1200 SM1223 8DI / 8DQ RLY RAIL
+SM 1226 digital inputs/outputs
+6ES7226-6ME50-0XB0Digital I/O SM1226, F-DI 4/F-DQ 2/DI 2
+Analog modules
+Article number
+SM 1231 analog input module
+6ES7231-4HF50-0XB0SM 1231 Analog Input, 8AI
+6ES7231-5PD50-0XB0SM 1231 RTD, AI 4x RTD
+6ES7231-5QF50-0XB0SM 1231 TC, AI 8x TC
+6AG1231-5PD50-7XB0SIPLUS S7-1200 SM1231 4AI RTD
+6AG1231-4HF50-7XB0SIPLUS S7-1200 SM1231 8AI
+6AG1231-5QF50-7XB0SIPLUS S7-1200 SM1231 8AI TC
+6AG2231-4HF50-4XB0SIPLUS S7-1200 SM1231 8AI RAIL
+6AG2231-5PD50-4XB0SIPLUS S7-1200 SM1231 4AI RTD RAIL
+SM 1232 analog output module
+6ES7232-4HF50-0XB0SM 1232 Analog Output, 8AQ
+6AG1232-4HF50-7XB0SIPLUS S7-1200 SM1232 8AQ
+6AG2232-4HF50-4XB0SIPLUS S7-1200 SM1232 8AQ RAIL
+Analog inputs/outputs SM 1233
+6ES7233-4HF50-0XB0SM 1233 Analog I/O, 4AI/4AQ
+6AG1233-4HF50-7XB0SIPLUS S7-1200 SM1233 4AI / 4AQ
+6AG2233-4HF50-4XB0SIPLUS S7-1200 SM1233 4AI / 4AQ RAIL
+=== p5
+Product overview for SIMATIC S7-1200 G2
+Page 4 from 4© Siemens 2012 - 2026 Export date 12/5/2026
+: Safety-related component
+* By clicking on the article number, you will be taken to the product in the TIA Selection Tool cloud.
+Simulation modules
+Article number
+6ES7274-1XF50-0XA0S7-1200 G2 Simulator SIM1274, 8 DI
+6ES7274-1XH50-0XA0S7-1200 G2 Simulator SIM1274, 14 DI
+ 
+Communication modules
+Article number
+6ES7241-1EA50-0XB0CM 1241 Comm Module, RS232/422/485
+6GK7277-1AA50-0AA0Compact Switch Module CSM 1277 G2
+6GK7243-1BX50-0XE0CP 1243-1 Communication Processor
+SIPLUS
+6AG1241-1EA50-7XB0SIPLUS S7-1200 CM RS232/422/485
+6AG2241-1EA50-4XB0SIPLUS S7-1200 CM RS232/422/485 RAIL
+ 
+Power supplies
+Article number
+6EP3333-4SB00-3AX0SIMATIC PM1207/1AC/24VDC/5A
+6EP3333-4SC00-3AX0SIMATIC PM1207/1AC/24VDC/5A/EX
+ 
+Accessories
+Article number
+Memory card
+6ES7954-8LC04-0AA0SIMATIC S7 memory card, 4 MB
+6ES7954-8LE04-0AA0SIMATIC S7 Memory Card, 12 MB
+6ES7954-8LF04-0AA0SIMATIC S7 Memory Card, 24 MB
+6ES7954-8LL04-0AA0SIMATIC S7 Memory Card, 256 MB
+6ES7954-8LP04-0AA0SIMATIC S7 Memory Card, 2 GB
+6ES7954-8LT04-0AA0SIMATIC S7 Memory Card, 32 GB
+Standard rail
+6ES5710-8MA11Stand.sectional Rail 35mm, Length 483mm
+6ES5710-8MA21Stand.sectional Rail 35mm, Length 530mm
+6ES5710-8MA31Stand.sectional Rail 35mm, Length 830mm
+6ES5710-8MA41Stand.sectional Rail 35mm, Length 2m
+8WH9150-0CA00END HOLDER, GRAY
+Replacement cover caps
+6ES7291-1AA50-0XA0Door kit CPU 1212 (2/package)
+6ES7291-1AB50-0XA0Door Kit CPU 1214 (2/Pack)
+6ES7291-1BA50-0XA0Door Kit Signal Module, 30 mm (2/Pack)
+=== p6
+© Siemens 2012 - 2026
+For U.S. only:
+Siemens Industry Inc.
+100 Technology Drive
+Alpharetta, GA 30005
+United States
+Published by
+Siemens AG
+Digital Industries
+Factory Automation
+P.O. box 4848
+90026 Nuremberg
+Germany
+The TIA SELECTION TOOL and all its editions are made
+available to you at no charge. We therefore do not assume
+any warranty, in particular for the accuracy, correctness,
+completeness, availability or usability of this tool. Our
+liability for damages resulting from using the examples,
+help notes, programs, configuration and performance
+data, etc. described in this TIA SELECTION TOOL and all its
+editions regardless of the legal background is excluded
+unless required by law, e.g. in cases of willful misconduct,
+gross negligence, personal injury or death, failure to
+achieve guaranteed characteristics or fraudulent
+concealment of a defect or in case of breach of
+fundamental contractual obligations. Distribution or
+reproduction of this TIA SELECTION TOOL and all its
+editions or excerpts from it is prohibited unless expressly
+permitted by Siemens. The latest firmware and hardware
+versions are configured in the TIA Selection Tool.
+Subject to change

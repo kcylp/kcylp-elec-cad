@@ -1,0 +1,88 @@
+=== p1
+Product overview
+for SIMATIC HMI Unified Basic Panels
+=== p2
+Page 1 from 2
+Product overview for SIMATIC HMI Unified Basic Panels
+© Siemens 2012 - 2026 Export date 12/5/2026
+SIMATIC HMI Unified Basic Panels
+New standard in the Basic segment
+SIMATIC HMI Unified Basic Panels comprise four different devices with different display sizes.
+All devices have the same number of hardware interfaces and the same functionality - the suitable device is selected based on the screen size.
+Each Unified Basic Panel is available in the standard design with Siemens and SIMATIC HMI branding.
+SIMATIC WinCC Unified includes visualization, communication, alarms/messages, management of parameter sets, logging and user management.
+A WinCC Unified Client Operate for remote operator control and monitoring is also included.
+Client access is based on native web technologies such as HTML5, SVG and JavaScript. The visualization can be accessed via any modern web browser – without any 
+additional installation.
+https://www.siemens.com/unified-basic-panels
+Highlights
+New standard in the Basic segment0
+New standard in the Basic segment1
+New standard in the Basic segment2
+New standard in the Basic segment3
+New standard in the Basic segment4
+• New standard in the Basic segment5
+• New standard in the Basic segment6
+• New standard in the Basic segment7
+• New standard in the Basic segment8
+• New standard in the Basic segment9
+• SIMATIC HMI Unified Basic Panels comprise four different devices with different display sizes.0
+• SIMATIC HMI Unified Basic Panels comprise four different devices with different display sizes.1
+SIMATIC HMI Unified Basic Panels comprise four different devices with different display sizes.2
+• SIMATIC HMI Unified Basic Panels comprise four different devices with different display sizes.3
+• SIMATIC HMI Unified Basic Panels comprise four different devices with different display sizes.4
+SIMATIC HMI Unified Basic Panels comprise four different devices with different display sizes.5
+• SIMATIC HMI Unified Basic Panels comprise four different devices with different display sizes.6
+SIMATIC HMI Unified Basic Panels comprise four different devices with different display sizes.7
+SIMATIC HMI Unified Basic Panels comprise four different devices with different display sizes.8
+• SIMATIC HMI Unified Basic Panels comprise four different devices with different display sizes.9
+• All devices have the same number of hardware interfaces and the same functionality - the suitable device is selected based on the screen size.0
+=== p3
+Product overview for SIMATIC HMI Unified Basic Panels
+Page 2 from 2© Siemens 2012 - 2026 Export date 12/5/2026
+: Safety-related component
+* By clicking on the article number, you will be taken to the product in the TIA Selection Tool cloud.
+SIMATIC HMI Unified Basic Panels
+Article number
+Compare technical specifications online
+6AV2123-3DB32-0AW0SIMATIC HMI MTP400 Unified Basic
+6AV2123-3GB32-0AW0SIMATIC HMI MTP700 Unified Basic
+6AV2123-3KB32-0AW0SIMATIC HMI MTP1000 Unified Basic
+6AV2123-3MB32-0AW0SIMATIC HMI MTP1200 Unified Basic
+SIPLUS Compare technical specifications online
+6AG1123-3DB32-2AW0SIPLUS HMI MTP400 Unified Basic
+6AG1123-3GB32-2AW0SIPLUS HMI MTP700 Unified Basic
+6AG1123-3KB32-2AW0SIPLUS HMI MTP1000 Unified Basic
+6AG1123-3MB32-2AW0SIPLUS HMI MTP1200 Unified Basic
+=== p4
+© Siemens 2012 - 2026
+For U.S. only:
+Siemens Industry Inc.
+100 Technology Drive
+Alpharetta, GA 30005
+United States
+Published by
+Siemens AG
+Digital Industries
+Factory Automation
+P.O. box 4848
+90026 Nuremberg
+Germany
+The TIA SELECTION TOOL and all its editions are made
+available to you at no charge. We therefore do not assume
+any warranty, in particular for the accuracy, correctness,
+completeness, availability or usability of this tool. Our
+liability for damages resulting from using the examples,
+help notes, programs, configuration and performance
+data, etc. described in this TIA SELECTION TOOL and all its
+editions regardless of the legal background is excluded
+unless required by law, e.g. in cases of willful misconduct,
+gross negligence, personal injury or death, failure to
+achieve guaranteed characteristics or fraudulent
+concealment of a defect or in case of breach of
+fundamental contractual obligations. Distribution or
+reproduction of this TIA SELECTION TOOL and all its
+editions or excerpts from it is prohibited unless expressly
+permitted by Siemens. The latest firmware and hardware
+versions are configured in the TIA Selection Tool.
+Subject to change

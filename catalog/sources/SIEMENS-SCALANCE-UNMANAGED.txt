@@ -1,0 +1,235 @@
+=== p1
+Unmanaged Industrial 
+ Ethernet Switches
+SCALANCE X  
+Ordering overview – Edition 09/2026  
+siemens.com/scalance
+Network components (SCALANCE X) CSM (Compact
+Switch Module)
+XCM-100 
+Media converter
+XC-200 / G / PoE / EEC
+X-200RNA
+XB-200 XP-200 / G / 
+PoE / EEC
+X-200IRT / PRO
+XF-200BAXFM-200
+XF-200IRT
+XB-000X-000
+XR-300WG/
+XR-300PoE WG
+XR-300 / 
+XRM-300
+XC-400
+XR-500
+LOGO!
+CSM
+CSM
+1277 G2
+Backbone LayerAggregation LayerCell Layer
+X-000
+unmanaged
+X-100
+unmanaged
+X-200IRT
+managed
+X-200 
+managed
+X-300
+managed
+X-500
+managed
+X-400
+managed
+XC-100 /
+XC-100PoE
+XR-100WG / 
+XR-100PoE WGXB-100
+G_IK10_XX_10255
+XC-300 / 
+XCM-300
+XCB-000 / XCM-000
+Industrial Ethernet  Switches for  
+networks with a future
+Switches are active network components 
+that support the structuring of an 
+industrial communication network  
+into electrical or optical line, star 
+and ring structures. They specifically 
+distribute data to the defined addressees 
+and structure the data traffic. Data 
+throughput and network performance 
+are increased considerably. The graded 
+SCALANCE X portfolio from Siemens has 
+the right switch for every demand placed 
+on an industrial network.
+The ordering overview “Managed Industrial 
+Ethernet Switches” can be found under:
+siemens.com/managed-switches  
+The TIA Selection Tool can be found  
+under:
+siemens.com/tst
+More information on the SIMATIC NET  
+cabling range can be found under: 
+siemens.com/fastconnect
+Article No.: 6ZB5530-0CV02-0BA9 
+BR 0926 PoD 8 En 
+Produced in Germany 
+© Siemens 2026
+Subject to changes and errors. The information given in this document only contains general 
+descriptions and/or performance features which may not always specifically reflect those 
+described, or which may undergo modification in the course of further development of the 
+products. The requested performance features are binding only when they are expressly agreed 
+upon in the concluded contract.
+All product designations may be trademarks or product names of Siemens AG or supplier 
+companies whose use by third parties for their own purposes could violate the rights of the 
+owners.
+Published by 
+Siemens AG 
+Digital Industries 
+Process Automation 
+Östliche Rheinbrückenstr. 50 
+76187 Karlsruhe, Germany
+Cybersecurity information
+Siemens provides products and solutions with industrial cybersecurity functions that support 
+the secure operation of plants, systems, machines and networks.
+In order to protect plants, systems, machines and networks against cyber threats, it is necessary 
+to implement – and continuously maintain – a holistic, state-of-the-art industrial cybersecurity 
+concept. Siemens’ products and solutions constitute one element of such a concept.
+Customers are responsible for preventing unauthorized access to their plants, systems, 
+machines and networks. Such systems, machines and components should only be connected to 
+an enterprise network or the internet if and to the extent such a connection is necessary and 
+only when appropriate security measures (e.g. firewalls and/or network segmentation) are in 
+place.
+For additional information on industrial cybersecurity measures that may be implemented, 
+please visit www.siemens.com/cybersecurity-industry
+Siemens’ products and solutions undergo continuous development to make them more secure. 
+Siemens strongly recommends that product updates are applied as soon as they are available 
+and that the latest product versions are used. Use of product versions that are no longer 
+supported, and failure to apply the latest updates may increase customer’s exposure to cyber 
+threats.
+To stay informed about product updates, subscribe to the Siemens Industrial Cybersecurity  
+RSS Feed under www.siemens.com/cert
+© Siemens 2026
+=== p2
+Ordering overview for “Unmanaged Industrial Ethernet Switches”
+Product Comments Electrical ports Optical ports Article no. 1)
+Unmanaged
+SCALANCE XCM-100 media converters – Convert according to your requirements
+XCM102 All-in-one media converter by means of SFPs, redundant power supply 1 1 × SFP 6GK5102-1GS00-2AC2
+Compact Switch Modules – More connections to SIMATIC
+LOGO! CSM12/24 for LOGO! 4 6GK7177-1MA20-0AA0
+CSM 1277 for SIMATIC S7-1200 4 6GK7277-1AA10-0AA0
+CSM 1277 G2 for SIMATIC S7-1200 4 6GK7277-1AA50-0AA0
+CSM 377 for SIMATIC S7-300/ET 200M 4 6GK7377-1AA00-0AA0
+SCALANCE X-000 – Simple, space-saving, suitable for industry
+X005 Extended temperature range 5 6GK5005-0BA10-1AA3
+X005EEC Extended temperature range; EN 50155 5 6GK5005-0BA10-1CA3
+XB005
+24 V AC/DC
+5 6GK5005-0BA00-1AB2
+XB008 8 6GK5008-0BA10-1AB2
+XB004-1 Multimode, max. 5 km 4 1 × SC 6GK5004-1BD00-1AB2
+XB004-1LD Long distance, singlemode, max. 26 km 4 1 × SC 6GK5004-1BF00-1AB2
+XB004-2LD Long distance, singlemode, max. 26 km 4 2 × SC 6GK5004-2BF00-1AB2
+XB004-2 Multimode, max. 5 km 4 2 × SC 6GK5004-2BD00-1AB2
+XB005G
+Gigabit-capable
+5 6GK5005-0GA10-1AB2
+XB008G 8 6GK5008-0GA10-1AB2
+XB004-1G Multimode, max. 750 m 4 1 × SC 6GK5004-1GL10-1AB2
+XB004-1LDG Long distance, singlemode, max. 10 km 4 1 × SC 6GK5004-1GM10-1AB2
+SCALANCE XCB-/XCM-000 – Cost-effective, compact housing design with gigabit capability
+SCALANCE XCB005 5 6GK5005-0BA00-1AL1 
+SCALANCE XCB008 8 6GK5008-0BA00-1AL1 
+SCALANCE XCB005G
+Gigabit-capable
+5 6GK5005-0SA00-1AL1 
+SCALANCE XCB008G 8 6GK5008-0SA00-1AL1 
+SCALANCE XCM005
+Extended temperature range
+5 6GK5005-0BA00-1AL2 
+SCALANCE XCM008 8 6GK5008-0BA00-1AL2 
+SCALANCE XCM005G
+Gigabit-capable
+5 6GK5005-0SA00-1AL2 
+SCALANCE XCM008G 8 6GK5008-0SA00-1AL2 
+SCALANCE XCB016 16 6GK5016-0BA00-1AL1 
+SCALANCE XB-100 – Suitable for industry-oriented applications and building automation
+XB108-2
+Multimode, max. 5 km
+24 V AC/DC
+8 2 × ST/BFOC 6GK5108-2BB00-2AB2
+XB108-2 8 2 × SC 6GK5108-2BD00-2AB2
+XB112 12 6GK5112-0BA00-2AB2
+XB116 16 6GK5116-0BA00-2AB2
+XB124 24 6GK5124-0BA00-2AB2
+SCALANCE XC-100 and XCM-100 – Full industry-compatible variants, e.g., with Power over Ethernet
+XC106-2 Multimode, max. 5 km
+extended temperature range,
+with retaining collar
+6 2 × ST/BFOC 6GK5106-2BB00-2AC2
+6 2 × SC 6GK5106-2BD00-2AC2
+XCM108 8 8 × RJ45 6GK5108-0GA00-2AC2
+XCM108 8 6 × RJ45/ 
+2 × SFP 6GK5108-2GS00-2AC2
+XC108 8 6GK5108-0BA00-2AC2
+XC116 16 6GK5116-0BA00-2AC2
+XC124 24 6GK5124-0BA00-2AC2
+XCM108PoE
+Power over Ethernet, up to 10/100 Mbps
+24 V DC/54 V DC
+8 6GK5108-0PA00-2AC2
+Power over Ethernet, up to 10/100/1000 Mbps 8 6GK5108-0RA00-2AC2
+Power over Ethernet, up to 10/100/1000 Mbps 6 2 × SFP 6GK5108-2RS00-2AC2
+SCALANCE XCH-100 – Compact for harsh environments
+XCH108PoE Conformal coating, Power over Ethernet, up to 100/1000 Mbps 6 2 × SFP 6GK5108-2RS00-2FC2
+SCALANCE XR-100WG – Unmanaged 19“ Rack-Switch with low installation depth
+XR108-2PoE WG Power over Ethernet 100 ... 240 V AC 8 2 × LC 6GK5108-2QS00-3AR3
+XR124WG
+24 V DC 24 6GK5124-0BA00-2AR3
+100 ... 240 V AC 24 6GK5124-0BA00-3AR3
+SFP modules for SCALANCE XR108-2PoE WG and SCALANCE XCM-100
+Product Type and number of ports
+10 Gigabit Ethernet Gigabit Ethernet Fast Ethernet
+10 Gbps 10/100/1000 Mbps 1000 Mbps 100 Mbps
+Optical Electrical Optical Optical Max.  
+distance Article no. 1)
+Module type Multimode Singlemode Twisted Pair Multimode Singlemode Multimode Singlemode
+SFP991-1 4) 7) 8) 9) 1 × LC 5 km 6GK5991-1AD00-8AA0
+SFP991-1LD 4) 7) 8) 9) 1 × LC 26 km 6GK5991-1AF00-8AA0
+SFP991-1LH+ 8) 1 × LC 70 km 6GK5991-1AE00-8AA0
+SFP991-1ELH200 8) 1 × LC 200 km 6GK5991-1AE30-8AA0
+SFP992-1 3) 4) 7) 9) 1 × LC 750 m 6GK5992-1AL00-8AA0
+SFP992-1+ 3) 9) 1 × LC 2 km 6GK5992-1AG00-8AA0
+SFP992-1LD 3) 4) 7) 9) 1 × LC 10 km 6GK5992-1AM00-8AA0
+SFP992-1LD+ 3) 1 × LC 30 km 6GK5992-1AM30-8AA0
+SFP992-1BXMT 6) 1 × LC 500 m 6GK5992-1AL00-8TA0
+SFP992-1BXMR 6) 1 × LC 500 m 6GK5992-1AL00-8RA0
+SFP992-1BX10R 6) 1 × LC 10 km 6GK5992-1AM00-8RA0
+SFP992-1BX10T 6) 1 × LC 10 km 6GK5992-1AM00-8TA0
+SFP992-1LH 3) 1 × LC 40 km 6GK5992-1AN00-8AA0
+SFP992-1LH+ 3) 1 × LC 70 km 6GK5992-1AP00-8AA0
+SFP992-1ELH 3) 1 × LC 120 km 6GK5992-1AQ00-8AA0
+SFP+-Module4)
+SFP993-1 1 × LC 550 m 6GK5993-1AT00-8AA0
+SFP993-1LD 9) 1 × LC 10 km 6GK5993-1AU00-8AA0
+SFP993-1LH 1 × LC 40 km 6GK5993-1AV00-8AA0
+IE Connecting Cable 
+SFP+/SFP+
+2 × pre-assembled   
+with 2 × SFP+ plug
+1 m 6GK5980-3CB00-0AA1
+2 m 6GK5980-3CB00-0AA2
+7 m 6GK5980-3CB00-0AA7
+1) Current ordering data can be found on the Internet at: www.siemens.com/industrymall
+   Conditions of sale and delivery can be found at: 
+   https://mall.industry.siemens.com/legal/ww/en/terms_of_trade_en.pdf 
+2) Bulk prices starting from 10 or 25 pieces
+3) Can only be inserted in SFP/SFP+ slot
+4) Versions with coated PCBs (conformal coating) available
+5) Can only be inserted in SFP+ slot
+6) Bidirectional
+7) LE with 10 pieces available
+8) Can only be inserted in SFP slot
+9) Bulk prices starting from 10, 50 or 100 pieces

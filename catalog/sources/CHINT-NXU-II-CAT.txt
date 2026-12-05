@@ -1,0 +1,228 @@
+=== p1
+169
+SPDP- A.1 NXB Series
+IEC/EN 61643-11
+CE, RoHS
+Lightning protection and incoming cabinet surge protection
+Basic parameters and technical performance indicators (see Table 1)
+ing systems and protection modes.
+Selection of backup fuse
+aL-PE/N-PE protection mode: phase line to ground and neutral line to ground protection.
+bL-N/N-PE protection mode: protection between phase line to neutral line and neutral line to ground.
+1. Standard
+3. Main functions
+4. Parameters and performance
+NXU - Surge Protective Device
+Technical parameter items Parameter value
+Test category Class II
+Maximum discharge current Imax (kA) 20、40
+Maximum continuous operating voltage Uc (V~) 255、275、320、385、440
+Nominal discharge current In (kA) 10、20
+Voltage protection level Up (kV) 1.2、1.5、1.6、1.8、2.0
+Number of poles 1P、2P、3P、4P、1P+N、3P+N
+Connecting wire (mm2) ≤10（M4）、≤16（M5）
+Tightening torque (N · m) 1.5（M4）、2.0（M5）
+Protection degree IP20
+Overall dimension See Figure 2~Figure 3
+Backup protection fuse See Table 3
+Short circuit current withstand capacity (kA) 5
+Transient overvoltage (TOV) characteristics
+Uc: 275V, 320V, low-voltage TOV, withstand mode (UT=336V, tT=5s), fault 
+mode (UT=442V, tT=120min)
+Uc: 385V, 440V, low voltage TOV, not applicable (UT=336V, tT=5s), failure 
+mode (UT=442V, tT=120min)
+Number of poles: 1P, 2P, 3P, 4P, HV TOV not applicable
+255、275、320、385、440
+Table 1
+Table 2
+Table 3
+Grounding system TT TN-C TN-S IT remarks
+Maximum operating voltage of power grid 
+Us.max 345V 253V 253V 400V Refer to IEC60364-5-534
+L-PE/N-PE protection modea
+Uc=275V, 320V 1P, 3P 2P, 4P Not applicable to inductive load
+NXU- L-PE/N-PE protection mode
+Uc=385V, 440V 2P, 4P 1P, 3P 2P, 4P 3P(440V)
+L-N/N-PE protection modeb
+Uc=255V, 275V,
+320V, 385V, 440V
+1P+N
+3P+N
+1P+N
+3P+N
+440V is recommended for 
+inductive load
+Model of surge protector Maximum discharge 
+current (kA)
+Backup fuse
+Rated current (A) Breaking range
+NXU-
+20 63 gL/gG
+40 125 gL/gG
+4. Technical data
+=== p2
+170
+SPD P-A.1 NXB Series
+See Table 4, Figure 2~Figure 3 for overall dimensions and installation dimensions.
+NXU-II/F(20kA、40kA) 
+Figure 2 Outline and Installation Dimensions of SPD with Remote Signal Output Contact
+With remote signal
+5. Appearance and installation dimensions
+Maximum discharge 
+current
+Imax(kA)
+Overall dimension (mm)
+1P 1P+N 2P 3P 3P+N 4P
+20、40 18 18 18 36 36 36
+3
+�$
+plug in
+4
+2
+1
+Special functions:
+a.NXU -    surge protector is composed of two major parts, namely, sequence 4 protection module and sequence 2 base. Its structure is independent of each other and can 
+be plugged in and out, as shown in Figure 1.
+surface of the sequence 4 protection module. At this time, the # 4 protection module should be replaced immediately without disconnecting the line or rewiring.
+inserted when replacing the module. The value indicated by the cardioid sharp corner is the maximum continuous operating voltage of the product.
+=== p3
+171
+SPDP- A.1 NXB Series
+Diagram Test class Imax(8/20μs)
+(kA) Uc(V) Poles Auxiliary 
+contact
+Product 
+width(mm) Description Code
+Ⅱ 20 275 1P N 18 NXU- Ⅱ 20kA/275V 1P 409698
+Ⅱ 20 275 1P Y 18 NXU- Ⅱ /F 20kA/275V 1P 409690
+Ⅱ 20 320 1P N 18 NXU- Ⅱ 20kA/320V 1P 409699
+Ⅱ 20 320 1P Y 18 NXU- Ⅱ /F 20kA/320V 1P 409691
+Ⅱ 20 385 1P N 18 NXU- Ⅱ 20kA/385V 1P 409700
+Ⅱ 20 385 1P Y 18 NXU- Ⅱ /F 20kA/385V 1P 409692
+Ⅱ 20 440 1P N 18 NXU- Ⅱ 20kA/440V 1P 409701
+Ⅱ 20 440 1P Y 18 NXU- Ⅱ /F 20kA/440V 1P 409693
+Ⅱ 20 275 1P+N N 18 NXU- Ⅱ 20kA/275V 1P+N 409762
+Ⅱ 20 275 1P+N Y 18 NXU- Ⅱ /F 20kA/275V 1P+N 409754
+Ⅱ 20 320 1P+N N 18 NXU- Ⅱ 20kA/320V 1P+N 409763
+Ⅱ 20 320 1P+N Y 18 NXU- Ⅱ /F 20kA/320V 1P+N 409755
+Ⅱ 20 385 1P+N N 18 NXU- Ⅱ 20kA/385V 1P+N 409764
+Ⅱ 20 385 1P+N Y 18 NXU- Ⅱ /F 20kA/385V 1P+N 409756
+Ⅱ 20 440 1P+N N 18 NXU- Ⅱ 20kA/440V 1P+N 409765
+Ⅱ 20 440 1P+N Y 18 NXU- Ⅱ /F 20kA/440V 1P+N 409757
+NXU II /F 20kA 275V 1P
+NXU
+Test class Telesignal Function Imax(8/20μs)(kA) Maximum continuous 
+operational voltage(Uc)(V) PolesProduct type
+II Default: Normal 
+F: With remote signal output
+20kA
+40kA
+275V
+320V
+385V
+440V
+1P
+1P+N
+2P
+3P
+3P+N
+4P
+=== p4
+172
+SPD P-A.1 NXB Series
+Diagram Test class Imax(8/20μs)
+(kA) Uc(V) Poles Auxiliary 
+contact
+Product 
+width(mm) Description Code
+Ⅱ 20 275 2P N 18 NXU- Ⅱ 20kA/275V 2P 409714
+Ⅱ 20 275 2P Y 18 NXU- Ⅱ /F 20kA/275V 2P 409706
+Ⅱ 20 320 2P N 18 NXU- Ⅱ 20kA/320V 2P 409715
+Ⅱ 20 320 2P Y 18 NXU- Ⅱ /F 20kA/320V 2P 409707
+Ⅱ 20 385 2P N 18 NXU- Ⅱ 20kA/385V 2P 409716
+Ⅱ 20 385 2P Y 18 NXU- Ⅱ /F 20kA/385V 2P 409708
+Ⅱ 20 440 2P N 18 NXU- Ⅱ 20kA/440V 2P 409717
+Ⅱ 20 440 2P Y 18 NXU- Ⅱ /F 20kA/440V 2P 409709
+Ⅱ 20 275 3P N 36 NXU- Ⅱ 20kA/275V 3P 409730
+Ⅱ 20 275 3P Y 36 NXU- Ⅱ /F 20kA/275V 3P 409722
+Ⅱ 20 320 3P N 36 NXU- Ⅱ 20kA/320V 3P 409731
+Ⅱ 20 320 3P Y 36 NXU- Ⅱ /F 20kA/320V 3P 409723
+Ⅱ 20 385 3P N 36 NXU- Ⅱ 20kA/385V 3P 409732
+Ⅱ 20 385 3P Y 36 NXU- Ⅱ /F 20kA/385V 3P 409724
+Ⅱ 20 440 3P N 36 NXU- Ⅱ 20kA/440V 3P 409733
+Ⅱ 20 440 3P Y 36 NXU- Ⅱ /F 20kA/440V 3P 409725
+Ⅱ 20 275 3P+N N 36 NXU- Ⅱ 20kA/275V 3P+N 409778
+Ⅱ 20 275 3P+N Y 36 NXU- Ⅱ /F 20kA/275V 3P+N 409770
+Ⅱ 20 320 3P+N N 36 NXU- Ⅱ 20kA/320V 3P+N 409779
+Ⅱ 20 320 3P+N Y 36 NXU- Ⅱ /F 20kA/320V 3P+N 409771
+Ⅱ 20 385 3P+N N 36 NXU- Ⅱ 20kA/385V 3P+N 409780
+Ⅱ 20 385 3P+N Y 36 NXU- Ⅱ /F 20kA/385V 3P+N 409772
+Ⅱ 20 440 3P+N N 36 NXU- Ⅱ 20kA/440V 3P+N 409781
+Ⅱ 20 440 3P+N Y 36 NXU- Ⅱ /F 20kA/440V 3P+N 409773
+Ⅱ 20 275 4P N 36 NXU- Ⅱ 20kA/275V 4P 409746
+Ⅱ 20 275 4P Y 36 NXU- Ⅱ /F 20kA/275V 4P 409738
+Ⅱ 20 320 4P N 36 NXU- Ⅱ 20kA/320V 4P 409747
+Ⅱ 20 320 4P Y 36 NXU- Ⅱ /F 20kA/320V 4P 409739
+Ⅱ 20 385 4P N 36 NXU- Ⅱ 20kA/385V 4P 409748
+Ⅱ 20 385 4P Y 36 NXU- Ⅱ /F 20kA/385V 4P 409740
+Ⅱ 20 440 4P N 36 NXU- Ⅱ 20kA/440V 4P 409749
+
+=== p5
+173
+SPDP- A.1 NXB Series
+Diagram Test 
+class
+Imax(8/20μs)
+(kA) Uc(V) Poles Auxiliary 
+contact
+Product 
+width(mm) Description Code
+Ⅱ 20 440 4P Y 36 NXU- Ⅱ /F 20kA/440V 4P 409741
+Ⅱ 40 275 1P N 18 NXU- Ⅱ 40kA/275V 1P 409702
+Ⅱ 40 275 1P Y 18 NXU- Ⅱ /F 40kA/275V 1P 409694
+Ⅱ 40 320 1P N 18 NXU- Ⅱ 40kA/320V 1P 409703
+Ⅱ 40 320 1P Y 18 NXU- Ⅱ /F 40kA/320V 1P 409695
+Ⅱ 40 385 1P N 18 NXU- Ⅱ 40kA/385V 1P 409704
+Ⅱ 40 385 1P Y 18 NXU- Ⅱ /F 40kA/385V 1P 409696
+Ⅱ 40 440 1P N 18 NXU- Ⅱ 40kA/440V 1P 409705
+Ⅱ 40 440 1P Y 18 NXU- Ⅱ /F 40kA/440V 1P 409697
+Ⅱ 40 275 1P+N N 18 NXU- Ⅱ 40kA/275V 1P+N 409766
+Ⅱ 40 275 1P+N Y 18 NXU- Ⅱ /F 40kA/275V 1P+N 409758
+Ⅱ 40 320 1P+N N 18 NXU- Ⅱ 40kA/320V 1P+N 409767
+Ⅱ 40 320 1P+N Y 18 NXU- Ⅱ /F 40kA/320V 1P+N 409759
+Ⅱ 40 385 1P+N N 18 NXU- Ⅱ 40kA/385V 1P+N 409768
+Ⅱ 40 385 1P+N Y 18 NXU- Ⅱ /F 40kA/385V 1P+N 409760
+Ⅱ 40 440 1P+N N 18 NXU- Ⅱ 40kA/440V 1P+N 409769
+Ⅱ 40 440 1P+N Y 18 NXU- Ⅱ /F 40kA/440V 1P+N 409761
+Ⅱ 40 275 2P N 18 NXU- Ⅱ 40kA/275V 2P 409718
+Ⅱ 40 275 2P Y 18 NXU- Ⅱ /F 40kA/275V 2P 409710
+Ⅱ 40 320 2P N 18 NXU- Ⅱ 40kA/320V 2P 409719
+Ⅱ 40 320 2P Y 18 NXU- Ⅱ /F 40kA/320V 2P 409711
+Ⅱ 40 385 2P N 18 NXU- Ⅱ 40kA/385V 2P 409720
+Ⅱ 40 385 2P Y 18 NXU- Ⅱ /F 40kA/385V 2P 409712
+Ⅱ 40 440 2P N 18 NXU- Ⅱ 40kA/440V 2P 409721
+Ⅱ 40 440 2P Y 18 NXU- Ⅱ /F 40kA/440V 2P 409713
+Ⅱ 40 275 3P N 36 NXU- Ⅱ 40kA/275V 3P 409734
+Ⅱ 40 275 3P Y 36 NXU- Ⅱ /F 40kA/275V 3P 409726
+Ⅱ 40 320 3P N 36 NXU- Ⅱ 40kA/320V 3P 409735
+Ⅱ 40 320 3P Y 36 NXU- Ⅱ /F 40kA/320V 3P 409727
+Ⅱ 40 385 3P N 36 NXU- Ⅱ 40kA/385V 3P 409736
+Ⅱ 40 385 3P Y 36 NXU- Ⅱ /F 40kA/385V 3P 409728
+Ⅱ 40 440 3P N 36 NXU- Ⅱ 40kA/440V 3P 409737
+Ⅱ 40 440 3P Y 36 NXU- Ⅱ /F 40kA/440V 3P 409729
+Ⅱ 40 275 3P+N N 36 NXU- Ⅱ 40kA/275V 3P+N 409782
+Ⅱ 40 275 3P+N Y 36 NXU- Ⅱ /F 40kA/275V 3P+N 409774
+Ⅱ 40 320 3P+N N 36 NXU- Ⅱ 40kA/320V 3P+N 409783
+Ⅱ 40 320 3P+N Y 36 NXU- Ⅱ /F 40kA/320V 3P+N 409775
+Ⅱ 40 385 3P+N N 36 NXU- Ⅱ 40kA/385V 3P+N 409784
+Ⅱ 40 385 3P+N Y 36 NXU- Ⅱ /F 40kA/385V 3P+N 409776
+Ⅱ 40 440 3P+N N 36 NXU- Ⅱ 40kA/440V 3P+N 409785
+Ⅱ 40 440 3P+N Y 36 NXU- Ⅱ /F 40kA/440V 3P+N 409777
+Ⅱ 40 275 4P N 36 NXU- Ⅱ 40kA/275V 4P 409750
+Ⅱ 40 275 4P Y 36 NXU- Ⅱ /F 40kA/275V 4P 409742
+Ⅱ 40 320 4P N 36 NXU- Ⅱ 40kA/320V 4P 409751
+Ⅱ 40 320 4P Y 36 NXU- Ⅱ /F 40kA/320V 4P 409743
+Ⅱ 40 385 4P N 36 NXU- Ⅱ 40kA/385V 4P 409752
+Ⅱ 40 385 4P Y 36 NXU- Ⅱ /F 40kA/385V 4P 409744
+Ⅱ 40 440 4P N 36 NXU- Ⅱ 40kA/440V 4P 409753
+Ⅱ 40 440 4P Y 36 NXU- Ⅱ /F 40kA/440V 4P 409745

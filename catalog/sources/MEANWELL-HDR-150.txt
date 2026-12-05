@@ -1,0 +1,279 @@
+=== p1
+File Name:HDR-150-SPEC   2026-10-09
+■ 
+■ 
+
+
+
+   
+
+
+
+
+
+
+℃℃
+ 
+
+■  Features
+Bauar
+Sicherheit
+egel gema
+t gepruft
+od
+be
+www.
+ID 2000000000
+tuv.com
+wac g
+o s
+UL61010 BS EN/EN61558UL62368-1 IEC62368-1
+150W  Ultra Slim Step Shape DIN Rail
+‧Ultra slim design with 105mm(
+‧
+‧
+‧Ⅱ
+‧
+‧ /
+‧ooling by free air convection
+‧DIN rail TS-35/7.5 or 15 mountable
+‧Ⅲ
+‧ED indicator for power on
+‧
+‧
+‧ 
+‧
+‧
+‧
+■ 
+HDR-150  seri es
+TPTC004
+
+https://www.meanwell.com/serviceGTIN.aspx
+■ 
+THOMAS SAMUEL
+THOMAS SAMUEL
+IS13252
+(except  for 48V)
+User’s Manual
+Click Me
+=== p2
+File Name:HDR-150-SPEC   2026-10-09
+SPECIFICATION 
+89% 89.5% 90.5% 90.5%
+MODEL
+DC VOLTAGE
+RATED CURRENT
+RATED POWER
+OUTPUT
+LINE REGULATION
+LOAD REGULATION
+SETUP, RISE TIME
+HOLD UP TIME (Typ.)
+VOLTAGE RANGE
+FREQUENCY RANGE
+EFFICIENCY (Typ.)
+AC CURRENT (Typ.)
+INPUT
+INRUSH CURRENT (Typ.)
+SAFETY STANDARDS
+WORKING HUMIDITY
+WORKING TEMP.
+STORAGE TEMP., HUMIDITY
+TEMP. COEFFICIENT
+VIBRATION
+MTBF
+DIMENSIONOTHERS
+NOTE
+PACKING
+OVERLOAD                          
+OVER VOLTAGE
+500ms, 60ms/230VAC          500ms, 60ms/115VAC at full load
+30ms/230VAC         12ms/115VAC at full load
+85 ~ 264VAC  (277VAC operational )         120 ~ 370VDC   (390VDC operational )          
+47 ~ 63Hz
+Protection type : Shut down o/p voltage, re-power on to recover
+-30 ~ +70℃ (Refer to "Derating Curve")
+20 ~ 90% RH non-condensing
+-40 ~ +85℃, 10 ~ 95% RH non-condensing
+±0.03%/℃ (0 ~ 45℃) RH non-condensing
+10 ~ 500Hz, 2G 10min./1cycle, period for 60min. each along X, Y, Z axes; Mounting: Compliance to IEC60068-2-6
+RIPPLE & NOISE (max.)    Note.2
+VOLTAGE TOLERANCE     Note.3
+ENVIRONMENT
+PROTECTION
+SAFETY &
+EMC
+WITHSTAND VOLTAGE
+ISOLATION RESISTANCE
+I/P-O/P:4KVAC     
+I/P-O/P:100M Ohms / 500VDC / 25℃/ 70% RH
+IEC62368-1, UL6 -1, U , TUV BS EN/EN61558-2-16  ,BIS IS13252(Part1):2368 L61010  , , EAC TP TC 004BS EN/EN61558-1
+2010/IEC 609501:2005(except for 48)  a BS EN/EN50178, BS EN/pproved; Design refer to  TUV EN62368-1 
+1. All parameters NOT specially mentioned are measured at 230VAC input, rated load and 25℃ of ambient temperature.
+2. Ripple & noise are measured at 20MHz of bandwidth by using a 12" twisted pair-wire terminated with a 0.1  & 47  parallel capacitor.μF μF
+3. Tolerance : includes set up tolerance, line regulation and load regulation.
+4. The ambient temperature derating of 3.5℃/1000m with fanless models and of 5℃/1000m with fan models for operating altitude higher than 2000m(6500ft).
+5. When the input voltage is 230VAC,delivers EMI Class B  for  radiated emission for the power supply; When the input voltage is 110VAC, delivers EMI Class A for 
+    radiated emission for the power supply.
+6. Harmonic current test at 70% load .
+7. The power supply is considered as an independent unit, but the final equipment still need to re-confirm that the whole system complies with the EMC 
+   directives. For guidance on how to perform these EMC tests, please refer to “EMI testing of component power supplies.”
+   (as available on https://www.meanwell.com//Upload/PDF/EMI_statement_en.pdf )
+ Product Liability Disclaimer For detailed information, please refer to https://www.meanwell.com/serviceDisclaimer.aspx ※ ：
+ EN55024, EN61000-6-2BS EN/ BS EN/
+EMC IMMUNITY
+EMC EMISSION
+Parameter
+Conducted
+Radiated
+Harmonic Current   (Note 6 )
+Voltage Flicker
+Standard
+BS EN/EN61000-3-2
+Test Level / Note
+Class B
+-------BS EN/EN61000-3-3
+Class A
+Parameter
+ESD
+Radiated Susceptibility
+EFT/Burest
+Surge
+Standard
+ BS EN/EN61000-4-2
+Test Level /Note
+Level 3, 8KV air; Level 2, 4KV contact, criteria A
+Level 4,2KV/L-N, criteria A
+Conducted
+Magnetic Field
+ BS EN/EN61000-4-3
+ BS EN/EN61000-4-4
+ BS EN/EN61000-4-6
+ BS EN/EN61000-4-5
+ BS EN/EN61000-4-8
+ BS EN/EN61000-4-11Voltage Dips and interruptions
+Level 3, criteria A
+Level 3, criteria A
+Level 3, criteria A
+Level 4, criteria A
+OPERATING ALTITUDE 2000 meters  (Note 4 )
+HDR-150-12 HDR-150-15 HDR-150-24
+12V 15V 24V
+11.3A 9.5A 6.25A
+135.6W 142.5W 150W
+100mVp-p 120mVp-p 150mVp-p
+±1.0% ±1.0%
+±1.0%
+±2.0%
+±1.0% ±1.0%
+±1.0% ±1.0% ±1.0%
+HDR-150-48
+48V
+3.2A
+153.6W
+200mVp-p
+±1.0%
+±1.0%
+±1.0%
+3A/115VAC          1.6A/230VAC
+COLD START 35A/115VAC         70A/230VAC
+105 ~ 135% rated output power
+14.2 ~ 16.2V 18.8 ~ 22.5V 30 ~ 36V 56.5 ~ 64.8V 
+105*90*54.5mm (W*H*D)
+＞95% dip 0.5 periods, 30% dip 25 periods,
+＞95% interruptions 250 periods
+0.31Kg; 32pcs/11Kg/1.0CUFT
+VOLTAGE ADJ. RANGE 13.5 ~ 18V 21.6 ~ 29V10.8~ 13.8V 43.2 ~ 55.2V
+150W  Ultra Slim Step Shape DIN Rail HDR-150  seri es
+OVER VOLTAGE CATEGORY  Ⅲ;According to EN62368,EN61558, EN50178,EN60664-1, EN62477-1;altitude up to 2000 meters
+Class B   (note 5)
+BS EN/EN55032(CISPR32)
+BS EN/EN55032(CISPR32)
+(Note.7)
+115VAC
+230VAC
+115VAC
+230VAC
+10.2A 8.55A 5.31A 2.72A
+122.4W 128.3W 127.4W 130.6W
+H , recovers automatically after fault condition is removediccup mode when output voltage <50%
+Constant current limiting  recovers automatically after fault condition is removed 
+3046.3K hrs min.      Telcordia SR-332 (Bellcore) ; 535.9K hrs min.      MIL-HDBK-217F (25℃)
+=== p3
+File Name:HDR-150-SPEC   2026-10-09
+PWM
+CIRCUIT
+DETECTION
+O.L.P.
+EMI
+FILTER
+RECTIFIERS
+&
+FILTER
+POWER
+SWITCHING FILTER
+&
+RECTIFIERS +V
+-VI/P
+CONTROL
+O.V.P.
+-30 0 10 20 30 40 50 60 70 (VERTICAL)
+20
+40
+60
+80
+100
+AMBIENT TEMPERATURE (℃)
+LOAD (%)
+Derating Curve VS Ambient Temperature
+INPUT VOLTAGE (VAC) 60Hz
+85 10095 120110 160140 200180 240220 277
+LOAD (%)
+90
+100
+80
+70
+60
+50
+40
+Output Derating VS Input Voltage
+Block Diagram
+50
+(operational)
+150W  Ultra Slim Step Shape DIN Rail HDR-150  seri es
+45
+95 (for 12V/15V)
+(for 24V/48V)
+85
+75
+=== p4
+File Name:HDR-150-SPEC   2026-10-09
+Mechanical Speciﬁcation
+(Unit: mm , tolerance ± 0.5mm)
+Installation Manual
+Please refer to : http://www.meanwell.com/manual.html
+Terminal Pin No.  Assignment
+Pin No. Pin No.
+1
+Assignment Assignment
+AC/N
+AC/L
+ADMISSIBLE DIN-RAIL:TS35/7.5 OR TS35/15
+35
++V
+-V
+2
+3,4
+5,6
+150W  Ultra Slim Step Shape DIN Rail HDR-150  seri es
+58.4
+54.5
+90
+63.65
+45.15
+Сase No.HDR-150
+1 2
+3 4 5 6
+105
+Power LED

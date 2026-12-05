@@ -1,0 +1,73 @@
+﻿brand,maker,type,order_no,part_no,name,spec,di,dq,ai,aq,ports,fo_ports,w,h,d,source_id,page
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM320-0808TN,01440476,AM320-0808TN,Built in I/Os 8 inputs (selectable sink/source) 8 outputs (source type),8,8,,,,,,,,INOVANCE-AM320-BR,p5
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM320-0808TP,01440609,AM320-0808TP,Built in I/Os 8 inputs (selectable sink/source) 8 outputs (source type),8,8,,,,,,,,INOVANCE-AM320-BR,p5
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM401-CPU1608TN,01440032,AM401-CPU1608TN,"16 x high-speed inputs, 8 x high-speed outputs, sink (NPN) type (pluggable spring clamp terminals connector, included), 1 x RS485, 1 x CAN port, 1 x EtherCAT port, 1 x Ethernet port, 1 x USB, supports 4 axes control",16,8,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM401-CPU1608TP-INT,01440170,AM401-CPU1608TP-INT,"16 x high-speed inputs, 8 x high-speed outputs, source (PNP) type (requires connection cable, see below X210-5-X.X), 1 x RS485, 1 x CAN port, 1 x EtherCAT port, 1 x Ethernet port, 1 x USB, supports 4 axes control",16,8,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM402-CPU1608TN,01440031,AM402-CPU1608TN,"16 x high-speed inputs, 8 x high-speed outputs, sink (NPN) type (pluggable spring clamp terminals connector, included), 1 x RS485, 1 x CAN port, 1 x EtherCAT port, 1 x Ethernet port, 1 x USB, supports 8 axes control",16,8,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM402-CPU1608TP-INT,01440166,AM402-CPU1608TP-INT,"16 x high-speed inputs, 8 x high-speed outputs, source (PNP) type (requires connection cable, see below X210-5-X.X), 1 x RS485, 1 x CAN port, 1 x EtherCAT port, 1 x Ethernet port, 1 x USB, supports 8 axes control",16,8,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM403-CPU1608TN,01440126,AM403-CPU1608TN,"16 x high-speed inputs, 8 x high-speed outputs, sink (NPN) type (pluggable spring clamp terminals connector, included), 1 x RS485, 1 x CAN port, 1 x EtherCAT port, 1 x Ethernet port, 1 x USB, supports 16 axes control",16,8,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM521-0808TN,01440477,AM521-0808TN,Built in I/Os 8 inputs (selectable sink/source) 8 outputs (source type),8,8,,,,,,,,INOVANCE-AM320-BR,p5
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM521-0808TP,01440608,AM521-0808TP,Built in I/Os 8 inputs (selectable sink/source) 8 outputs (source type),8,8,,,,,,,,INOVANCE-AM320-BR,p5
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM522-0808TN,01440475,AM522-0808TN,Built in I/Os 8 inputs (selectable sink/source) 8 outputs (source type),8,8,,,,,,,,INOVANCE-AM320-BR,p5
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM522-0808TP,01440610,AM522-0808TP,Built in I/Os 8 inputs (selectable sink/source) 8 outputs (source type),8,8,,,,,,,,INOVANCE-AM320-BR,p5
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM600-CPU1608TN,01440064,AM600-CPU1608TN,"16 x high-speed inputs, 8 x high-speed outputs, sink (NPN) type (pluggable spring clamp terminals connector, included), 2 x RS485, 1 x CAN port, 1 x EtherCAT port, 1 x Ethernet port, 1 x USB, supports 32 axes control",16,8,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_cpu,AM600-CPU1608TP-INT,01440168,AM600-CPU1608TP-INT,"16 x high-speed inputs, 8 x high-speed outputs, source (PNP) type (requires connection cable, see below X210-5-X.X), 2 x RS485, 1 x CAN port,1 x EtherCAT port, 1 x Ethernet port, 1 x USB, supports 32 axes control",16,8,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_cpu,Easy301-0808TN,01440323,Easy301-0808TN,"Built in I/Os 8 inputs (selectable sink/source) and 8 outputs (sink type - available, source type - coming soon) Programming languages LD, SFC, ST , FB/FC (supports encryption functionality)",8,8,,,,,,,,INOVANCE-EASY-BR,p8
+汇川,深圳市汇川技术股份有限公司,plc_cpu,Easy302-0808TN,01440324,Easy302-0808TN,"Built in I/Os 8 inputs (selectable sink/source) and 8 outputs (sink type - available, source type - coming soon) Programming languages LD, SFC, ST , FB/FC (supports encryption functionality)",8,8,,,,,,,,INOVANCE-EASY-BR,p8
+汇川,深圳市汇川技术股份有限公司,plc_cpu,Easy320-0808TN,01440325,Easy320-0808TN,"Built in I/Os 8 inputs (selectable sink/source) and 8 outputs (sink type - available, source type - coming soon) Programming languages LD, SFC, ST , FB/FC (supports encryption functionality)",8,8,,,,,,,,INOVANCE-EASY-BR,p8
+汇川,深圳市汇川技术股份有限公司,plc_cpu,Easy502-0808TN,01440336,Easy502-0808TN,"Built in I/Os 8 inputs (selectable sink/source) and 8 outputs (sink type - available, source type - coming soon) Programming languages LD, SFC, ST , FB/FC (supports encryption functionality)",8,8,,,,,,,,INOVANCE-EASY-BR,p8
+汇川,深圳市汇川技术股份有限公司,plc_cpu,Easy523-0808TN,01440326,Easy523-0808TN,"Built in I/Os 8 inputs (selectable sink/source) and 8 outputs (sink type - available, source type - coming soon) Programming languages LD, SFC, ST , FB/FC (supports encryption functionality)",8,8,,,,,,,,INOVANCE-EASY-BR,p8
+汇川,深圳市汇川技术股份有限公司,plc_sb,GE20-232/485,01480029,GE20-232/485,RS232/485,,,,,,,,,,INOVANCE-AM320-BR,p6
+汇川,深圳市汇川技术股份有限公司,plc_sb,GE20-232/485-RTC,01480035,GE20-232/485-RTC,RS232/485 expansion,,,,,,,,,,INOVANCE-AM320-BR,p6
+汇川,深圳市汇川技术股份有限公司,plc_sb,GE20-2AD1DA-I,01480027,GE20-2AD1DA-I,2 analog inputs and 1,,,,,,,,,,INOVANCE-AM320-BR,p6
+汇川,深圳市汇川技术股份有限公司,plc_sb,GE20-2AD1DA-V,01480028,GE20-2AD1DA-V,2 analog inputs and 1,,,,,,,,,,INOVANCE-AM320-BR,p6
+汇川,深圳市汇川技术股份有限公司,plc_sb,GE20-4DI,01480032,GE20-4DI,4 channel source/sink,,,,,,,,,,INOVANCE-AM320-BR,p6
+汇川,深圳市汇川技术股份有限公司,plc_sb,GE20-4DO-TN,01480033,GE20-4DO-TN,4 channel sink outputs ✓ ✓,,,,,,,,,,INOVANCE-AM320-BR,p6
+汇川,深圳市汇川技术股份有限公司,plc_sb,GE20-CAN-485,01480034,GE20-CAN-485,CAN/RS485,,,,,,,,,,INOVANCE-AM320-BR,p6
+汇川,深圳市汇川技术股份有限公司,plc_sb,GE20-RTC,01480031,GE20-RTC,RTC expansion card ✓,,,,,,,,,,INOVANCE-AM320-BR,p6
+汇川,深圳市汇川技术股份有限公司,plc_sb,GE20-TF,01480030,GE20-TF,TF expansion card ✓ 12 13,,,,,,,,,,INOVANCE-AM320-BR,p6
+汇川,深圳市汇川技术股份有限公司,plc_dq,GL10-0016ER-INT,01440193,GL10-0016ER-INT,16 x relay outputs module,,16,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_dq,GL10-0016ETN-INT,01440195,GL10-0016ETN-INT,"16 x sink (NPN) transistor outputs module, screw terminals",,16,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_dq,GL10-0016ETP-INT,01440199,GL10-0016ETP-INT,"16 x source (PNP) transistor outputs module, screw terminals",,16,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_dq,GL10-0032ETN-INT,01440217,GL10-0032ETN-INT,"32 x sink (NPN) transistor outputs module, pluggable spring clamp terminals",,32,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_di,GL10-1600END-INT,01440198,GL10-1600END-INT,"16 x source (PNP)/sink (NPN) digital inputs module, screw terminals",16,,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_di,GL10-3200END-INT,01440216,GL10-3200END-INT,"32 x source (PNP)/sink(NPN) digital inputs module, pluggable spring clamp terminals",32,,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_ai,GL10-4AD-INT,01440197,GL10-4AD-INT,"4 x analog inputs module, screw terminals",,,4,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_aq,GL10-4DA-INT,01440192,GL10-4DA-INT,"4 x analog outputs module, screw terminals",,,,4,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_rtd,GL10-4PT-INT,01440258,GL10-4PT-INT,"4 x channel thermal resistance inputs temperature detection module, screw terminals",,,4,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_tc,GL10-4TC-INT,01440263,GL10-4TC-INT,"4 x channel thermocouple inputs temperature detection module, screw terminals",,,4,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_tc,GL10-8TC-INT,01440261,GL10-8TC-INT,"8 x channel thermocouple inputs temperature detection module, screw terminals",,,8,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_ps,GL10-PS2-INT,01440196,GL10-PS2-INT,"Power supply module, input: 220 VAC, output: 2 A/ 24 VDC",,,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_im,GL10-RTU-COP-INT,01440251,GL10-RTU-COP-INT,"CANopen communication module, DB9 female",,,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_im,GL10-RTU-ECTA-INT,01440194,GL10-RTU-ECTA-INT,"EtherCAT (auto scan) communication module, RJ45 LAN port",,,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_dq,GL20-0008ER,01440334,GL20-0008ER,Relay outputs 8 x relay outputs module. Response time 15 ms,,8,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_dq,GL20-0008ETN,01440379,GL20-0008ETN,8 x sink (NPN) transistor outputs module. Response time 100 µs,,8,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_dq,GL20-0008ETP,01440380,GL20-0008ETP,8 x source (PNP) transistor outputs module. Response time 100 µs,,8,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_dq,GL20-0016ETN,01440293,GL20-0016ETN,16 x sink (NPN) transistor outputs module. Response time 100 µs,,16,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_dq,GL20-0016ETP,01440292,GL20-0016ETP,16 x source (PNP) transistor outputs module. Response time 100 µs,,16,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_dq,GL20-0032-ETN,01440467,GL20-0032-ETN,32 x sink (NPN) transistor outputs module. Response time 100 µs,,32,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_dq,GL20-0032ETN-M,01440377,GL20-0032ETN-M,32 x sink (NPN) transistor outputs module. Response time 100 µs (Requires T024-K,,32,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_di,GL20-0800END,01440381,GL20-0800END,8 x source (PNP)/sink (NPN) digital inputs module. Input filter from,8,,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_dio,GL20-0808ETN,01440339,GL20-0808ETN,8 x sink (NPN) digital inputs and 8 x sink (NPN) transistor outputs module. Response,8,8,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_di,GL20-1600END,01440291,GL20-1600END,16 x source (PNP)/sink (NPN) digital inputs module. Input filter from,16,,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_di,GL20-3200END,01440466,GL20-3200END,32 x source (PNP)/sink (NPN) digital inputs module. Input filter from,32,,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_di,GL20-3200END-M,01440378,GL20-3200END-M,32 x source (PNP)/sink (NPN) digital inputs module. Input filter from 0.25 ms to,32,,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_dio,GL20-3232ETN-M,01440290,GL20-3232ETN-M,32 x source (PNP)/sink (NPN) digital inputs and 32 x sink (NPN) transistor outputs,32,32,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_ai,GL20-4AD,01440288,GL20-4AD,"Analog inputs 4 x analog inputs module (resolution 16 bits, sampling time 250 µs)",,,4,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_aq,GL20-4DA,01440287,GL20-4DA,"Analog outputs 4 x analog outputs module (resolution 16 bits, sampling time 250 µs)",,,,4,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_rtd,GL20-4PT,01440337,GL20-4PT,"4 x channel thermal resistance inputs temperature detection module (Pt100, Pt500",,,4,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_tc,GL20-4TC,01440338,GL20-4TC,4 x channel thermocouple inputs temperature detection module (thermocouple type:,,,4,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_ps,GL20-PS2,01440351,GL20-PS2,Extra power supply module. The rated current of the internal bus of the coupler is 2 A.,,,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_im,GL20-RTU-ECT,01440286,GL20-RTU-ECT,EtherCAT slave bus coupler. Up to 16 expansion modules can be added,,,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_im,GL20-RTU-PN,01440289,GL20-RTU-PN,PROFINET slave bus coupler. Up to 16 expansion modules can be added,,,,,,,,,,INOVANCE-AM320-BR,p11
+汇川,深圳市汇川技术股份有限公司,plc_dio,GR10-0808ETNE-INT,01440249,GR10-0808ETNE-INT,"8 x digital inputs and 8 x transistor outputs, sink (NPN) type, EtherCAT slave station module, pluggable spring clamp terminals",8,8,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_dio,GR10-1616ETNE-INT,01440079,GR10-1616ETNE-INT,"16 x digital inputs and 16 x transistor outputs, sink (NPN) type, EtherCAT slave station module, pluggable spring clamp terminals",16,16,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_tm,GR10-2HCE-INT,01440206,GR10-2HCE-INT,"Series programmable controller 2 channel ABZ high speed count EtherCAT slave station module, pluggable spring clamp terminals",,,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_tm,GR10-2PHE-INT,01440256,GR10-2PHE-INT,"2 x channel high-speed difference pulse output EtherCAT slave station module, pluggable spring clamp terminals Yes",,,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_ai,GR10-4ADE-INT,01440254,GR10-4ADE-INT,"4 x analog inputs EtherCAT slave station module, pluggable spring clamp terminals",,,4,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_aq,GR10-4DAE-INT,01440262,GR10-4DAE-INT,"4 x analog outputs EtherCAT slave station module, pluggable spring clamp terminals",,,,4,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_tm,GR10-4PME-INT,01440252,GR10-4PME-INT,"4 x channel positioning output EtherCAT slave station module, pluggable spring clamp terminals",,,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_tm,GR10-8PBE-INT,01440250,GR10-8PBE-INT,"8 x channel capture probe EtherCAT slave station module, pluggable spring clamp terminals",,,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_tc,GR10-8TCE-INT,01440257,GR10-8TCE-INT,"8 x channel thermocouple inputs EtherCAT slave station module, pluggable spring clamp terminals",,,8,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,net_acc,GR10-EC-6SW-INT,01440259,GR10-EC-6SW-INT,"6 x channel EtherCAT branch module (1 EtherCAT input and 5 EtherCAT outputs), RJ45 LAN port",,,,,,,,,,INOVANCE-AM600-BR,p10
+汇川,深圳市汇川技术股份有限公司,plc_cpu,H5U-1614MTD,01440087,H5U-1614MTD,16 DI (with 4 x 200 kHz channels) 14 DO (with 4 x 200 kHz channels),16,14,,,,,,,,INOVANCE-H5U-FL,p3

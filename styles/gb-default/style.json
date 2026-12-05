@@ -1,0 +1,41 @@
+{
+ "name": "gb-default",
+ "display_name": "国标默认（A3 横，GB/T 4728 符号）",
+ "scale": 1.0,
+ "paper": "A3",
+ "frame": {
+  "type": "builtin",
+  "binding": 25.0,
+  "margin": 5.0,
+  "zones": true,
+  "title_w": 180.0,
+  "title_h": 40.0
+ },
+ "titleblock_fields": {
+  "company": "{company}",
+  "project": "{project}",
+  "subproject": "{subproject}",
+  "drawing_set": "{drawing_set}",
+  "title": "{title}",
+  "drawing_no": "{drawing_no}",
+  "stage": "{stage}",
+  "scale": "{scale}",
+  "date": "{date}",
+  "sheet": "第{page}张 共{pages}张",
+  "paper": "{paper}",
+  "rev": "{rev}"
+ },
+ "layout": {
+  "system": "vbus_hfeeder",
+  "feeder_pitch": 8.2,
+  "phase_rotation": [
+   "L1",
+   "L2",
+   "L3"
+  ]
+ },
+ "output": {
+  "mode": "per_sheet",
+  "dxf_version": "R2018"
+ }
+}

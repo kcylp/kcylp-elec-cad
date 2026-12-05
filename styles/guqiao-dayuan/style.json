@@ -1,0 +1,402 @@
+{
+ "name": "guqiao-dayuan",
+ "display_name": "参考风格：热控电源图纸.dxf",
+ "scale": 100.0,
+ "scale_label": "1:100",
+ "paper": "A3",
+ "font": {
+  "name": "长仿宋体",
+  "font": "simfang.ttf",
+  "bigfont": "",
+  "width": 0.8
+ },
+ "extra_text_styles": [
+  {
+   "name": "GW_压力管道字体",
+   "font": "simfang.ttf",
+   "bigfont": "",
+   "width": 0.7
+  },
+  {
+   "name": "GW_大院图框字体",
+   "font": "simfang.ttf",
+   "bigfont": "",
+   "width": 0.7
+  },
+  {
+   "name": "长仿宋体",
+   "font": "simfang.ttf",
+   "bigfont": "",
+   "width": 1.0
+  }
+ ],
+ "block_layers": [
+  {
+   "name": "GW_图框线",
+   "color": 7,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  },
+  {
+   "name": "0",
+   "color": 7,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  },
+  {
+   "name": "GW_图框属性",
+   "color": 7,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  },
+  {
+   "name": "GW_勿动",
+   "color": 7,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  },
+  {
+   "name": "图框",
+   "color": 7,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  }
+ ],
+ "frame": {
+  "type": "block",
+  "block": "大院标准无会签_横框_A3_标准图框_GW",
+  "file": "titleblock.dxf",
+  "block_scale": 1.0,
+  "insert": [
+   0.0,
+   0.0
+  ],
+  "attribs": [
+   "项目名称",
+   "套图名称",
+   "图纸名称",
+   "图号",
+   "日期",
+   "版次",
+   "比例",
+   "第几页",
+   "共几页"
+  ],
+  "draw_area": [
+   26.0,
+   6.0,
+   414.0,
+   291.0
+  ],
+  "keepout": [
+   [
+    252.0,
+    0.0,
+    420.0,
+    54.1
+   ]
+  ],
+  "attr_cells": {
+   "项目名称": [
+    295.0,
+    43.0,
+    415.0,
+    55.0
+   ],
+   "项目名称1": [
+    295.0,
+    43.0,
+    415.0,
+    55.0
+   ],
+   "项目名称2": [
+    295.0,
+    43.0,
+    415.0,
+    55.0
+   ],
+   "套图名称": [
+    295.0,
+    18.0,
+    355.0,
+    43.0
+   ],
+   "套图名称1": [
+    295.0,
+    18.0,
+    355.0,
+    43.0
+   ],
+   "套图名称2": [
+    295.0,
+    18.0,
+    355.0,
+    43.0
+   ],
+   "图纸名称": [
+    295.0,
+    5.0,
+    355.0,
+    18.0
+   ],
+   "图纸名称1": [
+    295.0,
+    5.0,
+    355.0,
+    18.0
+   ],
+   "图纸名称2": [
+    295.0,
+    5.0,
+    355.0,
+    18.0
+   ],
+   "图号": [
+    355.0,
+    30.0,
+    415.0,
+    43.0
+   ],
+   "重量": [
+    375.0,
+    18.0,
+    395.0,
+    24.0
+   ],
+   "日期": [
+    265.0,
+    5.0,
+    295.0,
+    11.0
+   ],
+   "版次": [
+    251.0,
+    5.0,
+    265.0,
+    11.0
+   ],
+   "比例": [
+    395.0,
+    18.0,
+    415.0,
+    24.0
+   ],
+   "第几页": [
+    355.0,
+    18.0,
+    375.0,
+    24.0
+   ],
+   "共几页": [
+    355.0,
+    24.0,
+    375.0,
+    30.0
+   ],
+   "图幅": [
+    355.0,
+    0.0,
+    415.0,
+    18.0
+   ],
+   "出图章1": [
+    338.2,
+    56.8,
+    413.2,
+    97.8
+   ],
+   "注册章1": [
+    349.2,
+    99.8,
+    413.2,
+    127.8
+   ],
+   "总经理1签名": [
+    281.0,
+    11.0,
+    295.0,
+    17.0
+   ],
+   "总工程师1签名": [
+    281.0,
+    17.0,
+    295.0,
+    23.0
+   ],
+   "项目负责人1签名": [
+    281.0,
+    23.0,
+    295.0,
+    29.0
+   ],
+   "审定人1签名": [
+    281.0,
+    29.0,
+    295.0,
+    35.0
+   ],
+   "专业负责人1签名": [
+    251.0,
+    17.0,
+    265.0,
+    23.0
+   ],
+   "审核人1签名": [
+    251.0,
+    11.0,
+    265.0,
+    17.0
+   ],
+   "校核人1签名": [
+    251.0,
+    23.0,
+    265.0,
+    29.0
+   ],
+   "设计人2签名": [
+    251.0,
+    29.0,
+    265.0,
+    35.0
+   ],
+   "设计人1签名": [
+    251.0,
+    29.0,
+    265.0,
+    35.0
+   ]
+  },
+  "attr_place": {
+   "第几页": [
+    364.73,
+    21.04,
+    3.85
+   ],
+   "共几页": [
+    364.88,
+    27.15,
+    3.85
+   ]
+  }
+ },
+ "layers": {
+  "text": {
+   "name": "文字",
+   "color": 3,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  },
+  "dim": {
+   "name": "02中心线",
+   "color": 7,
+   "lineweight": 18,
+   "linetype": "CENTER"
+  },
+  "device": {
+   "name": "ELEMENT",
+   "color": 3,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  },
+  "power": {
+   "name": "WIRE-系统",
+   "color": 4,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  },
+  "bus": {
+   "name": "WIRE-母线",
+   "color": 6,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  },
+  "feeder": {
+   "name": "WIRE-照明",
+   "color": 1,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  },
+  "text_sig": {
+   "name": "SIG_TEXT",
+   "color": 7,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  },
+  "comm": {
+   "name": "T-EQUP-COMM",
+   "color": 7,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  },
+  "frame": {
+   "name": "0",
+   "color": 7,
+   "lineweight": -3,
+   "linetype": "Continuous"
+  }
+ },
+ "lines": {
+  "power": {
+   "layer": "power",
+   "width": 0.29
+  },
+  "bus": {
+   "layer": "bus",
+   "width": 0.84
+  },
+  "feeder": {
+   "layer": "feeder",
+   "width": 0.35
+  }
+ },
+ "text": {
+  "title": {
+   "h": 3.6
+  },
+  "heading": {
+   "h": 3.2
+  },
+  "desc": {
+   "h": 2.9
+  },
+  "note": {
+   "h": 2.9
+  },
+  "model": {
+   "h": 2.9
+  },
+  "cable": {
+   "h": 2.9
+  },
+  "phase": {
+   "h": 2.9
+  },
+  "tag": {
+   "h": 2.9
+  },
+  "table_head": {
+   "h": 2.6
+  },
+  "table": {
+   "h": 2.3
+  },
+  "small": {
+   "h": 2.3
+  }
+ },
+ "symbols": {},
+ "titleblock_fields": {
+  "项目名称": "{project}",
+  "套图名称": "{drawing_set}",
+  "图纸名称": "{title}",
+  "图号": "{drawing_no}",
+  "日期": "{date}",
+  "版次": "{rev}",
+  "比例": "{scale}",
+  "第几页": "{page}",
+  "共几页": "{pages}"
+ },
+ "layout": {
+  "system": "vbus_hfeeder"
+ }
+}

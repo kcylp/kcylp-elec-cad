@@ -1,0 +1,47 @@
+﻿brand,maker,type,order_no,name,spec,di,dq,ai,aq,w,h,d,supply,out_type,source_id,page
+西门子,西门子(中国)有限公司,plc_cpu,6ES7288-1SR20-0AA1,S7-200 SMART CPU SR20,标准型 CPU 模块，继电器输出，220 V AC 或 110 V DC 供电，12 输入/8 输出，集成 PN 端口,12,8,,,90,100,81,85-264VAC,RLY,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_cpu,6ES7288-1ST20-0AA1,S7-200 SMART CPU ST20,标准型 CPU 模块，晶体管输出，24 V DC，12 输入/8 输出，集成 PN 端口,12,8,,,90,100,81,24VDC,DC,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_cpu,6ES7288-1SR30-0AA1,S7-200 SMART CPU SR30,标准型 CPU 模块，继电器输出，220 V AC 或 110 V DC 供电，18 输入/12 输出，集成 PN 端口,18,12,,,110,100,81,85-264VAC,RLY,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_cpu,6ES7288-1ST30-0AA1,S7-200 SMART CPU ST30,标准型 CPU 模块，晶体管输出，24 V D，18 输入/12 输出，集成 PN 端口,18,12,,,110,100,81,24VDC,DC,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_cpu,6ES7288-1SR40-0AA1,S7-200 SMART CPU SR40,标准型 CPU 模块，继电器输出，220 V AC 或 110 V DC 供电，24 输入/16 输出，集成 PN 端口,24,16,,,125,100,81,85-264VAC,RLY,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_cpu,6ES7288-1ST40-0AA1,S7-200 SMART CPU ST40,标准型 CPU 模块，晶体管输出，24 V DC，24 输入/16 输出，集成 PN 端口,24,16,,,125,100,81,24VDC,DC,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_cpu,6ES7288-1SR60-0AA1,S7-200 SMART CPU SR60,标准型 CPU 模块，继电器输出，220 V AC 或 110 V DC 供电，36 输入/24 输出，集成 PN 端口,36,24,,,175,100,81,85-264VAC,RLY,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_cpu,6ES7288-1ST60-0AA1,S7-200 SMART CPU ST60,标准型 CPU 模块，晶体管输出，24 V DC，36 输入/24 输出，集成 PN 端口,36,24,,,175,100,81,24VDC,DC,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_cpu,6ES7288-1CR20-0AA1,S7-200 SMART CPU CR20s,经济型 CPU 模块，继电器输出，220 V AC 或 110 V DC 供电，12 输入/8 输出,12,8,,,90,100,81,85-264VAC,RLY,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_cpu,6ES7288-1CR30-0AA1,S7-200 SMART CPU CR30s,经济型 CPU 模块，继电器输出，220 V AC 或 110 V DC 供电，18 输入/12 输出,18,12,,,110,100,81,85-264VAC,RLY,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_cpu,6ES7288-1CR40-0AA1,S7-200 SMART CPU CR40s,经济型 CPU 模块，继电器输出，220 V AC 或 110 V DC 供电，24 输入/16 输出,24,16,,,125,100,81,85-264VAC,RLY,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_cpu,6ES7288-1CR60-0AA1,S7-200 SMART CPU CR60s,经济型 CPU 模块，继电器输出，220 V AC 或 110 V DC 供电，36 输入/24 输出,36,24,,,175,100,81,85-264VAC,RLY,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_di,6ES7288-2DE08-0AA0,S7-200 SMART EM DE08,数字量输入模块，8 x 24 V DC 输入,8,,,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_di,6ES7288-2DE16-0AA0,S7-200 SMART EM DE16,数字量输入模块， 16×24 V DC 输入,16,,,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_dq,6ES7288-2DR08-0AA0,S7-200 SMART EM DR08,数字量输出模块，8 x 继电器输出,,8,,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_dq,6ES7288-2DT08-0AA0,S7-200 SMART EM DT08,数字量输出模块，8 x 24 V DC 输出,,8,,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_dq,6ES7288-2QT16-0AA0,S7-200 SMART EM QT16,数字量输出模块，16×24 V DC 输出,,16,,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_dq,6ES7288-2QR16-0AA0,S7-200 SMART EM QR16,数字量输出模块， 16×继电器输出,,16,,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_dio,6ES7288-2DR16-0AA0,S7-200 SMART EM DR16,数字量输入/输出模块，8 x 24 V DC 输入/8 x 继电器输出,8,8,,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_dio,6ES7288-2DR32-0AA0,S7-200 SMART EM DR32,数字量输入/输出模块，16×24 V DC 输入/16 x 继电器输出,16,16,,,70,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_dio,6ES7288-2DT16-0AA0,S7-200 SMART EM DT16,数字量输入/输出模块，8 x 24 V DC 输入/8 x 24 V DC 输出,8,8,,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_dio,6ES7288-2DT32-0AA0,S7-200 SMART EM DT32,数字量输入/输出模块，16 x 24 V DC 输入/16 x 24 V DC 输出,16,16,,,70,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_ai,6ES7288-3AE04-0AA0,S7-200 SMART EM AE04,模拟量输入模块，4 输入,,,4,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_ai,6ES7288-3AE08-0AA0,S7-200 SMART EM AE08,模拟量输入模块，8 输入,,,8,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_aq,6ES7288-3AQ02-0AA0,S7-200 SMART EM AQ02,模拟量输出模块，2 输出,,,,2,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_aq,6ES7288-3AQ04-0AA0,S7-200 SMART EM AQ04,模拟量输出模块，4 输出,,,,4,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_aio,6ES7288-3AM03-0AA0,S7-200 SMART EM AM03,模拟量输入/输出模块，2 输入/1 输出,,,2,1,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_aio,6ES7288-3AM06-0AA0,S7-200 SMART EM AM06,模拟量输入/输出模块，4 输入/2 输出,,,4,2,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_rtd,6ES7288-3AR02-0AA0,S7-200 SMART EM AR02,热电阻输入模块，2 通道,,,2,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_rtd,6ES7288-3AR04-0AA0,S7-200 SMART EM AR04,热电阻输入模块，4 输入,,,4,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_tc,6ES7288-3AT04-0AA0,S7-200 SMART EM AT04,热电偶输入模块，4 通道,,,4,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_cm,6ES7288-7DP01-0AA0,S7-200 SMART EM DP01,PROFIBUS-DP 从站模块,,,,,70,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_sb,6ES7288-5CM01-0AA0,S7-200 SMART SB CM01,通信信号板，RS485/RS232,,,,,35,52.2,16,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_sb,6ES7288-5DT04-0AA0,S7-200 SMART SB DT04,数字量扩展信号板，2 x 24 V DC 输入/2 x 24 V DC 输出,2,2,,,35,52.2,16,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_sb,6ES7288-5AE01-0AA0,S7-200 SMART SB AE01,模拟量扩展信号板，1×12 位模拟量输入,,,1,,35,52.2,16,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_sb,6ES7288-5AQ01-0AA0,S7-200 SMART SB AQ01,模拟量扩展信号板，1 x 12 位模拟量输出,,,,1,35,52.2,16,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_sb,6ES7288-5BA01-0AA0,S7-200 SMART SB BA01,电池信号板，支持 CR1025 纽扣电池（电池单独购买）,,,,,35,52.2,16,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_acc,6ES7288-6EC01-0AA0,S7-200 SMART I/O,扩展电缆  S7-200 SMART I/O 扩展电缆，长度 1 米,,,,,,,,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,psu,6ES7288-0CD10-0AA0,S7-200 SMART PM207,S7-200 SMART 配套电源，24 V DC/3 A,,,,,45,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,psu,6ES7288-0ED10-0AA0,S7-200 SMART PM207,S7-200 SMART 配套电源，24 V DC/5 A,,,,,60,100,81,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,psu,6ES7288-0KD10-0AA0,S7-200 SMART PM207,S7-200 SMART 配套电源，24V DC/10A,,,,,60,125,125,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,switch,6GK7277-1AA00-0AA0,S7-200 SMART CSM1277,以太网交换机，4 端口,,,,,,,,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,switch,6GK5005-0BA00-1AB2,S7-200 SMART SCALANCE,XB005 以太网交换机，5 端口,,,,,,,,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,plc_acc,6ES7901-3DB30-0XA0,S7-200 SMART USB/PPI,电缆 S7-200 SMART 经济型 CPU 编程电缆，USB 接口,,,,,,,,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,hmi,6AV6648-0DC11-3AX0,S7-200 SMART SMART 700 IE V4,新一代 SMART LINE 触摸屏，7 寸，16M 色，集成以太网口和串口，USB 接口，RTC，归档记录功能,,,,,,,,,,SIEMENS-S7200SMART-CAT,p39 订货数据
+西门子,西门子(中国)有限公司,hmi,6AV6648-0DE11-3AX0,S7-200 SMART SMART 1000 IE V4,新一代 SMART LINE 触摸屏，10 寸，16M 色，集成以太网口和串口，USB 接口，RTC，归档记录功能,,,,,,,,,,SIEMENS-S7200SMART-CAT,p39 订货数据

@@ -1,0 +1,275 @@
+=== p1
+File Name:HDR-60-SPEC   2026-10-09
+■ 
+
+
+
+
+
+℃℃
+
+
+
+■ 
+■  
+60W  Ultra Slim Step Shape DIN Rail HDR-60  series
+
+
+
+   
+‧Ultra slim design with 52.5mm(
+‧
+‧
+‧Ⅱ
+‧ass LPS (Limited power source)
+‧
+‧ /
+‧ooling by free air convection (working temperature:-30~+70°C)
+‧DIN rail TS-35/7.5 or 15 mountable
+‧ED indicator for power on
+‧
+‧
+‧ 
+‧
+‧
+‧
+■ 
+Bauar
+Sicherheit
+egel gema
+t gepruft
+od
+be
+www.
+ID 2000000000
+tuv.com
+wac g
+o s
+UL508 BS EN/EN61558UL62368-1 IEC62368-1
+ TPTC004 AS/NZS60950-1
+https://www.meanwell.com/serviceGTIN.aspx
+■ 
+THOMAS SAMUEL
+THOMAS SAMUEL
+(NOTE 6)
+IS13252
+User’s Manual
+Click Me
+=== p2
+File Name:HDR-60-SPEC   2026-10-09
+SPECIFICATION 
+HDR-60  series
+HDR-60-5 HDR-60-12 HDR-60-15 HDR-60-24MODEL
+DC VOLTAGE
+RATED CURRENT
+CURRENT RANGE
+RATED POWER
+OUTPUT VOLTAGE ADJ. RANGE
+LINE REGULATION
+LOAD REGULATION
+SETUP, RISE TIME
+HOLD UP TIME (Typ.)
+VOLTAGE RANGE
+FREQUENCY RANGE
+EFFICIENCY (Typ.)
+AC CURRENT (Typ.)
+INPUT
+INRUSH CURRENT (Typ.)
+SAFETY STANDARDS
+WORKING HUMIDITY
+WORKING TEMP.
+STORAGE TEMP., HUMIDITY
+TEMP. COEFFICIENT
+VIBRATION
+MTBF
+DIMENSIONOTHERS
+NOTE
+PACKING
+OVERLOAD          
+OVER VOLTAGE
+5V 12V 15V 24V
+6.5A 4.5A 4A 2.5A
+0 ~6.5A 0 ~ 4.5A 0 ~ 4A 0 ~ 2.5A
+54W 60W 60W
+80mVp-p 120mVp-p 120mVp-p
+13.5 ~ 18V
+150mVp-p
+21.6 ~ 29V
+±2.0% ±1.0% ±1.0% ±1.0%
+10.8 ~ 13.8V5.0 ~ 5.5V
+±1.0% ±1.0% ±1.0% ±1.0%
+±1.0% ±1.0% ±1.0% ±1.0%
+500ms, 50ms/230VAC          500ms, 50ms/115VAC at full load
+30ms/230VAC         12ms/115VAC at full load
+85 ~ 264VAC  (277VAC operational )         120 ~ 370VDC   (390VDC operational )          
+47 ~ 63Hz
+85% 88% 89% 90%
+1.2A/115VAC          0.8A/230VAC
+COLD START 30A/115VAC          60A/230VAC
+105 ~ 160% rated output power
+H , recovers automatically after fault condition is removediccup mode when output voltage <50%
+5.75 ~ 6.75V 
+Protection type : Shut down o/p voltage, re-power on to recover
+14.2 ~ 16.2V 18.8 ~ 22.5V 30 ~ 36V 
+-30 ~ +70℃ (Refer to "Derating Curve")
+20 ~ 90% RH non-condensing
+-40 ~ +85℃, 10 ~ 95% RH non-condensing
+±0.03%/℃ (0 ~ 50℃) RH non-condensing
+10 ~ 500Hz, 2G 10min./1cycle, period for 60min. each along X, Y, Z axes; Mounting: Compliance to IEC60068-2-6
+52.5*90*54.5mm (W*H*D)
+190g;60pcs/13Kg/0.91CUFT
+RIPPLE & NOISE (max.)  Note.2
+VOLTAGE TOLERANCE  Note.3
+ENVIRONMENT
+PROTECTION
+SAFETY &
+EMC
+(Note 4)
+WITHSTAND VOLTAGE
+ISOLATION RESISTANCE
+I/P-O/P:4KVAC     
+I/P-O/P:100M Ohms / 500VDC / 25℃/ 70% RH
+HDR-60-48
+48V
+1.25A
+0 ~ 1.25A
+60W
+240mVp-p
+43.2 ~ 55.2V
+±1.0%
+±1.0%
+±1.0%
+91%
+56.5 ~ 64.8V 
+32.5W
+UL62368-1, UL508, TUV BS EN/EN61558-2-16 , IEC62368-1, , BSMI CNS15598-1, , BS EN/EN61558-1 EAC TP TC 004
+BIS IS13252(Part1): 2010/IEC 60950-1:2005(NOTE 6) a BS EN/pproved; Design refer to EN62368-1 
+1. All parameters NOT specially mentioned are measured at 230VAC input, rated load and 25℃ of ambient temperature.
+2. Ripple & noise are measured at 20MHz of bandwidth by using a 12" twisted pair-wire terminated with a 0.1  & 47  parallel capacitor.μF μF
+3. Tolerance : includes set up tolerance, line regulation and load regulation.
+4. The power supply is considered a component which will be installed into a final equipment. The final equipment must be re-confirmed that it still meets
+    EMC directives. For guidance on how to perform these EMC tests, please refer to “EMI testing of component power supplies.”
+    (as available on https://www.meanwell.com//Upload/PDF/EMI_statement_en.pdf )
+5. The ambient temperature derating of 3.5℃/1000m with fanless models and of 5℃/1000m with fan models for operating altitude higher than 2000m(6500ft).
+6. Some model may not have the BIS logo, please contact your MEAN WELL sales for more information.
+ https://www.meanwell.com/serviceDisclaimer.aspx※ Product Liability Disclaimer：For detailed information, please refer to  
+    
+BS EN/ BS EN/ BS EN/EN55035,  EN61000-6-2, EN61204-3
+EMC IMMUNITY
+EMC EMISSION
+Parameter
+Conducted
+Radiated
+Harmonic Current
+Voltage Flicker
+Standard
+BS EN/EN55032(CISPR32), CNS15936
+BS EN/EN61000-3-2
+Test Level / Note
+Class B
+-------BS EN/EN61000-3-3
+Class B
+Class A
+Parameter
+ESD
+Radiated Susceptibility
+EFT/Burest
+Surge
+Standard
+ BS EN/EN61000-4-2
+Test Level /Note
+Level 3, 8KV air; Level 2, 4KV contact, criteria A
+Level 4,2KV/L-N, criteria A
+Conducted
+Magnetic Field
+ BS EN/EN61000-4-3
+ BS EN/EN61000-4-4
+ BS EN/EN61000-4-6
+ BS EN/EN61000-4-5
+ BS EN/EN61000-4-8
+ BS EN/EN61000-4-11Voltage Dips and interruptions
+Level 3, criteria A
+Level 3, criteria A
+Level 3, criteria A
+Level 4, criteria A
+ BS EN/EN55032(CISPR32), CNS15936
+OPERATING ALTITUDE 2000 meters
+60W  Ultra Slim Step Shape DIN Rail
+＞95% dip 0.5 periods, 30% dip 25 periods,
+＞95% interruptions 250 periods
+OVER VOLTAGE CATEGORY  ;According to EN61558, EN50178,EN60664-1, EN62477-1;altitude up to 2000 metersⅢ
+Constant current limiting  recovers automatically after fault condition is removed 
+3524.8K hrs min.      Telcordia SR-332 (Bellcore) ; 927.6K hrs min.      MIL-HDBK-217F (25℃)
+=== p3
+File Name:HDR-60-SPEC   2026-10-09
+PWM
+CIRCUIT
+DETECTION
+O.L.P.
+EMI
+FILTER
+RECTIFIERS
+&
+FILTER
+POWER
+SWITCHING
+FILTER
+&
+RECTIFIERS +V
+-VI/P
+CONTROL
+O.V.P.
+-30 0 10 20 30 40 50 60 70 (VERTICAL)
+20
+40
+60
+80
+100
+AMBIENT TEMPERATURE (℃)
+LOAD (%)
+Derating Curve Output Derating VS Input Voltage
+50
+60W  Ultra Slim Step Shape DIN Rail HDR-60  series
+Block Diagram
+INPUT VOLTAGE (VAC) 60Hz
+85 10095 120115 160140 200180 240220 277
+LOAD (%)
+90
+100
+80
+70
+60
+50
+40
+(operational)
+264
+=== p4
+File Name:HDR-60-SPEC   2026-10-09
+Mechanical Speciﬁcation
+Installation Manual
+90
+63.65
+45.15
+60W  Ultra Slim Step Shape DIN Rail HDR-60  series
+58.4
+54.5
+Terminal Pin No.  Assignment
+Pin No. Pin No.
+3,4
+1,2 5
+6
+Assignment Assignment
++V
+-V
+AC/N
+AC/L
+ADMISSIBLE DIN-RAIL:TS35/7.5 OR TS35/15
+35
+Please refer to : http://www.meanwell.com/manual.html
+Case No.HDR-60
+52.5
+1 2
+5
+3 4
+6
+(Unit: mm , tolerance ± 0.5mm)

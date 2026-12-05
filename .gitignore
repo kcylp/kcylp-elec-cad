@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.python/
+
+# 构建与产物
+dist/
+out/
+out_*/
+_chk/
+_staging/
+.pytest_cache/
+
+# 启动器（安装时生成）
+kcylp.cmd
+kcylp.sh
+
+# Office 临时文件
+~$*
+*.tmp
+
+# 厂家样本 PDF 原件（体积大，官方 URL 与 sha256 已登记在 catalog/sources.csv）
+catalog/sources/*.pdf

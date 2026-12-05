@@ -1,0 +1,538 @@
+=== p1
+001
+A.1 NXB Series General descriptionP-
+NXB-63 Miniature circuit breaker
+1. General description
+=== p2
+002
+A.1 NXB SeriesGeneral description P-
+NXB-63 Miniature circuit breaker
+
+=== p3
+003
+A.1 NXB Series Technical dataP-
+Circuit breaker and switch parameters
+Product model NXB-40 NXB-63 NXB-63H NXB-63G NXB-63S NXB-80 NXB-125 NXB-125G NXHB-125
+Compliant standards IEC/EN60898-1 IEC/EN60898-1 IEC/EN60898-1 IEC/EN 60947-2、VC8036、
+SANS 556-1、SANS 60947-2 IEC/EN60898-1 IEC/EN60898-1 IEC60947-2 IEC60898-1 IEC60947-3
+Rated current (A) 6~40 1~63 1~63 1~63 1~63 70A, 80A 63~125 63 、 80 、 100(1P 、 2P 、 3P 、
+4P),125(1P、2P) 63~125
+Rated voltage (V~) 230 240/415 240/415 240/415 240/415 230/400 230/400 230/400 230/400
+Rated frequency (Hz) 50/60 50/60 50/60 50/60 50/60 50/60 50/60 50/60 50
+Number of poles 1P+N 1P , 1P+N, 2P , 3P , 3P+N, 4P1P , 1P+N, 2P , 3P , 3P+N, 4P1P , 2P , 3P , 4P 1P , 1P+N, 2P , 3P , 3P+N, 4P 1P , 1P+N, 2P , 3P , 3P+N, 4P 1P , 2P , 3P , 4P 1P , 2P , 3P , 4P 1P , 2P , 3P , 4P
+Mechanical life (cycles) 20000 20000 20000 20000 20000 20000 20000 20000 10000
+Electrical life (cycles) 10000 10000 10000 10000 10000 6000 6000(In≤100A), 4000(In>100A) 6000(In≤100A), 4000(In>100A) 3000
+Rated short-circuit breaking capacity Icu (A) 4500 6000 10000 6000 4500 6000 10000 10000 20Ie
+Short-circuit breaking capacity Ics (A) 4500 6000 7500 6000 4500 6000 7500 7500 3Ie
+Rated impulse withstand voltage (1.2/50)(kV) 4 4 4 4 4 4 4 4 6
+Dielectric test voltage (V) (Power frequency 1 minute) 
+2000
+(Power frequency 1 minute) 
+2000
+(Power frequency 1 minute) 
+2000 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 1890 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 1890
+Anti-humid and heat properties (IEC60068-2-
+30:55℃ /90~96%,25℃ /95~100%) 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles
+Terminals
+Minimum cross section (mm
+2
+) 1 1 1 1 1 25 16 16 1
+Maximum cross section (mm
+2
+) 10 25 25 25 25 25 50 50 50
+Standard connection torque (N·m) 1.5 2 2 2 2 3.5 3.5 3.5 3.5
+Maximum withstand torque (N m) 2.0 2.5 2.5 2.5 2.5 4 4 4 4
+Wire insertion depth (mm) 10 12.5 11 12.5 12.5 15 15 15 15
+Reference temperature for setting of thermal element (℃ ) 30 30 30 40 30 30 30 30 30
+Operating ambient temperature (℃ ) -35~+70 -35~+70 -35~+70 -35~+70 -35~+70 -35~+70 -35~+70 -35~+70 -35~+70
+Ambient storage temperature (℃ ) -35~+85 -35~+85 -35~+85 -35~+85 -35~+85 -35~+85 -35~+85 -35~+85 -35~+85
+Applicable altitude (m) 2000 2000 2000 2000 2000 2000 2000 2000 2000
+Thermal magnetic 
+release
+Type B (3In~5In) ■ ■ ■ ■ ■
+Type C (5In~10In) ■ ■ ■ ■ ■ ■
+Type D (10In~16In) ■ ■ ■ ■ ■ ■
+Type C (6.4In~9.6In) ■
+Type D (9.6In~14.4In) ■
+Ii=10In (8In~12In) ■
+Ii=14.2In (11.36In~17 .04In) ■
+Derating facter with
+multiple products
+side by side
+(recommended value)
+<=3 (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In
+4~6 (0.86~0.80)In (0.86~0.80)In (0.86~0.80)In (0.86~0.80)In (0.86~0.80)In (0.86~0.80)In (0.8~0.9)In (0.8~0.9)In
+7~9 (0.78~0.76)In (0.78~0.76)In (0.78~0.76)In (0.78~0.76)In (0.78~0.76)In (0.78~0.76)In (0.7~0.8)In (0.7~0.8)In
+>9 0.76In 0.76In 0.76In 0.76In 0.76In 0.76In 0.7In 0.7In
+Temperature
+compensation
+coefficient
+(recommended value)
+Change for every 10℃ increase from
+the reference temp -(0.03~0.07)In -(0.03~0.05)In -(0.03~0.06)In -(0.02~0.07)In -(0.03~0.05)In -(0.02~0.08)In -(0.03~0.08)In -(0.03~0.08)In
+Change for every 10℃ decrease
+from the reference temp +(0.03~0.07)In +(0.03~0.08)In +(0.02~0.07)In +(0.02~0.08)In +(0.03~0.08)In +(0.02~0.08)In +(0.03~0.08)In +(0.03~0.08)In
+Cable entry Top or bottom entry Top or bottom entry Top or bottom entry Top or bottom entry Top or bottom entry Top or bottom entry Top or bottom entry Top or bottom entry Top or bottom entry
+Mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting
+Pollution degree Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ
+Protection degree
+Direct mounting IP20 IP20 IP20 IP20 IP20 IP20 IP20 IP20 IP20
+Mounted in the distribution box IP40 IP40 IP40 IP40 IP40 IP40 IP40 IP40 IP40
+Accessories that can be assembled AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1OVT-X1, 
+UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1,OVT-X1, 
+UVT-X1, OUVT-X1
+AX-X3, AL-X3, SHT-X3
+OVT-X3, UVT-X3, OUVT-X3
+AX-X3, AL-X3, SHT-X3
+OVT-X3, UVT-X3, OUVT-X3
+2. Technical data
+=== p4
+004
+A.1 NXB SeriesTechnical data P-
+Product model NXB-40 NXB-63 NXB-63H NXB-63G NXB-63S NXB-80 NXB-125 NXB-125G NXHB-125
+Compliant standards IEC/EN60898-1 IEC/EN60898-1 IEC/EN60898-1 IEC/EN 60947-2、VC8036、
+SANS 556-1、SANS 60947-2 IEC/EN60898-1 IEC/EN60898-1 IEC60947-2 IEC60898-1 IEC60947-3
+Rated current (A) 6~40 1~63 1~63 1~63 1~63 70A, 80A 63~125 63 、 80 、 100(1P 、 2P 、 3P 、
+4P),125(1P、2P) 63~125
+Rated voltage (V~) 230 240/415 240/415 240/415 240/415 230/400 230/400 230/400 230/400
+Rated frequency (Hz) 50/60 50/60 50/60 50/60 50/60 50/60 50/60 50/60 50
+Number of poles 1P+N 1P , 1P+N, 2P , 3P , 3P+N, 4P1P , 1P+N, 2P , 3P , 3P+N, 4P1P , 2P , 3P , 4P 1P , 1P+N, 2P , 3P , 3P+N, 4P 1P , 1P+N, 2P , 3P , 3P+N, 4P 1P , 2P , 3P , 4P 1P , 2P , 3P , 4P 1P , 2P , 3P , 4P
+Mechanical life (cycles) 20000 20000 20000 20000 20000 20000 20000 20000 10000
+Electrical life (cycles) 10000 10000 10000 10000 10000 6000 6000(In≤100A), 4000(In>100A) 6000(In≤100A), 4000(In>100A) 3000
+Rated short-circuit breaking capacity Icu (A) 4500 6000 10000 6000 4500 6000 10000 10000 20Ie
+Short-circuit breaking capacity Ics (A) 4500 6000 7500 6000 4500 6000 7500 7500 3Ie
+Rated impulse withstand voltage (1.2/50)(kV) 4 4 4 4 4 4 4 4 6
+Dielectric test voltage (V) (Power frequency 1 minute) 
+2000
+(Power frequency 1 minute) 
+2000
+(Power frequency 1 minute) 
+2000 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 1890 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 1890
+Anti-humid and heat properties (IEC60068-2-
+30:55℃ /90~96%,25℃ /95~100%) 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles
+Terminals
+Minimum cross section (mm
+2
+) 1 1 1 1 1 25 16 16 1
+Maximum cross section (mm
+2
+) 10 25 25 25 25 25 50 50 50
+Standard connection torque (N·m) 1.5 2 2 2 2 3.5 3.5 3.5 3.5
+Maximum withstand torque (N m) 2.0 2.5 2.5 2.5 2.5 4 4 4 4
+Wire insertion depth (mm) 10 12.5 11 12.5 12.5 15 15 15 15
+Reference temperature for setting of thermal element (℃ ) 30 30 30 40 30 30 30 30 30
+Operating ambient temperature (℃ ) -35~+70 -35~+70 -35~+70 -35~+70 -35~+70 -35~+70 -35~+70 -35~+70 -35~+70
+Ambient storage temperature (℃ ) -35~+85 -35~+85 -35~+85 -35~+85 -35~+85 -35~+85 -35~+85 -35~+85 -35~+85
+Applicable altitude (m) 2000 2000 2000 2000 2000 2000 2000 2000 2000
+Thermal magnetic 
+release
+Type B (3In~5In) ■ ■ ■ ■ ■
+Type C (5In~10In) ■ ■ ■ ■ ■ ■
+Type D (10In~16In) ■ ■ ■ ■ ■ ■
+Type C (6.4In~9.6In) ■
+Type D (9.6In~14.4In) ■
+Ii=10In (8In~12In) ■
+Ii=14.2In (11.36In~17 .04In) ■
+Derating facter with
+multiple products
+side by side
+(recommended value)
+<=3 (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In
+4~6 (0.86~0.80)In (0.86~0.80)In (0.86~0.80)In (0.86~0.80)In (0.86~0.80)In (0.86~0.80)In (0.8~0.9)In (0.8~0.9)In
+7~9 (0.78~0.76)In (0.78~0.76)In (0.78~0.76)In (0.78~0.76)In (0.78~0.76)In (0.78~0.76)In (0.7~0.8)In (0.7~0.8)In
+>9 0.76In 0.76In 0.76In 0.76In 0.76In 0.76In 0.7In 0.7In
+Temperature
+compensation
+coefficient
+(recommended value)
+Change for every 10℃ increase from
+the reference temp -(0.03~0.07)In -(0.03~0.05)In -(0.03~0.06)In -(0.02~0.07)In -(0.03~0.05)In -(0.02~0.08)In -(0.03~0.08)In -(0.03~0.08)In
+Change for every 10℃ decrease
+from the reference temp +(0.03~0.07)In +(0.03~0.08)In +(0.02~0.07)In +(0.02~0.08)In +(0.03~0.08)In +(0.02~0.08)In +(0.03~0.08)In +(0.03~0.08)In
+Cable entry Top or bottom entry Top or bottom entry Top or bottom entry Top or bottom entry Top or bottom entry Top or bottom entry Top or bottom entry Top or bottom entry Top or bottom entry
+Mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting
+Pollution degree Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ
+Protection degree
+Direct mounting IP20 IP20 IP20 IP20 IP20 IP20 IP20 IP20 IP20
+Mounted in the distribution box IP40 IP40 IP40 IP40 IP40 IP40 IP40 IP40 IP40
+Accessories that can be assembled AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1OVT-X1, 
+UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1,OVT-X1, 
+UVT-X1, OUVT-X1
+AX-X3, AL-X3, SHT-X3
+OVT-X3, UVT-X3, OUVT-X3
+AX-X3, AL-X3, SHT-X3
+OVT-X3, UVT-X3, OUVT-X3
+=== p5
+005
+A.1 NXB Series Technical dataP-
+Residual current operated circuit breaker parameter
+Product model NXBLE-40 NXBLE-63Y NXBLE-32 NXBLE-63 NXBLE-125 NXBLE-125G
+Compliant standards IEC/EN61009-1 IEC61009-1 IEC61009-1 IEC61009-1 IEC60947-2 IEC61009-1
+Rated current (A) 6~40 6~63 6~32 6~63 63、80、100(1P+N、2P、3P、3P+N、4P)125(1P+N、2P) 63~125
+Rated residual operating current (A) 0.01, 0.03 0.01, 0.03 0.03, 0.05, 0.075, 0.1, 0.3 0.03, 0.05, 0.075, 0.1,0.3 0.03, 0.05, 0.075, 0.1, 0.3 0.03
+Leakage protection type AC AC AC AC, A AC, A AC
+Rated voltage (V~) 230 240 230/400 230/400 230/400 400
+Rated frequency (Hz) 50/60 50 50 50/60 50/60 50
+Number of poles 1P+N 1P+N 1P+N, 2P , 3P , 3P+N, 4P 1P+N, 2P , 3P , 3P+N, 4P 1P+N, 2P , 3P , 3P+N, 4P 3P+N, 4P
+Mechanical life (cycles) 20000 20000 20000 20000 20000 20000
+Electrical life (cycles) 10000 10000 10000 10000 6000(In≤100A), 4000(In>100A) 6000(In≤100A), 4000(In>100A)
+Rated short-circuit breaking capacity (A) 4500 4500 6000 6000 10000 10000
+Short-circuit breaking capacity (A) 4500 4500 6000 6000 7500 7500
+Rated impulse withstand voltage (1.2/50)(kV) 4 4 4 4 4 4
+Dielectric test voltage (V) (Power frequency 1 minute) 2000 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 1890 (Power frequency 1 minute) 2000
+Anti-humid and heat properties (IEC60068-2-30:55℃ /90~96%,25℃ /95~100%) 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles
+Terminals
+Minimum cross section (mm
+2
+) 1 1 1 1 16 16
+Maximum cross section (mm
+2
+) 10 25 6 16 50 50
+Standard connection torque (N·m) 1.5 2 2 2 3.5 3.5
+Maximum withstand torque (N m) 2.0 2.5 2.5 2.5 4 4
+Wire insertion depth (mm) 10 10 12.5 12.5 15 15
+Reference temperature for setting of thermal element (℃ ) 30 30 30 30 30 30
+Operating ambient temperature (℃ ) -35~+70 -35~+70 -35~+70 -35~+70 -35~+70 -35~+70
+Ambient storage temperature (℃ ) -35~+85 -35~+85 -35~+85 -35~+85 -35~+85 -35~+85
+Applicable altitude (m) 2000 2000 2000 2000 2000 2000
+Thermal magnetic 
+release
+Type B (3In~5In) ■ ■ ■
+Type C (5In~10In) ■ ■ ■ ■ ■
+Type D (10In~16In) ■ ■ ■ ■ ■
+Type C (6.4In~9.6In) ■
+Type D (9.6In~14.4In) ■
+Derating facter with
+multiple products
+side by side
+(recommended value)
+≤3 (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In
+4 ~ 6 (0.86~0.80)In (0.86~0.80)In (0.86~0.80)In (0.86~0.80)In (0.8~0.9)In (0.8~0.9)In
+7 ~ 9 (0.78~0.76)In (0.78~0.76)In (0.78~0.76)In (0.78~0.76)In (0.7~0.8)In (0.7~0.8)In
+>9 0.76In 0.76In 0.76In 0.76In 0.7In 0.7In
+Temperature
+compensation coefficient
+(recommended value)
+Change for every 10℃ increase from the reference temp -(0.03~0.07)In -(0.03~0.050)In -(0.03~0.050)In -(0.03~0.050)In -(0.03~0.08)In -(0.03~0.08)In
+Change for every 10℃ decreasefrom the reference temp +(0.03~0.07)In +(0.04~0.07)In +(0.04~0.07)In +(0.04~0.08)In +(0.03~0.08)In +(0.03~0.08)In
+Cable entry Top-in, Bottom-out Top-in, Bottom-out Top-in, Bottom-out Top-in, Bottom-out Top-in, Bottom-out Top-in, Bottom-out
+Mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting
+Pollution degree Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ
+Protection degree
+Direct mounting IP20 IP20 IP20 IP20 IP20 IP20
+Mounted in the distribution box IP40 IP40 IP40 IP40 IP40 IP40
+Accessories that can be assembled AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1 AX-X3, AL-X3 AX-X3, AL-X3
+=== p6
+006
+A.1 NXB SeriesTechnical data P-
+Product model NXBLE-40 NXBLE-63Y NXBLE-32 NXBLE-63 NXBLE-125 NXBLE-125G
+Compliant standards IEC/EN61009-1 IEC61009-1 IEC61009-1 IEC61009-1 IEC60947-2 IEC61009-1
+Rated current (A) 6~40 6~63 6~32 6~63 63、80、100(1P+N、2P、3P、3P+N、4P)125(1P+N、2P) 63~125
+Rated residual operating current (A) 0.01, 0.03 0.01, 0.03 0.03, 0.05, 0.075, 0.1, 0.3 0.03, 0.05, 0.075, 0.1,0.3 0.03, 0.05, 0.075, 0.1, 0.3 0.03
+Leakage protection type AC AC AC AC, A AC, A AC
+Rated voltage (V~) 230 240 230/400 230/400 230/400 400
+Rated frequency (Hz) 50/60 50 50 50/60 50/60 50
+Number of poles 1P+N 1P+N 1P+N, 2P , 3P , 3P+N, 4P 1P+N, 2P , 3P , 3P+N, 4P 1P+N, 2P , 3P , 3P+N, 4P 3P+N, 4P
+Mechanical life (cycles) 20000 20000 20000 20000 20000 20000
+Electrical life (cycles) 10000 10000 10000 10000 6000(In≤100A), 4000(In>100A) 6000(In≤100A), 4000(In>100A)
+Rated short-circuit breaking capacity (A) 4500 4500 6000 6000 10000 10000
+Short-circuit breaking capacity (A) 4500 4500 6000 6000 7500 7500
+Rated impulse withstand voltage (1.2/50)(kV) 4 4 4 4 4 4
+Dielectric test voltage (V) (Power frequency 1 minute) 2000 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 2000 (Power frequency 1 minute) 1890 (Power frequency 1 minute) 2000
+Anti-humid and heat properties (IEC60068-2-30:55℃ /90~96%,25℃ /95~100%) 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles 28 cycles
+Terminals
+Minimum cross section (mm
+2
+) 1 1 1 1 16 16
+Maximum cross section (mm
+2
+) 10 25 6 16 50 50
+Standard connection torque (N·m) 1.5 2 2 2 3.5 3.5
+Maximum withstand torque (N m) 2.0 2.5 2.5 2.5 4 4
+Wire insertion depth (mm) 10 10 12.5 12.5 15 15
+Reference temperature for setting of thermal element (℃ ) 30 30 30 30 30 30
+Operating ambient temperature (℃ ) -35~+70 -35~+70 -35~+70 -35~+70 -35~+70 -35~+70
+Ambient storage temperature (℃ ) -35~+85 -35~+85 -35~+85 -35~+85 -35~+85 -35~+85
+Applicable altitude (m) 2000 2000 2000 2000 2000 2000
+Thermal magnetic 
+release
+Type B (3In~5In) ■ ■ ■
+Type C (5In~10In) ■ ■ ■ ■ ■
+Type D (10In~16In) ■ ■ ■ ■ ■
+Type C (6.4In~9.6In) ■
+Type D (9.6In~14.4In) ■
+Derating facter with
+multiple products
+side by side
+(recommended value)
+≤3 (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In (0.9~0.95)In
+4 ~ 6 (0.86~0.80)In (0.86~0.80)In (0.86~0.80)In (0.86~0.80)In (0.8~0.9)In (0.8~0.9)In
+7 ~ 9 (0.78~0.76)In (0.78~0.76)In (0.78~0.76)In (0.78~0.76)In (0.7~0.8)In (0.7~0.8)In
+>9 0.76In 0.76In 0.76In 0.76In 0.7In 0.7In
+Temperature
+compensation coefficient
+(recommended value)
+Change for every 10℃ increase from the reference temp -(0.03~0.07)In -(0.03~0.050)In -(0.03~0.050)In -(0.03~0.050)In -(0.03~0.08)In -(0.03~0.08)In
+Change for every 10℃ decreasefrom the reference temp +(0.03~0.07)In +(0.04~0.07)In +(0.04~0.07)In +(0.04~0.08)In +(0.03~0.08)In +(0.03~0.08)In
+Cable entry Top-in, Bottom-out Top-in, Bottom-out Top-in, Bottom-out Top-in, Bottom-out Top-in, Bottom-out Top-in, Bottom-out
+Mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting TH35-7 .5-rail mounting
+Pollution degree Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ Pollution degree Ⅱ
+Protection degree
+Direct mounting IP20 IP20 IP20 IP20 IP20 IP20
+Mounted in the distribution box IP40 IP40 IP40 IP40 IP40 IP40
+Accessories that can be assembled AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1
+AX-X1, AL-X1, SHT-X1
+OVT-X1, UVT-X1, OUVT-X1 AX-X3, AL-X3 AX-X3, AL-X3
+=== p7
+007
+A.1 NXB Series Technical dataP-
+Tripping characteristics are in compliant with standard IEC60898-1 and IEC61009-1
+Tripping characteristics are in compliant with standard IEC60947-2
+Tripping curve
+Compliant with standard IEC60898-1 and IEC61009-1 Compliant with standard IEC60947-2
+Release type
+C,D 1.05In Cold Cold
+t≤1 h(for In≤63A)
+t≤2 h(for In ＞ 63A)
+t ＜ 1 h(for In≤63A)
+t ＜ 2 h(for In ＞ 63A)
+t ＜ 900s
+Cold t≤0.2s t≤0.2s
+C,D 1.3In Right after test Right after test
+Current increase 
+steadily within 5s
+Connect the current by 
+closing the auxiliary switch
+C,D 2In Cold Cold
+Cold t ＜ 0.2s t ＜ 0.2s
+C
+D
+C
+D
+6.4In
+9.6In
+9.6In
+14.4In
+Test current Starting state Trip/Not trip time limit Expected outcome Notes
+Test Type Test current Starting state Trip/Not trip time limit Expected outcome Notes
+a B,C,D 1.13In Cold t≤1 h(for In≤63A)
+t<=2 h(for In >63A) Not trip
+b B,C,D 1.45In Right after test t<1 h(for In ≤63A)
+t<2 h(for In >63A) Trip Current increase
+steadily within 5s
+c B,C,D 2.55In Cold 1s<t<60s (for In≤32A)
+1s<t<120s (for In>32A) Trip
+d
+B 3In
+Cold t≤0.1s Not trip Connect the current by
+closing the auxiliary switchC 5In
+D 10In
+e
+B 5In
+Cold t<0.1s Trip Connect the current by
+closing the auxiliary switchC 10In
+D 20In
+=== p8
+008
+A.1 NXB SeriesTechnical data P-
+The following table shows the cross-sectional area of the copper wire corresponding to the rated current (recommended value):
+Copper wire cross-sectional area Smm2 Rated current In(A)
+1
+1.5
+2.5
+4
+6
+10
+16
+25
+35
+50
+In≤6
+6 ＜ In≤13
+13 ＜ In≤20
+20 ＜ In≤25
+25 ＜ In≤32
+32 ＜ In≤50
+50 ＜ In≤63
+63 ＜ In≤80
+80 ＜ In≤100
+100 ＜ In≤125
+Circuit breakers
+Ordering example: NXB-40 C16 50 units
+                               NXB-63 3P D63 50 units
+                               NXBLE-63 1P+N C63 0.03A 30 units
+                               NXL-63 2P 63A 0.03A 90 units
+Ordering example: NXU-IIG/F 40kA/385V 2P 50 units 
+                               NXU-I+II/F12.5kA/275V 2P 50 units 
+Product model Number of poles
+NXU-IIG
+NXU-I+ll
+Default:NO 
+             /F:YES 
+Default:NO 
+             /F:YES 
+1P , 1P+N,2P ,
+3P ,3P+N,4P
+1P , 1P+N,2P ,
+3P ,3P+N,4P
+40,65 255,275,320,385,440 /
+/ 255,275,385 12.5
+Auxiliary contact Maximum discharge 
+currentlmax(8/20us)(kA) 
+Max.continuousoperationalope
+rational voltage Uc(V~) 
+Maximum impulse 
+current(10/350us) limp(kA) 
+Product model Number of poles Electromagnetic release type Rated current Rated residual operating current
+NXB-40
+1P+N C, D 6A, 10A, 16A, 20A, 25A, 32A, 40A
+NXBLE-40 0.01A, 0.03A
+NXB-63 1P , 1P+N, 2P ,
+3P , 3P+N, 4P B, C, D 1A, 2A, 3A, 4A, 6A, 10A, 16A,
+20A, 25A, 32A, 40A, 50A, 63A
+NXBLE-32 1P+N, 2P , 3P ,
+3P+N, 4P B, C, D
+6A, 10A, 16A, 20A, 25A, 32A 0.03A, 0.05A, 0.075A,
+0.1A, 0.3ANXBLE-63 6A, 10A, 16A, 20A, 25A, 32A, 40A, 50A, 63A
+NXBLE-63Y 1P+N C, D 6A, 10A, 16A, 20A, 25A, 32A, 40A, 50A, 63A 0.01A, 0.03A
+NXB-80 1P , 1P+N, 2P B, C, D 80A
+NXB-125 1P , 2P ,
+3P , 4P
+C, D 63A, 80A, 100A, 125A
+NXB-125G B, C, D 63A, 80A, 100A
+NXBLE-125 1P+N, 2P ,
+3P , 3P+N, 4P
+C, D 63A, 80A, 100A, 125A 0.03A, 0.05A, 0.075A,
+0.1A, 0.3ANXBLE-125G B, C, D 63A, 80A, 100A
+NXL-63 2P , 4P / 16A, 25A, 32A, 40A, 63A 0.01A(only 2P 16/25A) 0.03A, 0.3A
+=== p9
+164
+A.1 NXB SeriesSwitch Disconnector P-
+NXHB-125 Switch Disconnector
+IEC60947-3
+CE, RoHS
+Isolation function
+Fig 1 Dimensions and installation sizes
+1P
+34.5±0.31
+44.5±0.31
+65.5±0.37
+H
+18 
+0 
+-0.43
+2P
+3P
+4P
+H(mm)
+1P 2P~4P
+Rated current Ie: 20A, 32A, 40A, 63A, 80A, 100A, 125A;
+Number of poles: 1P , 2P , 3P , 4P;
+Rated insulation voltage Ui: 500V;
+Rated operation voltage Ue: 240V~(1P), 415V~(2P , 3P , 4P);
+Rated impulse withstand voltage Uimp: 6kV;
+Rated short time withstand current Icw: 12 Ie, power-on time of 1s;
+Rated short-circuit making capacity Icm: 20Ie, power-on time of 0.1s;
+Rated making and breaking capacity: 3Ie, 1.05Ue, COSΦ=0.65;
+Operation performance: mechanical life of 10,000 cycles, electrical life of 3000 cycles;
+Pollution degree: Ⅱ ;
+Utilization category: AC-22A, AC-21B;
+Installation category: Ⅱ , Ⅲ ;
+Installation: TH35-7 .5 steel rail mounting, the gradient of the mounting surface from the 
+vertical plane should be ≤5°;
+Wiring: screw clamp wiring, tightening torque 3.5N·m (80A ~ 125A);
+Tightening torque 2.0N·m(20A ~ 63A);
+Weight(kg): 0.06/per pole.
+1. Compliant standards
+2. Compliant certification
+3. Major function
+4. Technical data
+5. Dimensions and installation sizes
+36 
+0 
+-0.62
+54 
+0 
+-1.20
+72 
+0 
+-1.20
+76.3 
+0 
+-1.2 78 
+0 
+-1.2
+80 
+0 
+-1.20
+
+=== p10
+165
+A.1 NXB Series Switch DisconnectorP-
+Diagram Poles Ie(A) Ue(V) Description Code
+1P 20 AC240 NXHB-125 1P 20A                              193166
+1P 32 AC240 NXHB-125 1P 32A                              193167
+1P 40 AC240 NXHB-125 1P 40A                              193168
+1P 63 AC240 NXHB-125 1P 63A                              193169
+1P 80 AC240 NXHB-125 1P 80A                              193170
+1P 100 AC240 NXHB-125 1P 100A                             193171
+1P 125 AC240 NXHB-125 1P 125A                             193172
+2P 20 AC415 NXHB-125 2P 20A                              193173
+2P 32 AC415 NXHB-125 2P 32A                              193174
+2P 40 AC415 NXHB-125 2P 40A                              193175
+2P 63 AC415 NXHB-125 2P 63A                              193176
+2P 80 AC415 NXHB-125 2P 80A                              193177
+2P 100 AC415 NXHB-125 2P 100A                             193178
+2P 125 AC415 NXHB-125 2P 125A                             193179
+3P 20 AC415 NXHB-125 3P 20A                              193180
+3P 32 AC415 NXHB-125 3P 32A                              193181
+3P 40 AC415 NXHB-125 3P 40A                              193182
+3P 63 AC415 NXHB-125 3P 63A                              193183
+3P 80 AC415 NXHB-125 3P 80A                              193184
+3P 100 AC415 NXHB-125 3P 100A                             193185
+3P 125 AC415 NXHB-125 3P 125A                             193186
+4P 20 AC415 NXHB-125 4P 20A                              193187
+4P 32 AC415 NXHB-125 4P 32A                              193188
+4P 40 AC415 NXHB-125 4P 40A                              193189
+4P 63 AC415 NXHB-125 4P 63A                              193190
+4P 80 AC415 NXHB-125 4P 80A                              193191
+4P 100 AC415 NXHB-125 4P 100A                             193192
+4P 125 AC415 NXHB-125 4P 125A                             193193
+NXHB-125 1P 125A
+NXHB-125
+Poles Current(In)Frame
+1P
+2P
+3P
+4P
+20A~125A

@@ -1,0 +1,195 @@
+=== p1
+File Name:MDR-100-SPEC   2025-12-12
+SPECIFICATION
+MDR-100-12 MDR-100-24 MDR-100-48MODEL
+DC VOLTAGE
+RATED CURRENT
+CURRENT RANGE
+RATED POWER
+OUTPUT VOLTAGE ADJ. RANGE
+LINE REGULATION
+LOAD REGULATION
+SETUP, RISE TIME          Note.5
+HOLD UP TIME (Typ.)
+VOLTAGE RANGE           Note.6
+FREQUENCY RANGE
+EFFICIENCY (Typ.)
+AC CURRENT (Typ.)
+INPUT
+INRUSH CURRENT (Typ.)
+SAFETY STANDARDS
+WORKING HUMIDITY
+WORKING TEMP.
+STORAGE TEMP., HUMIDITY
+TEMP. COEFFICIENT
+VIBRATION
+MTBF
+DIMENSIONOTHERS
+NOTE
+PACKING
+OVERLOAD
+OVER VOLTAGE
+12V 24V 48V
+7.5A 4A 2A
+0 ~ 7.5A 0 ~ 4A 0 ~ 2A
+90W 96W 96W
+120mVp-p 150mVp-p
+24 ~ 30V
+200mVp-p
+48 ~ 56V
+±1.0% ±1.0% ±1.0%
+12 ~ 15V
+±1.0% ±1.0% ±1.0%
+±1.0% ±1.0% ±1.0%
+3000ms, 50ms/230VAC          3000ms, 50ms/115VAC at full load
+50ms/230VAC          20ms/115VAC at full load
+85 ~ 264VAC          120 ~ 370VDC
+47 ~ 63Hz
+83% 86% 87%
+1.3A/115VAC          0.8A/230VAC
+COLD START 30A/115VAC          60A/230VAC
+105 ~ 150% rated output power
+Protection type : Constant current limiting, recovers automatically after fault condition is removed
+Protection type : Shut down o/p voltage, re-power on to recover
+15.6 ~ 18V 31.2 ~ 36V 57.6 ~ 64.8V 
+-10 ~ +60℃ (Refer to "Derating Curve")
+20 ~ 90% RH non-condensing
+-40 ~ +85℃, 10 ~ 95% RH
+±0.03%/℃ (0 ~ 50℃)
+Component : 10 ~ 500Hz, 2G 10min./1cycle, period for 60min. each along X, Y, Z axes ; Mounting : Compliance to IEC60068-2-6
+℃
+  μF μF 
+
+
+
+ (as available on https://www.meanwell.com//Upload/PDF/EMI_statement_en.pdf )
+
+
+℃℃
+※：https://www.meanwell.com/serviceDisclaimer.aspx
+UL508, TUV BS EN/EN62368-1, , BSMI ,BIS IS13252(Part1):2010/IEC 609501:2005EAC TP TC 004 CNS15598-1, AS/NZS 60950.1
+(except for 48)  approved
+96W Single Output Industrial DIN Rail Power Supply M DR-100  seri es
+RIPPLE & NOISE (max.)  Note.2
+VOLTAGE TOLERANCE  Note.3
+ENVIRONMENT
+PROTECTION
+SAFETY &
+EMC
+(Note 4)
+WITHSTAND VOLTAGE
+ISOLATION RESISTANCE
+‧
+‧
+
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+■
+55*90*100mm (W*H*D)
+0.42Kg; 30pcs/13.6Kg/0.82CUFT
+LEAKAGE CURRENT <1mA / 240VAC
+I/P-O/P:3KVAC     I/P-FG:2KVAC     O/P-FG:0.5KVAC
+I/P-O/P, I/P-FG, O/P-FG:>100M Ohms / 500VDC / 25℃/ 70% RH
+FUNCTION DC OK SIGNAL Relay contact rating(max.): 30V/1A resistive
+Compliance to BS EN/EN55032 (CISPR32),BS EN/EN61204-3 Class B,BS EN/EN61000-3-2,-3,    CNS15936 Class BEAC TP TC 020,  
+Compliance to EN61000-4-2,3,4,5,6,8,11, EN55035, EN61000-6-2, EN61204-3, heavy industry level, BS EN/ BS EN/ BS EN/ BS EN/
+EAC TP TC 020   
+OVER TEMPERATURE Shut down o/p voltage, auto-recovery or re-power on to recover
+POWER FACTOR (Typ.) PF≧0.95/230VAC          PF≧0.98/115VAC at full load
+EMC IMMUNITY
+EMC EMISSION
+Bauar
+Sicherheit
+egel gema
+t gepruft
+od
+be
+www.
+ID 2000000000
+tuv.com
+wac g
+o s
+
+ TPTC004 BS EN/EN62368-1
+User’s Manual
+https://www.meanwell.com/serviceGTIN.aspx
+■ 
+2217.8K hrs min.      Telcordia SR-332 (Bellcore) ; 346.5K hrs min.      MIL-HDBK-217F (25℃)
+THOMAS SAMUEL
+THOMAS SAMUEL
+IS13252
+(except  for 48V)
+=== p2
+File Name:MDR-100-SPEC   2025-12-12
+Mechanical Specification
+Block Diagram
+DC OK Relay Contact
+-10 0 10 20 30 40 50 60 70 (VERTICAL)
+20
+40
+60
+80
+100
+AMBIENT TEMPERATURE (℃)
+LOAD (%)
+CIRCUIT
+DETECTION
+O.L.P.
+O.T.P.
+EMI FILTER
+&
+RECTIFIERS
+PFC
+CIRCUIT
+POWER
+SWITCHING FILTER
+&
+RECTIFIERS +V
+DC OK
+-VI/P
+PWMPFC
+CONTROLCONTROL
+O.V.P.
+O.C.P.
+Output Derating VS Input Voltage
+INPUT VOLTAGE (VAC) 60Hz
+85 10095 120115 160140 200180 240220 264
+LOAD (%)
+90
+100
+80
+70
+60
+50
+40
+Derating Curve
+   
++
+Install DIN rail TS35/7.5 or TS35/15
+35
++V +V
+90
+55
+-V -V
+N L
+DC OK
+DC OK
++V ADJ
+5 5 5 5 5
+7.57.5
+100
+Case No.973A  
+FG
+Contact Close PSU turns on / DC OK.
+PSU turns off / DC Fail.
+30V/1A resistive load.
+Contact Open
+Contact Ratings (max.)
+96W Single Output Industrial DIN Rail Power Supply M DR-100  seri es
+(Unit: mm , tolerance ± 1mm)

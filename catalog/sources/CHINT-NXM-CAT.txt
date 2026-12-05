@@ -1,0 +1,6653 @@
+=== p1
+196 C.1 Moulded Case Circuit Breakers MCCBP-
+Accessories
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+1
+2
+5
+Body
+Alarm contact (optional)
+Motor-driven mechanism (optional)
+Auxiliary contact (optional)
+Connection plate (optional)
+Shunt release (optional)
+Rear connection plate (optional)
+Under voltage release (optional)
+Interphase barrier (standard)
+Plug-in basement(optional)
+Handheld test module(optional)
+Manual operation mechanism (optional)12
+View details online
+=== p2
+197C.1 Moulded Case Circuit BreakersMCCB P-
+Product installation size and weight
+3
+4
+6
+8
+7
+9
+11
+10
+=== p3
+198 C.1 Moulded Case Circuit Breakers MCCBP-
+The moulded case circuit breaker will provide protection for the circuit and equipment in case 
+of overload, short circuit and under voltage condition occurred in the power distribution circuit. 
+Besides, it can also provide protection of overload, short circuit and under voltage for the non-
+frequent start of motor
+͈ Frame size:
+  NXM series moulded case circuit breaker: 63A, 125A, 160A (W125), 250A, 400A, 630A, 
+800A(W630), 1000A(W800), 1250A, 1600A
+͈ Rated operational voltage: Ue : 220V/230V/240V , 380V/400V/415V , 500V , 690V
+͈ Breaking capacity code: E, S, F , H
+͈ Number of poles: 2P , 3P , 4P
+͈5HOHDVHW\SHWKHUPDOPDJQHWLFn[HGW\SHPDJQHWLFn[HGW\SHHOHFWURQLFW\SH
+͈,QVWDOODWLRQPHWKRG)L[HGW\SHSOXJLQW\SH
+NXM series moulded case circuit breaker
+NXM series moulded case circuit breaker
+3URGXFWW\SH)UDPHVL]HEUHDNLQJFDSDFLW\SROHVQXPEHU
+In: Rated operational current
+Ui: Rated insulation voltage
+Frequency of A.C.
+Ii: 10In Multiple of current of transient behavior   
+Uimp: Rated impulsive withstand voltage
+Cat A: Utilization category of breaker      
+Not for IT systems   
++40ȭ : Ambient temperature
+Electrical symbol for circuit breaker with isolating function
+Ue: Rated operational voltage    
+The product is in conformity with standard IEC/EN 60947-2
+Icu/Ics: Ultimate short circuit breaking capacity/Service short circuit  breaking capacity
+Nameplate interpretation
+Breaker
+NXM-250S/4300A
+NXMS-250H/3300
+NXM Nameplate of thermomagnetic 
+stationary molded case circuit breaker
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+
+=== p4
+199C.1 Moulded Case Circuit BreakersMCCB P-
+Electronic release
+3URGXFWW\SH)UDPHVL]HEUHDNLQJFDSDFLW\SROHVQXPEHU
+In: Rated operational current
+IR: Long-time-delay setting current range
+Ui: Rated insulation voltage   
+Frequency of A.C.
+Uimp: Rated impulsive withstand voltage   
+Cat B: Utilization category of breaker
+Electrical symbol for circuit breaker with isolating function
+Not for IT systems 
+Ue: Rated operational voltage   
+The product is in conformity with standard IEC/EN 60947-2
+Icw: Rated short-time withstand current
+PTU interface
+Rated current setting with 8 steps
+Long-time-delay (s) setting with 4 steps
+,QVWDQWDQHRXVDFWLRQFXUUHQW,LVHWWLQJZLWKVWHSVDQGWKDWFDQEHWXUQHGRŴ2))
+Current-time protection curve
+Neutral pole protection current setting, with 2 steps of current that is 
+DGMXVWDEOHDQGFDQEHWXUQHGRŴ2))
+Short-time-delay current Isd setting with 7 steps that is adjustable and can be 
+WXUQHGRŴ2))
+Icu/Ics: Ultimate short circuit breaking capacity/Service short circuit 
+breaking capacity
+1
+2
+3
+4
+5
+6
+7
+8
+9
+11
+13
+10
+12
+ 
+PTU
+0.5
+OFF OFF 125 1.5 2
+140 2 3
+150 3 4160 4 6180 5 8
+....0.9Ir
+1.2Ir
+Run
+r r
+200 6 10
+t
+I
+tr
+0.3s
+225 8 12
+250 OFF OFF12
+60 80
+100
+N×(In)
+1 2 3 4 5 6 7
+Ir(A) tr(S) Isd Ii (xIn)(Ir ) 
+1
+1
+2
+3
+4
+5
+6
+7
+Nameplate of NXMS electronic 
+molded case circuit breaker 
+=== p5
+200 C.1 Moulded Case Circuit Breakers MCCBP-
+NXMLE series residual current circuit breaker
+Residual current circuit breakers are used mainly to provide protection against leakage current which 
+may cause insulation failure , electric shock to equipment and human body irrespectively along with 
+the standard protection against over load & short circuit condition.
+͈ Frame size: 125A, 160A(W125), 250A,  400A, 630A
+͈ Rated operational voltage: Ue(V AC): 220/230/240(1P+N,2P) 380/400/415(3P ,3P+N,4P)
+͈ Breaking capacity code: S, F , H
+͈ Number of poles: 1PN, 2P , 3P , 3PN, 4P
+͈,QVWDOODWLRQPHWKRGn[HGW\SHSOXJLQW\SH
+Residual current operated protection breaker (Coming soon) 
+NXMLE-250S/4300A
+Nameplate of NXMLE residual 
+current  circuit breaker
+3URGXFWW\SH)UDPHVL]HEUHDNLQJFDSDFLW\SROHVQXPEHU
+In: Rated operational current
+Ui: Rated insulation voltage
+Frequency of A.C.
+Ii: 10In Multiple of current of transient behavior   
+Ue: Rated operational voltage   
+Uimp: Rated impulsive withstand voltage
+Cat A: Utilization category of breaker
+Not for IT systems 
++40ȭ : Ambient temperature
+Icu/Ics: Rated ultimate breaking capacity / Rated service breaking capacity
+Electrical symbol for circuit breaker with isolating function
+Rated residual operating current value   
+t: Maximum breaking time
+2QO\DSSOLFDEOHIRUWKUHHSKDVHSRZHU
+The product is in conformity with standard IEC/EN 60947-2
+5HVLGXDO&XUUHQW2SHUDWLRQ&KDUDFWHULVWLF7\SH$&7\SHDQG$7\SH
+$&W\SH&%5LVGHQRWHGE\
+A Type CBR is denoted by        .
+Leakage current selection (mA)
+Nameplate interpretation
+1
+2
+3
+4
+5
+6
+7
+8
+9
+14
+10
+15
+11
+12
+16
+13
+17
+18
+1
+2
+3
+4
+5
+6
+12
+13
+14
+15
+
+=== p6
+201C.1 Moulded Case Circuit BreakersMCCB P-
+Disconnector switch (Coming soon)
+NXHM series disconnector switch
+Nameplate of NXHM 
+disconnector switch
+NXHM-250
+The disconnector switch series are mainly used for non-frequent circuit making or  breaking circuit in the 
+distribution network.
+͈ Frame size: 63A, 125A, 160A, 250A, 320A, 400A, 630A,
+͈ Rated operational voltage: Ue(VAC): 380/400/415/690
+͈ Number of poles: 3P , 4P
+͈,QVWDOODWLRQPHWKRGn[HGW\SHSOXJLQW\SH
+3URGXFWW\SH)UDPHVL]HSROHVQXPEHU
+In: Rated operational current
+Enclosure rating
+Ui: Rated insulation voltage   
+Icm: Rated short-time making capacity
+Icw: Rated short-time withstand current
+Frequency of A.C.
+Uimp: Rated impulsive withstand voltage
+Electrical symbol for circuit breaker with isolating function
+Ue: Rated operational voltage
+The product is in conformity with standard IEC/EN 60947-3
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+Installation method: stationary type and plug-in type
+=== p7
+202 C.1 Moulded Case Circuit Breakers MCCBP-
+Compliant with standard
+Anti-humid heat capacity
+͈ Product standard
+IEC 60947-1(General rules)
+IEC 60947-2(Breaker)                        
+IEC 60947-3(switch, disconnector)                 
+IEC 60947-4(motor, drive)        
+͈ Use standard in extreme environment
+IEC 60068-2-1(low temperature)                        
+IEC 60068-2-2(dry heat)                                                   
+IEC 60068-2-11(salt mist)              
+IEC 60068-2-30(damp and hot)                    
+The product has passed the environmental test of dry cold, dry heat, and wet heat and the like. It can operate reliably under extreme environmental 
+conditions.
+
+=== p8
+203C.1 Moulded Case Circuit BreakersMCCB P-
+Environment temperature
+Altitude and pollution degree
+Protection grade
+,WPXVWFDOFXODWHDFFRUGLQJWRWKHWHPSHUDWXUHFRPSHQVDWLRQFRHŵFLHQWWDEOHSURYLGHGLQWKHVDPSOHLQWKHHYHQWWKHWHPSHUDWXUHLVORZHUWKDQ ȭ or 
+higher than 40ȭ .
+The installation altitude of normal operation is 2000 m and below. In 
+case of higher than 2000m, it must consider the decrease of dielectric 
+strength and colder air. The amendment action shall be implemented 
+according to the altitude derating factor table provided in the sample.
+The product is in conformity with the standard requirements of IEC 60529 
+(enclosure protection grade).
+Product body: protection grade is IP30 (except the wiring terminal position)
+The product can operate reliably in pollution degree III environment 
+GHnQHGLQ,(&DQGLQGXVWULDOHQYLURQPHQW
+
+=== p9
+204 C.1 Moulded Case Circuit Breakers MCCBP-
+NXM series moulded case circuit breaker
+0RGHOGHnQLWLRQDQGGHVFULSWLRQ
+NXM 160
+Product 
+code Frame size code
+63A E: 15kA
+S: 25kA
+F: 36kA
+H: 50kA
+No code:
+direct handle 
+operation
+P: motor 
+operation
+Z:rotary handle 
+operation
+First number 
+represents the 
+release type
+The second 
+number and the 
+third number are 
+codes of inner 
+accessories
+2: only magnetic 
+type
+3: thermal 
+magnetic type
+2: 2 poles
+3: 3 poles
+4: 4 poles
+E: 20kA
+S: 36kA
+F: 36kA
+H: 50kA
+E: 36kA
+S: 50kA
+F: 50kA
+H: 70kA
+S: 50kA
+F: 50kA
+H: 70kA
+S: 50kA
+H: 70kA
+Breaking capacity
+code2)
+2SHUDWLRQZD\
+code
+Number of 
+poles code
+Code of release 
+type and inner
+accessories3)
+NXM: moulded 
+case circuit 
+breaker
+300S P 4
+125A
+160A(W125A)
+250A
+400A
+630A
+800A(W630A)
+1000A(W800A)
+1250A
+1600A
+10
+Frame
+size
+(A)
+Model selection examples:
+NXM-160SP/4300 2 A  100 R: To order one moulded case circuit breaker with 160A frame size, 35kA breaking capacity, thermal adjustable and 
+PDJQHWLFn[HGUHOHDVHZLWKPRWRUGULYHQPHFKDQLVPSROHVZLWKQRLQQHUDFFHVVRULHVPRWRUSURWHFWLRQWKHFDWHJRU\RIIRXUSROHVLV$7KHUDWHG
+current is 100A and rear connection.
+Note: 
+1)
+ The rated current of each frame can be seen in table 1.
+2)
+ The corresponding poles number and breaking capacity related to frame size can be seen in table 2.
+3)
+ For tripping method and inner accessories, see page 17-20.
+63
+125
+W125
+160
+250
+400
+630
+800
+W630
+1000
+W800
+1250
+1600
+Rated current (A) 2516 3220 40 50 63 80 100 125 140 150 160 180 200
+Frame
+size
+(A)
+Number of poles
+E
+2P 2P 2P 2P3P 3P 3P 3P4P 4P 4P 4P
+S
+F
+H
+Frame size (A)
+Comparison table of frame sizes, number of poles and breaking capacity
+Comparison table of frame sizes and rated current
+63 125 160(W125) 250
+=== p10
+205C.1 Moulded Case Circuit BreakersMCCB P-
+No code:
+distribution 
+protection
+2: motor 
+protection
+A: there is no over current release 
+installed at pole N and the N pole will 
+always connect, which will not operate 
+with the other three poles.
+B: there is no over current release 
+installed at pole N and the N pole will 
+RSHUDWHZLWKWKHRWKHUWKUHHSROHV
+C: there is over current release 
+installed at N pole, and the N pole will 
+RSHUDWHZLWKWKHRWKHUWKUHHSROHV
+D: there is over current release 
+installed at N pole, and the N pole will 
+always connects, which will operate 
+with the other three poles
+Usage 
+code
+Product with N pole
+the code is selectable
+Rated 
+current
+1)
+ 
+10A~1600A No code: front 
+connection
+R: rear 
+connection
+DR: plug-in type 
+rear connection
+Code of installation 
+or secondary voltage
+1602 A Other
+Table 1
+Table 2
+225 250 280 315 320 400 500 600 630 700 800 900 1000 1250 1600
+2P 2P 2P 2P 2P 2P3P 3P 3P 3P 3P 3P4P 4P 4P 4P 4P 4P
+400 630 800(W630) 1000(W800) 1250 1600
+=== p11
+206 C.1 Moulded Case Circuit Breakers MCCBP-
+  Rated current(A) 32 63 125 160 250 400 630  800 1000 1250 1600
+Frame size(A)
+160
+250
+400
+630
+1000
+1250
+1600
+           
+Frame size(A) 160 250 400 630 1000 1250 1600
+Number of poles 3P 4P 3P 4P 3P 4P 3P 4P 3P 4P 3P 4P 3P 4P
+Code of breaking 
+capacity
+             
+Comparison table of frame size, number of poles and breaking capacity
+Table 3  
+Table 4  
+P  
+2SHUDWLRQFRGH
+/  
+Number of poles 
+code
+2)
+No code: direct handle operation 
+P: motor operation 
+Z: rotary handle operation  
+3: 3 poles
+4: 4 polesżȗ
+3  H  NXMS 160  
+Product  
+code  
+F:  36kA
+H: 50kA
+S: 50kA
+H: 70kA
+S: 50kA
+H: 70kA
+S: 50kA
+F: 50kA
+H: 70kA
+Breaking capacity
+code
+3)Frame size code
+160A
+250A
+400A
+630A
+1000A
+1250A
+1600A
+S
+F
+H
+NXMS series  
+electronic  
+moulded case  
+circuit breaker   
+-  
+NXMS series electronic moulded case circuit breaker  
+Description
+Model selection examples: 
+NXMS-160H P/3300 2 T 125R: To order one electronic moulded case circuit breaker with frame size 160 , 50kA breaking capacity, with motor- driven 
+mechanism, 3 poles, with no inner accessories, electronic release type, motor protection, with communication module. 
+The rated current is 125A and the installation method is rear connection.
+Note: 
+1)
+ The rated current of each frame can be seen in table 3.
+2)
+ The corresponding poles number and breaking capacity related to each frame size can be seen in table 4.
+3)
+ For tripping method and inner accessories, see page 21-22.
+4)
+ The type of neutral pole (N pole) is: there is over current release installed at N pole and N pole will operate with the other three poles together (N pole 
+ZLOOFRQQHFWDWnUVWDQGWKHQGLVFRQQHFW
+Comparison table frame size  and rated current
+=== p12
+207C.1 Moulded Case Circuit BreakersMCCB P-
+300
+Releasing method and code  
+of inner accessories
+3)
+  
+First number represents the 
+release type.  
+3: The second number and 
+the third number are code 
+of inner accessories
+Usage code  
+No code: 
+distribution 
+protection 
+2: motor protection  
+ T  2  
+Communication 
+module code  
+No code: no  
+communication module  
+T: with communication 
+module  
+ 125  
+Rated
+current
+1)
+   
+32A~1600A  
+Other
+Code of installation or 
+secondary voltage
+No code: front 
+connection
+R: rear connection  
+DR: plug-in type  
+of rear connection  
+=== p13
+208 C.1 Moulded Case Circuit Breakers MCCBP-
+Comparison table of frame size, poles number and breaking capacity  
+Comparison table of frame size and residual current value and code  
+NXMLE series residual current circuit breaker 
+Description  
+breaker
+3P
+Product  
+code  
+NXMLE: residual  
+current  circuit   
+NXMLE  -  
+Frame size code  
+400A  
+630A  
+800A  
+125A  
+160A  
+250A  
+125  
+Breaking  
+capacity 
+code
+2)
+H  P  
+H: 75kA  
+Code of  
+operation  
+mode  
+S  25kA  
+F: 18kA 
+H: 36kA  
+S  35kA  
+H  50kA  
+S  50kA  :  
+:  
+:  
+:  
+No code:  
+Z: rotary handle magnetic type
+direct handle
+operation  
+P: motor   
+operation  
+operation   
+/  3  2  
+Code of poles   
+number  
+2P  
+3PN 
+4P  
+First number  
+represents the  
+release type. 
+only magnetictype 
+2: type6)  
+Releasing method  
+and code of inner  
+3:   
+The second  
+number and the  
+third number  
+are codes of  
+accessories  
+300
+accessories
+3)
+thermal   
+Usage 
+code  
+No code 
+distribution 
+protection
+ 
+2:motor  
+protection  
+Model selection examples:
+NXMLE-125H P/4300 2 A 100 J A Y R: To order one residual current circuit breaker with 125A frame size, 35kA breaking capacity, with motor-driven 
+PHFKDQLVPSROHVWKHUPDOPDJQHWLFn[HGW\SHUHOHDVHZLWKQRLQQHUDFFHVVRULHVPRWRUSURWHFWLRQWKHFRGHRI1SROHLV$
+The rated current is 100A with electric leakage alarm non-trip function, and the residual current value is A (30/50/100). It is delay type and rear connection.           
+Rated current (A) 10 16 20 25 32 40 50 63 80 100 125 140 160 200 225 250 315 350 400 500 630
+Frame
+size
+(A)
+125
+W125
+160
+250
+400
+630
+800
+Frame size (A) 125 160(W125) 250 400 630
+Number of poles 3P 3PN/4P 2P 3P 3PN/4P 2P 3P 3PN/4P 3P 3PN/4P 3PN/4P 3P 3PN/4P
+Code of breaking
+capacity
+S
+F - -
+H - -
+Frame size (A) 125 160(W125) 250 400 630 800(W630)
+Fixed single grade, non-delay type
+Residual
+current
+value and
+code (mA)
+30/50/100/200/300/500 30/50/100/200/300/500 30/50/100/200/300/500 50/100/200/300/500/1000 50/100/200/300/500/1000 100/200/300/500/1000
+Adjustable 3 grades, non-delay type
+A: 30.50.100.200 A: 30.50.100.200 A: 30.50.100.200 B: 50.100.500.300 B: 50.100.200.300.500 -
+- - - C: 100.200.300.500 C: 100.200.300.500 C: 100.200.300.500
+C: 100.200.300.500 C: 100.200.300.500 C: 100.200.300.500 D: 100.300.500.1000 D: 100.300.500.1000 D: 100.300.500.1000
+- - - - - -
+Fixed single grade, delay type 50/100/200/300/500 50/100/200/300/500 50/100/200/300/500 50/100/200/300/500/1000 50/100/200/300/500/1000 100/200/300/500/1000
+Adjustable 3 grades, delay type
+B: 50.100.200.300 B: 50.100.200.300 B: 50.100.200.300 B: 50.100.200.300 B: 50.100.200.300 -
+C: 100.200.300.500 C: 100.200.300.500 C: 100.200.300.500 C: 100.200.300.500 C: 100.200.300.500 C: 100.200.300.500
+- - - D:100.300.500.1000 D: 100.300.500.1000 D: 100.300.500.1000
+- - - - - -
+=== p14
+209C.1 Moulded Case Circuit BreakersMCCB P-
+Table 5  
+Table 6  
+Table 7  
+A: there is no over current 
+release installed at N 
+pole and the N pole will 
+always connect, which will 
+not operate with the other 
+three poles. 
+B: there is no over current 
+release installed at N pole 
+and the N pole will operate 
+ZLWKWKHRWKHUWKUHHSROHV 
+A  
+Product with N pole,  
+selectable code  
+No code: no 
+time delay  
+type
+Y: time delay 
+type  
+Y  
+2SHQQLQJ 
+time
+5)
+No code Without 
+residual current 
+alarm with non-
+trip function
+J: Residual current  
+alarm with non-
+trip function 
+Q: Residual  
+current start and 
+stop function  
+Code of residual 
+current alarm  
+function  
+J  
+Code of residual   
+current value
+4)
+A 
+B 
+C 
+D   
+A  
+Rated
+1)
+current  
+10A~800A  
+100  Other
+Code of installation 
+or secondary voltage
+No code:   
+front connection 
+R:  rear connection 
+DR: plug-in type  
+with rear  
+connection  
+Note͹
+1) 
+See table 5 for rated current included in each frame size
+2)
+ See table 6 for corresponding poles,breaking capacity.
+3)
+ See page 23-24 for release type and inner accessories.
+4)
+$VIRUWKHXQDGMXVWDEOHW\SHPDUNWKHUHVLGXDOFXUUHQWYDOXHGLUHFWO\IRUWKHDGMXVWDEOHW\SHPDUNWKHFRGH
+5) 
+See table 8 for opening time.  
+Rated current (A) 10 16 20 25 32 40 50 63 80 100 125 140 160 200 225 250 315 350 400 500 630
+Frame
+size
+(A)
+125
+W125
+160
+250
+400
+630
+800
+Frame size (A) 125 160(W125) 250 400 630
+Number of poles 3P 3PN/4P 2P 3P 3PN/4P 2P 3P 3PN/4P 3P 3PN/4P 3PN/4P 3P 3PN/4P
+Code of breaking
+capacity
+S
+F - -
+H - -
+Frame size (A) 125 160(W125) 250 400 630 800(W630)
+Fixed single grade, non-delay type
+Residual
+current
+value and
+code (mA)
+30/50/100/200/300/500 30/50/100/200/300/500 30/50/100/200/300/500 50/100/200/300/500/1000 50/100/200/300/500/1000 100/200/300/500/1000
+Adjustable 3 grades, non-delay type
+A: 30.50.100.200 A: 30.50.100.200 A: 30.50.100.200 B: 50.100.500.300 B: 50.100.200.300.500 -
+- - - C: 100.200.300.500 C: 100.200.300.500 C: 100.200.300.500
+C: 100.200.300.500 C: 100.200.300.500 C: 100.200.300.500 D: 100.300.500.1000 D: 100.300.500.1000 D: 100.300.500.1000
+- - - - - -
+Fixed single grade, delay type 50/100/200/300/500 50/100/200/300/500 50/100/200/300/500 50/100/200/300/500/1000 50/100/200/300/500/1000 100/200/300/500/1000
+Adjustable 3 grades, delay type
+B: 50.100.200.300 B: 50.100.200.300 B: 50.100.200.300 B: 50.100.200.300 B: 50.100.200.300 -
+C: 100.200.300.500 C: 100.200.300.500 C: 100.200.300.500 C: 100.200.300.500 C: 100.200.300.500 C: 100.200.300.500
+- - - D:100.300.500.1000 D: 100.300.500.1000 D: 100.300.500.1000
+- - - - - -
+=== p15
+210 C.1 Moulded Case Circuit Breakers MCCBP-
+P  
+Code of operation  
+way  
+No code: 
+direct handle operation  
+P: motor operation 
+Z: rotary handle  
+operation   
+/   3  
+Number   of   
+poles code  
+63A  
+125A  
+160A  
+250A  
+400A  
+630A  
+3: 3 poles 
+4: 4 poles  
+NXHM
+Product  
+code  
+-  
+Frame size 
+ code  
+NXHM:  
+switch 
+disconnector  
+00  63  
+Code of inner
+1)
+ 
+accessories  
+Code of inner  
+accessories  
+Comparison table of frame size and maximum opening time  
+Description
+NXHM series switch disconnector 
+Model selection examples: 
+NXHM-63 P/300 : To order one disconnector switch with 63A frame size, with motor-driven mechanism, 3 poles, with no inner accessories rear connection.
+Note:
+ 1)
+ See page 25-26 of product sample for inner accessories code. The number code “00”can be omitted in case of no inner accessories.
+Frame size (A) 125 160 250 400 630
+Non-delay type (s) ð ð ð ð ð
+Delay type Y (s) 0.3/0.4/0.5 0.3/0.4/0.5 0.3/0.4/0.5 0.3/0.4/0.5 0.3/0.4/0.5
+=== p16
+211C.1 Moulded Case Circuit BreakersMCCB P-
+Table 8  
+Frame size (A) 125 160 250 400 630
+Non-delay type (s) ð ð ð ð ð
+Delay type Y (s) 0.3/0.4/0.5 0.3/0.4/0.5 0.3/0.4/0.5 0.3/0.4/0.5 0.3/0.4/0.5
+=== p17
+212 C.1 Moulded Case Circuit Breakers MCCBP-
+installation  
+Handle  
+installation  
+NXM series moulded case circuit breaker,code of inner accessories   
+͇ Alarm contact, ͆ Auxiliary contact, ͓ Shunt release, ͑ Under voltage release.  
+Left   Right   
+Accessories name
+Accessories code NXM-63E/S
+NXM-125E/S
+NXM-63F/H 
+NXM-125F/H NXM-160(W125)E/S NXM-160(W125)F/H
+Only 
+magnetic
+Thermal magnetic 
+release 2P 3P 4P 3P 4P 2P 3P 4P 3P 4P
+No inner accessories 200 300
+Alarm contact 208 308
+Shunt release 210 310
+Tripper for prepaid meters 210Y 310Y
+$X[LOLDU\FRQWDFW121&
+220 320
+$X[LOLDU\FRQWDFW121&
+Under voltage release 230 330
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+240 340
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+Trippers and auxiliary contacts for prepaid meters 240Y 340Y
+Under voltage release, shunt release 250 350
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121& 260 360
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+270 370
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+Shunt release, alarm contact 218 318
+Special tripper and alarm contact for prepaid meters 218Y 318Y
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+228 328
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+Under voltage release, alarm contact 238 338
+6KXQW UHOHDVH DX[LOLDU\ FRQWDFW 121& DODUP
+contact 248 348
+Trippers, alarm contacts, and auxiliary contacts for 
+prepaid meters 248Y 348Y
+7ZR JURXSV RI DX[LOLDU\ FRQWDFW 121& DODUP
+contact 268 368
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 278 378
+        
+͆    
+͆    ͆    
+͆    ͆    
+͇  
+͓  ͓  
+͆  ͆  
+͓  
+      
+͓  
+͓  
+͓  ͓  
+͓  ͓  
+͓  ͓  ͓  
+͓  ͆  
+͓  
+͆  
+͇  ͇  
+͆  ͆  
+͓  ͓  ͆  ͆  
+͓  ͓  
+͆  ͆  
+͇  
+͆  
+͓  ͆  
+͓  ͆  
+͓  ͓  
+͓  ͆    ͓  ͓  ͆    ͆    
+      
+͆    ͆    ͆    
+͓    ͓  ͓      ͓    
+͆    
+  
+͓  ͆    
+͆      
+͓  
+͆    
+͆    ͆  ͆    ͆  ͆  ͆  
+=== p18
+213C.1 Moulded Case Circuit BreakersMCCB P-
+Accessories name
+Accessories code NXM-63E/S
+NXM-125E/S
+NXM-63F/H 
+NXM-125F/H NXM-160(W125)E/S NXM-160(W125)F/H
+Only 
+magnetic
+Thermal magnetic 
+release 2P 3P 4P 3P 4P 2P 3P 4P 3P 4P
+No inner accessories 200 300
+Alarm contact 208 308
+Shunt release 210 310
+Tripper for prepaid meters 210Y 310Y
+$X[LOLDU\FRQWDFW121&
+220 320
+$X[LOLDU\FRQWDFW121&
+Under voltage release 230 330
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+240 340
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+Trippers and auxiliary contacts for prepaid meters 240Y 340Y
+Under voltage release, shunt release 250 350
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121& 260 360
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+270 370
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+Shunt release, alarm contact 218 318
+Special tripper and alarm contact for prepaid meters 218Y 318Y
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+228 328
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+Under voltage release, alarm contact 238 338
+6KXQW UHOHDVH DX[LOLDU\ FRQWDFW 121& DODUP
+contact 248 348
+Trippers, alarm contacts, and auxiliary contacts for 
+prepaid meters 248Y 348Y
+7ZR JURXSV RI DX[LOLDU\ FRQWDFW 121& DODUP
+contact 268 368
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 278 378
+͇  
+͆    
+͓  ͆  
+͆  ͆  ͆  
+͓  ͆  ͓  ͆  
+͓  
+͆  ͆  ͆  ͆  ͆  ͆  
+͆    ͆    ͆    
+      
+͇  
+͓  
+͓  
+͓  
+͆  
+͓  ͓  
+͓  
+͆  ͓  
+͆    
+͆    
+͆    
+  ͆      ͆      ͆      ͆    
+͓  
+͆  
+͆    
+͆    
+͆    
+͓  
+͆  
+͆    
+͆    
+͆    
+͓  
+͆  
+͆    
+͆    
+͆    
+͓  
+͆  
+  ͓    ͓  
+            
+͓  
+͓  
+͓  
+͓  
+͓  
+͓  
+͓  
+͆  
+͇  ͇  
+͓  ͓  
+͓  
+͆  
+͓  
+͆  
+͓  
+͆  
+͇  
+͓  
+͓  
+͆  
+͓  
+͓  ͆  
+͆  
+͆  ͆  
+͓  ͆  
+  ͓  
+  
+͆    
+    
+  ͓  
+=== p19
+214 C.1 Moulded Case Circuit Breakers MCCBP-
+(Continued from the table above)  
+Accessories name
+Accessories code NXM-250E/S NXM-250F/H NXM-400E/S/F/H, NXM-630E/S/F/H NXM-800S/F/H, NXM-630S/F/H, NXM-1 000S/H, NXM-W800S/F/H NXM-1250S/H, NXM-1600S/H
+Only 
+magnetic
+Thermal
+magnetic release 2P 3P 4P 3P 4P 3P 4P 3P 4P 3P 4P
+No inner accessories 200 300
+Alarm contact 208 308
+Shunt release 210 310
+Tripper for prepaid meters 210Y 310Y
+$X[LOLDU\FRQWDFW121&
+220 320
+ 
+$X[LOLDU\FRQWDFW121&
+Under voltage release 230 330
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+240 340
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+Trippers and auxiliary contacts for prepaid meters 240Y 340Y
+Under voltage release, shunt release 250 350
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121& 260 360
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+270 370
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+Shunt release, alarm contact 218 318
+Special tripper and alarm contact for prepaid 
+meters 218Y 318Y
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+228 328
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+Under voltage release, alarm contact 238 338
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 248 348
+Trippers, alarm contacts, and auxiliary contacts for 
+prepaid meters 248Y 348Y
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121&
+alarm contact 268 368
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 278 378
+  
+͓  
+͆  
+  
+͆  ͓  
+͆  
+͆  ͓  
+͆  
+͆  ͓  
+͆  
+͆  ͓  
+͆  
+͆  
+͆  
+͆  
+  
+͓  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͓  ͓  ͓    
+  
+͓  
+͆  
+  
+͆  
+͆  
+͆  
+  
+  
+  
+͓  
+͆  ͆  
+    
+͆  
+͆  
+͆  
+  
+  
+  
+͓  
+͆  ͆  
+͆    
+  
+͇  
+͆    
+͓  ͓  ͓  
+  ͓    ͓    ͓    ͓  
+        
+͆    
+͆    
+  ͆      ͆      ͆      ͆    
+͓  
+͆    
+͆    ͓  
+͆    
+͆    ͓  
+͆    
+͆    ͓  
+=== p20
+215C.1 Moulded Case Circuit BreakersMCCB P-
+Accessories name
+Accessories code NXM-250E/S NXM-250F/H NXM-400E/S/F/H, NXM-630E/S/F/H NXM-800S/F/H, NXM-630S/F/H, NXM-1 000S/H, NXM-W800S/F/H NXM-1250S/H, NXM-1600S/H
+Only 
+magnetic
+Thermal
+magnetic release 2P 3P 4P 3P 4P 3P 4P 3P 4P 3P 4P
+No inner accessories 200 300
+Alarm contact 208 308
+Shunt release 210 310
+Tripper for prepaid meters 210Y 310Y
+$X[LOLDU\FRQWDFW121&
+220 320
+ 
+$X[LOLDU\FRQWDFW121&
+Under voltage release 230 330
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+240 340
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+Trippers and auxiliary contacts for prepaid meters 240Y 340Y
+Under voltage release, shunt release 250 350
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121& 260 360
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+270 370
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+Shunt release, alarm contact 218 318
+Special tripper and alarm contact for prepaid 
+meters 218Y 318Y
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+228 328
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+Under voltage release, alarm contact 238 338
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 248 348
+Trippers, alarm contacts, and auxiliary contacts for 
+prepaid meters 248Y 348Y
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121&
+alarm contact 268 368
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 278 378
+͆  
+͓  
+͆  
+͓  
+͓  
+  
+͆  
+  
+͆  
+  
+͆  
+͆  
+͆  
+͆  
+͓  
+  
+͓  
+  
+͓  
+  
+͓  
+  
+      
+͓  ͓  ͓  ͓  
+  
+͓ ͓ ͓
+͆  ͆  
+͆  
+  
+͆  
+  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͓
+͆  
+  ͓  
+͆  ͆  
+͆
+͆  
+            
+            
+͓  ͓  ͓  ͓  ͓  ͓  
+ ͓   ͓  
+ ͆   ͆  
+  ͓    ͓    ͓    ͓  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͆
+͆  
+͓  
+  
+͆
+͆  
+͆
+͆
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  ͆  
+͆  ͆  
+͆  
+͆  ͆  
+͆  
+͆  ͆  
+͆  
+͆  ͆  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+    
+    
+  
+  
+    
+  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  ͆  
+͆  ͆  
+͆  
+͆  ͆  
+͆  
+͆  ͆  
+͆  
+͆  ͆  
+͆  ͆  
+=== p21
+216 C.1 Moulded Case Circuit Breakers MCCBP-
+NXMS series electronic moulded case circuit breaker, code of inner accessories
+Accessories name
+Accessories code NXMS-160F/H NXMS-250F/H NXMS-400S/F/H
+NXMS-630S/F/H NXMS-1000S/H NXMS-1250S/H, NXMS-1600S/H
+Only magnetic Thermal magnetic 
+release 3P 4P 3P 4P 3P 4P 3P 4P 3P 4P 
+No inner accessories 200 300
+Alarm contact 208 308
+Shunt release 210 310
+$X[LOLDU\FRQWDFW121&
+220 320
+$X[LOLDU\FRQWDFW121&
+Under voltage release 230 330
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+240 340
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+Under voltage release, shunt release 250 350
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121& 260 360
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+270 370
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&   
+Shunt release, alarm contact 218 318
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+228 328
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+Under voltage release, alarm contact 238 338
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 248 348
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121&
+alarm contact 268 368
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 278 378
+  
+͆  
+  
+͆  ͓  ͆  ͓  ͆  ͓  ͆  ͓  
+  
+͆  
+  
+͓  
+͆  
+͆  
+  
+͆  
+  
+  ͆  
+  
+  ͆  
+    ͆  
+  
+͆  
+  
+͆  ͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͓        ͓  
+͆  
+  ͓  ͆  
+  ͓  ͆  
+  ͓  ͆  
+  ͓  
+  
+͆  
+  
+  
+͆  
+  
+͓  
+͆  
+͆  
+͓  
+  
+͆  ͆  
+   
+  
+͆  
+  
+͓  
+͆  
+͆  
+͓  
+  
+͓  ͓  ͓  ͓  
+  ͓  
+͆  ͆  
+  ͆  
+͓  
+  ͆  
+  
+͆  ͆  ͆  
+=== p22
+217C.1 Moulded Case Circuit BreakersMCCB P-
+Accessories name
+Accessories code NXMS-160F/H NXMS-250F/H NXMS-400S/F/H
+NXMS-630S/F/H NXMS-1000S/H NXMS-1250S/H, NXMS-1600S/H
+Only magnetic Thermal magnetic 
+release 3P 4P 3P 4P 3P 4P 3P 4P 3P 4P 
+No inner accessories 200 300
+Alarm contact 208 308
+Shunt release 210 310
+$X[LOLDU\FRQWDFW121&
+220 320
+$X[LOLDU\FRQWDFW121&
+Under voltage release 230 330
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+240 340
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+Under voltage release, shunt release 250 350
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121& 260 360
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+270 370
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&   
+Shunt release, alarm contact 218 318
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+228 328
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+Under voltage release, alarm contact 238 338
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 248 348
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121&
+alarm contact 268 368
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 278 378
+͆  
+͓  
+͆  
+͓  
+͆  ͓  
+͆  
+  
+͆  
+  
+͆    ͆    
+͆  
+͆  
+͆  
+͆  
+͆  ͓  ͆  ͓  ͆  ͓  ͆  ͓  
+͆   ͆   
+ ͓   ͓   ͓   ͓   ͓   ͓  
+  ͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+  ͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+  ͆  
+͆    ͆  
+͆  
+͆  
+͓  
+͆  
+͆  
+͓  
+͆  
+͆  
+  
+͆  
+  
+͆  
+͆  
+͆  
+͆  ͆  
+͓  
+͆  
+͓  
+͆  
+͓  
+͆  
+͓  
+͆  ͆  
+͆  ͆  ͆  ͆  ͆  ͆  
+            
+            
+͓  ͓  ͓  ͓  ͓  ͓  
+  ͓    ͓    ͓    ͓  
+  ͆  
+ ͆   ͆  
+  ͆  
+͆  ͆  ͆  ͆  
+͆  ͆  
+͆  ͓  ͆  ͆  ͆  ͆  
+͆  
+͆  ͆  
+͆  ͆  
+͆  ͆  
+͆  ͆  
+͆  ͆  
+͆  ͆  
+͆  ͆  
+͆  
+͆ ͆ ͆  ͆  ͆  ͆  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+    
+͆  ͆  ͆  ͆  
+͆  ͆  
+=== p23
+218 C.1 Moulded Case Circuit Breakers MCCBP-
+NXMLE series residual current circuit breaker, code of inner accessories
+Accessories name
+Accessories code NXMLE-125S/H NXMLE-160S/F/H NXMLE-250S/F/H NXMLE-400S/F/H
+NXMLE-630S/F/H
+Only magnetic Thermal magnetic 
+release 3P 3PN/4P 3P 3PN/4P 3P 3PN/4P 3P 3PN/4P
+No inner accessories 200 300
+Alarm contact 208 308
+Shunt release 210 310
+$X[LOLDU\FRQWDFW121&
+220 320
+$X[LOLDU\FRQWDFW121&
+Under voltage release 230 330
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+240 340
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+Under voltage release, shunt release 250 350
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121& 260 360
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+270 370
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+Shunt release, alarm contact 218 318
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+228 328
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+Under voltage release, alarm contact 238 338
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 248 348
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121&
+alarm contact 268 368
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 278 378
+  
+͆  
+  
+͆  ͓  
+͆  ͓  
+͆  
+  
+  ͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+  
+͆  
+  ͓  
+  
+͆  
+  
+  
+͆  ͆  
+͆  ͆  
+   
+  
+͓  ͓  ͓  ͓  
+  
+  ͓  
+͆  ͆  
+  ͆  
+͆  
+͓  
+=== p24
+219C.1 Moulded Case Circuit BreakersMCCB P-
+Accessories name
+Accessories code NXMLE-125S/H NXMLE-160S/F/H NXMLE-250S/F/H NXMLE-400S/F/H
+NXMLE-630S/F/H
+Only magnetic Thermal magnetic 
+release 3P 3PN/4P 3P 3PN/4P 3P 3PN/4P 3P 3PN/4P
+No inner accessories 200 300
+Alarm contact 208 308
+Shunt release 210 310
+$X[LOLDU\FRQWDFW121&
+220 320
+$X[LOLDU\FRQWDFW121&
+Under voltage release 230 330
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+240 340
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+Under voltage release, shunt release 250 350
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121& 260 360
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+270 370
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+Shunt release, alarm contact 218 318
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+228 328
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+Under voltage release, alarm contact 238 338
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 248 348
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121&
+alarm contact 268 368
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 278 378
+͆  ͓  ͆  ͓  
+͆  ͓  ͆  ͓  
+͆   
+͆   
+ ͓  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  ͆  
+͆  
+  ͓  
+͆  
+  ͓  
+͆  ͆  ͆  ͆  
+͆  ͆  ͆  ͆  
+      
+        
+͓  ͓  ͓  
+͆  ͆  
+  ͆  
+  ͆  
+=== p25
+220 C.1 Moulded Case Circuit Breakers MCCBP-
+NXHM series disconnector switch, code of inner accessories
+Accessories name Accessories code
+NXHM-63
+NXHM-125 NXHM-160 NXHM-250 NXHM-400
+NXHM-630
+NXHM-800
+NXHM-1000
+3P 4P 3P 4P 3P 4P 3P 4P 3P 4P
+No inner accessories 00
+Alarm contact 08
+Shunt release 10
+$X[LOLDU\FRQWDFW121&
+20
+$X[LOLDU\FRQWDFW121&
+Under voltage release 30
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+40
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+Under voltage release, shunt release 50
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121& 60
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+70
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+Shunt release, alarm contact 18
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+28
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+Under voltage release, alarm contact 38
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 48
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121&
+alarm contact 68
+Under voltage release, auxiliary contact 
+121&DODUPFRQWDFW 78
+  
+͆  
+  
+͆  ͓  ͆  ͓  ͆  ͓  ͆  ͓  
+  
+  
+͓  
+͆  
+͆  
+  
+  ͆  
+    ͆  
+      ͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͆  
+  
+͓  ͓    ͓  
+͆  
+  
+͆  
+  
+͆  
+  ͓  
+͆  
+  ͆  
+͆  
+  ͓  
+͆  
+  ͆  
+  
+͆  
+  
+  
+  
+͓  
+͆  
+  ͓  
+  
+͆  ͆  
+   
+  
+͆  
+  
+͓  
+͆  
+͆  
+  
+  
+͓  ͓  ͓  ͓  
+  ͓  
+͆  ͆  
+  ͆  
+  
+͆  
+  ͆  ͆  
+  ͆  
+͓  ͓  
+=== p26
+221C.1 Moulded Case Circuit BreakersMCCB P-
+Accessories name Accessories code
+NXHM-63
+NXHM-125 NXHM-160 NXHM-250 NXHM-400
+NXHM-630
+NXHM-800
+NXHM-1000
+3P 4P 3P 4P 3P 4P 3P 4P 3P 4P
+No inner accessories 00
+Alarm contact 08
+Shunt release 10
+$X[LOLDU\FRQWDFW121&
+20
+$X[LOLDU\FRQWDFW121&
+Under voltage release 30
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+40
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+Under voltage release, shunt release 50
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121& 60
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+70
+8QGHUYROWDJHUHOHDVHDX[LOLDU\FRQWDFW121&
+Shunt release, alarm contact 18
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+28
+$X[LOLDU\FRQWDFW121&DODUPFRQWDFW
+Under voltage release, alarm contact 38
+6KXQWUHOHDVHDX[LOLDU\FRQWDFW121&
+alarm contact 48
+7ZRJURXSVRIDX[LOLDU\FRQWDFW121&
+alarm contact 68
+Under voltage release, auxiliary contact 
+121&DODUPFRQWDFW 78
+͆  ͓  ͆  ͓  
+͆  ͓  ͆  ͓  ͆  ͓  ͆  ͓  
+͆   
+͆    ͆   
+͆    
+ ͓   ͓   ͓   ͓  
+      ͆  
+    ͆  
+  
+͆  
+  
+͆  
+  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͆  
+͓  
+͆  
+͆  
+͆  
+͆  
+͓  ͆  
+͆  
+͆  
+͆  
+  ͓    ͓  
+͆  
+  ͓  ͆  
+  ͓  
+͆  
+  ͆  ͆  
+  ͆  
+͆  ͆  
+͆  ͆  ͆  ͆  
+            
+            
+͓  ͓  ͓  ͓  ͓  ͓  
+͓    ͓      ͓    ͓    ͓    ͓  
+͆  ͆  ͆  ͆  ͆  ͆  ͆  ͆  ͆  ͆  ͆  ͆  
+͆      ͆  
+͆  ͆  ͆  ͆  
+͆  ͆  ͆  ͆  
+͆  ͆  ͆  ͆  ͆  ͆  ͆  ͆  
+͆ ͆ ͆  ͆  
+        
+    
+  
+        
+  
+    
+      ͓  ͓  
+=== p27
+222 C.1 Moulded Case Circuit Breakers MCCBP-
+Technical Parameters
+NXM series moulded case circuit breaker
+-
+- - --
+- -
+- - - - -
+-
+-
+-
+-
+-
+- -
+----
+-
+---
+-
+---
+- -
+-
+-
+-
+-
+-
+-
+-
+----
+- -
+- - -
+IEC/EN 60947-2
+A
+ð
+20000 
+40000 
+10000 
+56/78/103 
+135
+71/71/81/81
+56/78/103 
+135
+71/71/81/81
+63/90/120
+155 
+75.5/75.5/91/91
+78/105/140
+165 
+77/77/102/102
+ -35ȭ ~+70ȭ
+A
+ð
+20000 
+40000 
+10000 
+A
+ð
+20000 
+40000 
+10000 
+A
+ð
+20000 
+40000 
+10000 
+10,16,20,25,30,
+32,40,50,60,63
+10,16,20,25,30,32,
+40,50,60,63,70,75,
+80,100,125
+32,40,50,60,63,70,75,80,
+100,125,140,150,160 160,170,180,200,225,250
+800 800 800 800 
+8 8 8 8 
+220/230/240, 380/400/415/500
+E E E E
+18
+15
+18
+15
+4
+4
+4
+4
+S S S S
+36
+25
+15 15
+18
+15
+4
+5
+4
+5
+15 15
+F F F F
+50
+36
+50
+36
+5
+5
+5
+5
+H H H R H
+75
+50
+50
+36
+5
+6
+5
+6
+4
+8
+4
+8
+5
+30
+10
+30
+5
+30
+10
+30
+5
+10
+40
+40
+40
+5
+8
+18
+15
+18
+15
+36
+25
+18
+15
+50
+36
+50
+36
+75
+50
+50
+36
+40
+20
+30
+20
+50
+36
+30
+20
+50
+36
+50
+36
+75
+50
+50
+36
+40
+20
+30
+20
+50
+36
+30
+20
+50
+36
+50
+36
+75
+50
+50
+36
+220/230/240, 380/400/415/500
+Frame Size, rated current Inm (A)
+Rated current In (A), 40ȭ , 55ȭ
+Rated insulation voltage Ui(V)
+Rated impulse withstand voltage Uimp(kV)
+Rated operational voltage Ue(V), AC50/60Hz
+Breaking capacity code
+Number of poles
+Rated ultimate short circuit
+breaking capacity Icu (kA)
+Rated service short circuit 
+breaking capacity Ics (kA)
+In conformity with standards
+Utilization category
+Isolation function
+Ambient temperature
+Arcing distance
+Mechanical life (times)
+Electricallife (times)
+Auxiliary contact
+Alarm contact
+Auxiliary contact, alarm contact
+Shunt release
+Under voltage release
+Manual operational mechanism
+Motor-driven mechanism
+Rear connection
+Plug-in type
+Extending terminal bonding bar
+For special use of prepaid ammeter
+2YHUORDGDODUPQRQWULS
+Dimension and size(mm)  
+Width (w) X height (H)X depth(D)
+Release type and 
+protection type
+Accessories
+Derivative product
+Magnetic 
+release 
+Distribution protection
+AC415V , In 
+With maintenance
+Without maintenance
+AC500V
+AC380/400/415V
+AC220/230/240V
+AC500V
+AC380/400/415V
+AC220/230/240V
+4P
+3P
+2P
+Motor protection
+Distribution protection
+Motor protection
+Width (2P/3P/4P)
+Height
+Depth (E/S/F/H type)
+Thermal magnetic 
+release 
+63 125 160ͣW125ͤ 250
+15 1525 25
+-
+AC660/690V
+AC660/690V
+=== p28
+223C.1 Moulded Case Circuit BreakersMCCB P-
+- --
+-- -- - - -
+-
+-
+-
+--- --
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+--
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+140/185
+257
+108.5/108.5/108.5/108.5
+140/185
+257
+108.5/108.5/108.5/108.5
+182/240
+270
+114/114/114
+210/280
+280
+118/118
+210/280
+370
+153/153
+210/280
+370
+1600A:158/158
+<1600A:153/153
+A
+ð
+10000 
+20000 
+8000 
+A
+ð
+10000 
+20000 
+8000 
+A
+ð
+8000 
+10000 
+5000 
+A
+ð
+5000
+10000 
+2500 
+A
+ð
+5000
+10000 
+2500 
+A
+ð
+5000
+10000 
+2500 
+250,280,300,315,320,350,400 400,450,500,600,630 630, 700, 800 800,900,1000 1000, 1250 1000, 1250,1600
+1000  1000  1000  1000  1000  1000  
+12 12 12 12 12 12
+220/230/240, 380/400/415, 500/690 220/230/240, 380/400/415, 500/690 220/230/240, 380/400/415, 500/690
+E ES S S S S SF F FH H H H H H
+50
+36
+50
+7. 5
+7. 5
+7. 5
+7. 5
+36
+75
+50
+50
+10
+7. 5
+10
+7. 5
+36
+75
+50
+75
+10
+10
+10
+10
+40
+40
+40
+40
+40
+40
+15
+10
+15
+10
+15
+13
+15
+15
+15
+13
+20
+15
+20
+15
+50
+40
+30
+20
+30
+20
+50
+40
+50
+40
+50
+40
+50
+100
+70
+75
+50
+50
+36
+50
+36
+75
+50
+50
+36
+75
+50
+75
+50
+100
+70
+75
+50
+75
+50
+50
+36
+75
+50
+75
+50
+100
+70
+75
+50
+75
+50
+50
+36
+100
+70
+75
+50
+75
+50
+50
+36
+100
+70
+75
+50
+75
+50
+50
+36
+100
+70
+75
+50
+400 630 800ͣW630ͤ 1000ͣW800ͤ 1250 1600
+--
+=== p29
+224 C.1 Moulded Case Circuit Breakers MCCBP-
+Technical Parameters
+NXMS series electronic moulded case circuit breaker
+9RQO\KDV&(FHUWLnFDWLRQ
+Frame size Inm(A) 160 250 400 630 1000 1250 1600
+Rated current In(A),40¥ 32a63a125a160 250 400 630 800, 1000 1250 1600
+Rated insulation voltage Ui(V) 800 1000 1000 1000 1000 1000 1000
+Rated impulse withstand voltage Uimp(kV) 8 8 12 12 12 12 12
+Rated operational voltage Ue(V),AC 50/60Hz 220/230/240a380/400/415a690* 220/230/240a380/400/415a690* 220/230/240a380/400/415a690* 220/230/240a380/400/415a690* 220/230/240a380/400/415a690* 220/230/240a380/400/415a690* 220/230/240a380/400/415a690*
+Breaking capacity code F H F H S F H S F H S H S H S H
+Number of poles
+3P
+4P
+Rated ultimate short circuit
+breaking capacity Icu(kA)
+AC220/230/240 50 75 50 75 75 75 100 75 75 100 75 100 75 100 75 100
+AC380/400/415V 36 50 36 50 50 50 70 50 50 70 50 70 50 70 50 70
+AC500V 30 30 - - - 40 50 - 40 50 - 50 - - - -
+AC660/690V 10 10 - - 10 10 15 10 10 15 15 20 - 30 - 30
+Rated service short circuit
+breaking capacity Ics(kA)
+AC220/230/240 50 50 50 50 50 75 75 50 75 75 50 75 50 75 50 75
+AC380/400/415V 36 36 36 36 36 50 50 36 50 50 36 50 36 50 36 50
+AC500V 30 30 - - - 40 40 - 40 40 - 40 - - - -
+AC660/690V 5 5 - - 7. 5 10 10 7. 5 10 10 13 15 - 20 - 20
+Rated shor-time withstand current Icw(kA),1s AC400/415V - - 8 8 12 19.2 19.2
+In confromity with standard IEC/EN 60947-2
+Utilization category A A B B B B B
+Isolation function
+Ambient temperature -25¥ ~+70¥
+Arcing distance ð ð ð ð ð ð ð
+Mechanical life (times)
+Without maintenance 20000 20000 10000 10000 5000 5000 5000
+With maintenance 40000 40000 20000 20000 10000 1000 10000
+Electrical life (times) AC415V , In 10000 10000 8000 8000 2500 2500 2500
+Electric release (times)
+Distribution protection
+Motor protection - - - - - -
+Accessories
+Auxiliary contact
+Alarm contact
+Auxiliary contact, alarm contact
+Shunt release
+Under voltage release
+Communication module
+Maintenance tester
+Setting and monitoring software
+Remote indication contact - - - -
+Manual operational mechanism
+Motor-driven mechanism
+Rear connection - -
+Interphase barrier
+Dimension and size (mm)
+Width x height x depth
+Width (3P/4P) 90/120 105/140 140/185 140/185 210/280 210/280 210/280
+Height 155 165 257 257 280 370 370
+Depth (S/H type) 91/91 102/102 108.5/108.5 108.5/108.5 118/118 153/153 158/158
+=== p30
+225C.1 Moulded Case Circuit BreakersMCCB P-
+9RQO\KDV&(FHUWLnFDWLRQ
+Frame size Inm(A) 160 250 400 630 1000 1250 1600
+Rated current In(A),40¥ 32a63a125a160 250 400 630 800, 1000 1250 1600
+Rated insulation voltage Ui(V) 800 1000 1000 1000 1000 1000 1000
+Rated impulse withstand voltage Uimp(kV) 8 8 12 12 12 12 12
+Rated operational voltage Ue(V),AC 50/60Hz 220/230/240a380/400/415a690* 220/230/240a380/400/415a690* 220/230/240a380/400/415a690* 220/230/240a380/400/415a690* 220/230/240a380/400/415a690* 220/230/240a380/400/415a690* 220/230/240a380/400/415a690*
+Breaking capacity code F H F H S F H S F H S H S H S H
+Number of poles
+3P
+4P
+Rated ultimate short circuit
+breaking capacity Icu(kA)
+AC220/230/240 50 75 50 75 75 75 100 75 75 100 75 100 75 100 75 100
+AC380/400/415V 36 50 36 50 50 50 70 50 50 70 50 70 50 70 50 70
+AC500V 30 30 - - - 40 50 - 40 50 - 50 - - - -
+AC660/690V 10 10 - - 10 10 15 10 10 15 15 20 - 30 - 30
+Rated service short circuit
+breaking capacity Ics(kA)
+AC220/230/240 50 50 50 50 50 75 75 50 75 75 50 75 50 75 50 75
+AC380/400/415V 36 36 36 36 36 50 50 36 50 50 36 50 36 50 36 50
+AC500V 30 30 - - - 40 40 - 40 40 - 40 - - - -
+AC660/690V 5 5 - - 7. 5 10 10 7. 5 10 10 13 15 - 20 - 20
+Rated shor-time withstand current Icw(kA),1s AC400/415V - - 8 8 12 19.2 19.2
+In confromity with standard IEC/EN 60947-2
+Utilization category A A B B B B B
+Isolation function
+Ambient temperature -25¥ ~+70¥
+Arcing distance ð ð ð ð ð ð ð
+Mechanical life (times)
+Without maintenance 20000 20000 10000 10000 5000 5000 5000
+With maintenance 40000 40000 20000 20000 10000 1000 10000
+Electrical life (times) AC415V , In 10000 10000 8000 8000 2500 2500 2500
+Electric release (times)
+Distribution protection
+Motor protection - - - - - -
+Accessories
+Auxiliary contact
+Alarm contact
+Auxiliary contact, alarm contact
+Shunt release
+Under voltage release
+Communication module
+Maintenance tester
+Setting and monitoring software
+Remote indication contact - - - -
+Manual operational mechanism
+Motor-driven mechanism
+Rear connection - -
+Interphase barrier
+Dimension and size (mm)
+Width x height x depth
+Width (3P/4P) 90/120 105/140 140/185 140/185 210/280 210/280 210/280
+Height 155 165 257 257 280 370 370
+Depth (S/H type) 91/91 102/102 108.5/108.5 108.5/108.5 118/118 153/153 158/158
+=== p31
+226 C.1 Moulded Case Circuit Breakers MCCBP-
+NXMLE series residual current circuit breaker (Coming soon)  
+Technical Parameters  
+Frame size Inm(A) 125 160ͣW125ͤ 
+Rated operational current In (A), 40ȭ 10,16,20,25,32,40,50,
+63,80,100,125
+W125:25 32,40,50,63,80,100,125
+160:25,32,40,50,63,80,100,125,140,160
+Rated insulation voltage Ui(V) 800 800 
+Rated impulse withstand voltage Uimp(kV) 8 8 
+Rated operational voltage Ue(V), AC 50/60Hz
+5DWHGUHVLGXDOQRQRSHUDWLQJFXUUHQW,äQR$
+'HOD\HGDGMXVWDEOH,äQOLPLWQRQDFWXDWLQJWLPHVQRQDGMXVWDEOH
+1RQGHOD\W\SH,äQPD[LPXPEUHDNLQJWLPHV
+'HOD\HGDGMXVWDEOH,äQPD[LPXPEUHDNLQJWLPH
+Breaking capacity code
+In conformity with standard
+Utilization category
+Isolation function
+1)
+Ambient  temperature
+Arcing distance
+Note: 1) 3PN has no isolation  function.
+220/230/240(2P applies),380/400/415 
+30/50/100/200/300/500 30/50/100/200/300/500
+50/100/200/300/500 50/100/200/300/500
+A: 30/50/100/200 A: 30/50/100/200
+- -
+C: 100/200/300/500 C: 100/200/300/500
+- -
+B: 50/100/200/300 B: 50/100/200/300
+C: 100/200/300/500 C: 100/200/300/500
+- -
+- -
+,äQ ,äQ
+ð ð
+0.1/0.2/0.3 , optional 0.1/0.2/0.3 , optional
+0.3/0.4/0.5 , optional
+S
+36
+25
+18
+13
+F
+18
+18
+H
+36
+18
+S
+50
+35
+30
+18
+F
+25
+25
+H
+50
+25
+A
+ð
+20000 
+40000 
+10000 
+-/-/78/103/103
+156
+71/81
+IEC/EN 60947-2
+-25ȭ ~+70ȭ
+0.3/0.4/0.5 , optional
+A
+ð
+20000 
+40000 
+10000 
+63/63/90/120/120 
+160 
+75.5/91
+Fixed single grade, non-delay type
+Fixed single grade, delay type
+Adjustable  non-delay typeRated residual operating 
+FXUUHQW,äQP$
+Rated ultimate short circuit 
+breaking capacity Icu(kA), 
+Number of poles
+Rated service short circuit 
+breaking capacity Ics (kA)
+Mechanical life (times)
+Accessories
+Dimension and sizes(mm) 
+width(W) x height(H) 
+x depth(D)
+Adjustable non-delay type
+3P
+3P+N
+4P
+AC230V/240V(2P)
+AC380V/400V/415V(3P ,3P+N,4P)
+AC230V/240(2P)
+AC380V/400V/415V(3P ,3P+N,4P)
+Without maintenance
+With maintenance
+AC415V ,In 
+Auxiliary contact (1open and 1closed)
+Auxiliary contact (2open and 2closed)
+Alarm contact
+Auxiliary contact, alarm contact 
+Shunt release
+Under voltage release
+Residual current alarm with non-trip module
+Manual operational mechanism
+Motor-driven mechanism
+Rear connection
+Plug-in type
+Extending terminal bonding bar
+Interphase barrier
+Width (2P/3P/3P+N/4P)
+Height
+Depth (S type and H type)
+220/230/240,380/400/415 
+=== p32
+227C.1 Moulded Case Circuit BreakersMCCB P-
+250  400  630  
+125,160,180,200,
+225,250 250,280,315,320,350,400 400,500,630
+800 800 800 
+8 8 8 
+30/50/100/200/300/500 50/100/200/300/500/1000 50/100/200/300/500/1000
+50/100/200/300/500 50/100/200/300/500/1000 50/100/200/300/500/1000
+A: 30/50/100/200 B: 50/100/200/300 B: 50/100/200/300
+- C: 100/200/300/500 C: 100/200/300/500
+C: 100/200/300/500 D: 100/300/500/1000 D: 100/300/500/1000
+- - -
+B: 50/100/200/300 B: 50/100/200/300 B: 50/100/200/300
+C: 100/200/300/500 C: 100/200/300/500 C: 100/200/300/500
+- D: 100/300/500/1000 D: 100/300/500/1000
+- - E: -
+,äQ ,äQ ,äQ
+ð ð ð
+0.1/0.2/0.3 , optional 0.1/0.2/0.3 , optional 0.1/0.2/0.3 , optional
+S
+50
+35
+30
+18
+F
+25
+25
+H
+50
+25
+S
+50
+25
+IEC/EN 60947-2
+-25ȭ ~+70ȭ
+F
+36
+36
+H
+70
+36
+S
+50
+25
+F
+36
+36
+H
+70
+36
+A A A
+ð
+20000 
+40000 
+10000 
+ð ð
+10000 10000 
+20000 20000 
+8000 8000 
+78/78/105/140/140 -/-/140/185/185 -/-/140/185/185
+170 267 267 
+77/80 108.5/108.5 108.5/108.5
+0.3/0.4/0.5 , optional 0.3/0.4/0.5 , optional 0.3/0.4/0.5 , optional
+220/230/240(2P applies),380/400/415 380/400/415 380/400/415 
+=== p33
+228 C.1 Moulded Case Circuit Breakers MCCBP-
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+-
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+ȎȎ
+NXHM* series disconnector switch (Coming soon)
+Technical Parameters 
+Conventional thermal current Ith(A), 40Ȼ 63 125 160
+Rated current Ie (A)
+Rated insulation voltage Ui (V)
+Rated impulse withstand voltage Uimp (kV)
+Rated operational voltage Ue (V),AC 50/60Hz
+Number of poles
+Utilization category
+Ambient temperature
+ð
+ -35ȭ ~+70ȭ
+Without maintenance
+ð ð ð
+AC-22A/AC-23A AC-22A/AC-23A AC-21A(B)/AC-22A(B)
+800 1500 2000
+3P/4P 3P/4P 3P/4P
+400/415 400/415 400/415,690
+8 8 8
+800 800 800
+63 125 160
+With maintenance
+20000 20000 20000
+ AC415V ,In 
+40000 40000 40000
+Auxiliary contact
+10000 10000 10000
+Alarm contact
+Auxiliary contact, alarm contact
+Shunt release
+Under voltage release
+Manual operational mechanism
+Motor-driven mechanism
+Rear connection
+Plug-in
+Extending terminal bonding bar
+Interphase barrier
+Width (3P//4P) 78/103 78/103 90/120
+Height 135 135 155
+Depth 71 71 75.5
+Arcing distance
+Mechanical life (times)
+Electrical life (times)
+Accessories
+1;+0VHULHVSURGXFWRQO\KDV&(FHUWLnFDWLRQ
+Dimension and sizes (mm
+Width(W) x height(H) x depth(D)) 
+Rated short-time withstand current ICW (peak value A)AC 400/415V 1s
+IEC/EN/ 60947-3In conformity with standards
+=== p34
+229C.1 Moulded Case Circuit BreakersMCCB P-
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+Ȏ
+250 400 630 800 1000
+ð ð ð ð ð
+AC-21A(B)/AC-22A(B) AC-21A(B)/AC-22A(B) AC-21A(B)/AC-22A(B) AC-21A(B)/AC-22A(B) AC-21A(B)/AC-22A(B)
+4000
+IEC/EN 60947-3
+ -35ȭ ~+70ȭ
+5000 7800 10000 12000
+3P/4P 3P/4P 3P/4P 3P/4P 3P/4P
+380/400/415/690 400/415/690 400/415/690 400/415/690 400/415/690
+8 12 12 12 12
+1000 1000 1000 1000 1000
+250 400 630 800 1000
+20000 10000 10000 8000 5000
+40000 20000 20000 10000 10000
+10000
+1;+0VHULHVSURGXFWRQO\KDV&(FHUWLnFDWLRQ
+8000 8000 5000 2500
+105/140 140/185 140/185 182/240 210/280
+165 257 257 270 280
+77 108.5 108.5 114 118
+=== p35
+230 C.1 Moulded Case Circuit Breakers MCCBP-
+Only magnetic  
+release  
+Short circuit  
+protection  
+Frame size  Inm(A)
+63  
+125  
+160(W125)  
+250  
+400  
+630  
+800(W630)  
+1000(W800)  
+1250  
+1600  
+63  
+125  
+160(W125)  
+Neutral pole 
+protection
+(code of N 
+poles C/D)
+250 
+400 
+630 
+800(W630)  
+1000(W800)  
+1250  
+1600  
+Rated current In(A)
+10~63  
+10~125  
+125~250  
+250~400  
+400~630  
+1000:800~1000
+W800:800  
+800:630~800
+W630:630 
+160:25~160
+W125:25~125  
+1000~1250  
+ 1000~1600  
+Rated current In(A)Frame size Inm(A)
+10~63  
+10~125  
+125~250 
+250~400 
+400~630 
+800:630~800 W630:630 
+1000:800~1000 W800:800 
+1000~1250  
+ 1000~1600  
+Setting of short circuit  
+protection current  
+Fixed  
+Fixed  
+Fixed  
+Fixed  
+Fixed  
+Fixed  
+Fixed  
+Fixed  
+Adjustable  
+ Adjustable  
+Setting of neutral pole  
+protection current  
+Fixed  
+Fixed  
+Fixed  
+Fixed 
+Fixed 
+Fixed 
+Fixed 
+Fixed 
+Adjustable
+Adjustable  
+Setting value of short circuit protection  
+current Ii(A) and allowance  
+10In, ±20%   
+10In, ±20% 
+10In, ±20%   Ir<40A,Ir=500A
+10In, ±20% 
+10In, ±20% 
+10In, ±20%   
+10In, ±20% 
+10In, ±20%  
+Ii: (7-8-9-10) In 
+Ii: (7-8-9-10) In 
+Setting value of neutral pole short circuit  
+protection current (A) and allowance  
+Ii , ±20%
+Ii , ±20%
+Ii , ±20%
+Ii , ±20%
+Ii , ±20%
+Ii , ±20%
+Ii , ±20%
+Ii , ±20%
+Ii: (7-8-9-10)In
+Ii: (7-8-9-10)In
+Release time
+Instantaneous  
+action  
+Release time
+Instantaneous  
+action  
+Protection Feature 
+Distribution protection –Only magnetic release  
+160:25~160
+W125:25~125  
+=== p36
+231C.1 Moulded Case Circuit BreakersMCCB P-
+2YHUORDGSURWHFWLRQ
+63~1000(W800) 10~1000 Fixed
+I
+2
+t=constant
+1.05In(cold state), 2h non-trip(In ͽ 63A), 1h non-trip(Inð$
+1.30In(heat state), 2h trip(In ͽ 63A), 1h trip(Inð$
+1250~1600 1000~1600 Adjustable Ir  adjustable range: (0.7-0.8-0.9-1)In
+ 
+Short circuit 
+protection
+63
+125
+160(W125)  
+250
+400
+630
+800(W630)
+1000(W800)
+1250
+1600
+10~63
+10~125
+160:32~160 W125:125
+125~250
+250~400
+400~630
+800:630~800 W630:630
+1000:800~1000 W800:800
+1000~1250
+1000~1600
+Fixed
+Fixed
+Fixed
+Fixed
+Fixed
+Fixed
+Fixed
+Fixed
+Adjustable
+Adjustable
+10In , ±20%
+10In , ±20%
+10In , ±20%   Ir ð$,i =500A
+10In , ±20%
+10In , ±20%
+10In , ±20%
+10In , ±20%
+10In , ±20%
+Ii : (7-8-9-10) In   
+Ii : (7-8-9-10) In 
+Instantaneous 
+action
+ 
+Neutral pole 
+protection
+(code of N pole C/D)
+63
+125
+160(W125)  
+250
+400
+630
+800(W630)
+1000(W800)
+1250
+1600
+10~63
+10~125
+160:32~160 W125:125
+125~250
+250~400
+400~630
+800:630~800 W630:630
+1000:800~1000 W800:800
+1000~1250
+1000~1600
+Fixed
+Fixed
+Fixed
+Fixed
+Fixed
+Fixed
+Fixed
+Fixed
+Adjustable
+Adjustable
+Ir ,Ii , ±20% 
+Ir ,Ii , ±20% 
+Ir ,Ii , ±20%
+Ir ,Ii , ±20%
+Ir ,Ii , ±20%
+Ir ,Ii , ±20% 
+Ir ,Ii , ±20% 
+Ir ,Ii , ±20%
+Ii : (7-8-9-10) In 
+Ii : (7-8-9-10) In 
+Distribution protection—Thermal magnetic release  
+Thermal magnetic 
+release  
+Thermal magnetic 
+release  
+Setting of overcurrent 
+protection 
+Setting of short circuit 
+protection current
+Setting of neutral pole 
+protection current
+Setting value of short circuit protection 
+current Ii(A) and allowance
+Setting value of neutral pole overload 
+protection current(A)setting value  
+neutral pole short circuit protection current(A)
+Release time
+Frame size Inm(A)
+Frame size Inm(A)
+Frame size Inm(A)
+Release featureRated current In(A)
+Rated current In(A)
+Rated current In(A)
+=== p37
+232 C.1 Moulded Case Circuit Breakers MCCBP-
+Electronic release Frame size Inm(A) Rated current In(A) Setting of overcurrent protection IR (A) Release feature/time
+ 
+2YHUORDGORQJWLPHGHOD\
+protection
+ 
+160
+32 14-16-18-20-25-28-30-32
+ 
+ 
+63 32-36-40-45-50-56-60-63
+100 63-70-75-80-85-90-95-100
+125 63-70-75-80-90-100-110-125
+160 80-90-100-110-125-140-150-160
+250
+200 100-125-140-150-160-170-180-200
+250 125-140-150-160-180-200-225-250
+400
+300 150-160-180-200-225-250-280-300
+315 160-180-200-225-250-280-300-315
+320 160-180-220-225-250-280-300-320
+400 200-225-250-280-300-315-350-400
+630
+500 250-300-315-350-400-450-480-500
+630 400-450-480-500-530-560-600-630
+1000
+630 400-150-480-500-530-560-600-630
+800 630-660-680-700-720-750-780-800
+1000 630-680-720-780-820-900-950-1000
+1250 1250 630-700-800-900-1000-1100-1200-1250
+1600 1600 800-900-1000-1100-1250-1400-1500-1600
+Action allowance ±10%
+Short circuit short-time-delay 
+protection
+All series 32~1600 Isd=(1.5-2-3-4-5-6-8)Ir2))
+tsd=0.3,±0.06s
+Action allowance ±15%
+Instantaneous protection 160~1600 32~1600 Ii=(2-3-4-6-8-10-12)Ir2))
+Instantaneous action
+Action allowance ±15%
+Neutral pole protection
+(code of four pole C/D)
+All series 32~1600 IrN=(0.5 ,1)In2)) $GMXVWDEOH
+ 
+Indication of overload All series 32~1600 Ir0=1.2IR
+Protection Feature 
+Distribution protection—Electronic release  
+I
+2
+t=constant
+1RWH,QPð$WKHGHOD\DFWLRQWLPHFDQEH
+DGMXVWHGEHWZHHQVVVV,QPð$
+delay action time can be 12-60s-100s-150s
+Adjust in between.
+Name Test 
+current
+Appointment Time(5)
+tr set value
+12 60 80 100 150
+It is agreed 
+that the current 
+will not trip
+1.05lr 2h(ln ģ 63A)
+KOQð$
+Agree on the 
+trip current
+1.1.2lr ðK
+1.3lr 2h(ln ģ 63A)
+KOQð$
+1.5lr 21 107 142 178 267
+2lr 12 60 80 100 150
+7.2lr 0.9 4.6 6.2 7.7 11.6
+=== p38
+233C.1 Moulded Case Circuit BreakersMCCB P-
+Only magnetic 
+release Frame size Inm(A) Rated 
+current In(A)
+Setting of short circuit 
+protection current
+Setting value of short circuit 
+protection current Ii(A) 
+and allowance
+Release time
+Short circuit 
+protection
+125
+160(W125)
+250
+400
+630
+800(W630)
+10~125
+160:25~160 W125:25~125
+160~250
+315~400
+400~630
+800:630~800 W630:630
+Fixed
+Fixed
+Fixed
+Fixed
+Fixed
+Fixed
+10I±20%n  ,
+10I±20%n  , Ir ð$,i =500A
+10I±20%n  ,
+10I±20%n  ,
+10I±20%n  ,
+10I±20%n  ,
+Instantaneous action
+Frame size Inm(A) Residual current 
+Release type
+Residual current 
+release type
+Setting value of rated residual 
+current IäQ (A) Release time
+Residual action 
+current protection
+125/W125/160/250
+AC Type
+A Type
+Non delay: single grade and 
+non-adjustable
+30/50/100/200/300/500
+Three grades and adjustable A/C
+Delay type: single grade and 
+non-adjustable
+50/100/200/300/500
+Three grades and adjustable B/C
+400/630
+AC Type
+A Type
+Non delay: single grade and 
+non-adjustable
+50/100/200/300/500/1000
+Three grades and adjustable B/C/D
+Delay type: single grade and 
+non-adjustable
+50/100/200/300/500/1000
+Three grades and adjustable B/C/D
+800 AC Type
+100/200/300/500/1000
+C/D
+100/200/300/500/1000
+C/D
+Distribution protection—Only magnetic release + residual current release
+1RQGHOD\W\SH,äQ
+maximum breaking time(s) ð
+'HOD\W\SH,äQOLPLW
+non-driving time (s)
+Adjustable
+0.1 0.2 0.3
+'HOD\W\SH,äQPD[LPXP
+breaking time(s)
+Adjustable
+0.3 0.4 0.5
+=== p39
+234 C.1 Moulded Case Circuit Breakers MCCBP-
+Thermal magnetic 
+release
+Frame size Inm(A) Rated current 
+In(A)
+Overload protection current 
+Setting
+Release feature
+2YHUORDGSURWHFWLRQ All series 10A~800A Fixed
+I
+2
+t=constant
+1.05 In(cold state), 2h non-release(In ͽ 63A),1h non-release(Inð$
+1.30 In(heat state), 2h release(In ͽ 63A),1h release(Inð$
+Protection Feature 
+Distribution protection—Thermal magnetic release+ residual current release
+Frame size Inm(A)
+Residual 
+current
+release type
+Residual current release type Setting value of rated 
+residual current IäQ (A)
+Residual action 
+current protection
+125/W125/160/250 AC type
+A type
+Non delay
+Single grade and non-adjustable 30/50/100/200/300/500
+Adjustable A/C
+Non delay
+Single grade and non-adjustable 50/100/200/300/500
+Adjustable B/C
+400/630 AC type
+A type
+Non delay
+Single grade and non-adjustable 50/100/200/300/500/1000
+Adjustable B/C/D
+Non delay
+Single grade and non-adjustable 50/100/200/300/500/1000
+Adjustable B/C/D
+800 AC type
+Non delay
+Single grade and non-adjustable 100/200/300/500/1000
+Adjustable C/D
+Non delay
+Single grade and non-adjustable 100/200/300/500/1000
+Adjustable C/D
+Thermal magnetic 
+release Frame size Inm(A) Rated current In (A) Setting of short 
+circuit protection current
+Setting value of short circuit protection 
+current Ii (A) and allowance
+Short circuit 
+protection
+125 10~125 Stationary 12In ,±20% 
+160(W125)
+160:25~160
+W125:25~125
+Stationary 12lnnð$n=500A
+250 125~250 Stationary 12In ,±20%
+400 250~400 Stationary 12In ,±20%
+630 400~630 Stationary 12In ,±20%
+800(W630)
+800:630~800
+W630:630
+Stationary 12In ,±20%
+=== p40
+235C.1 Moulded Case Circuit BreakersMCCB P-
+Motor protection—Only magnetic release  
+ Frame size I (A)nm Rated current I (A) n
+Setting of neutral pole 
+protection current
+Setting value of neutral pole overload protection current(A)
+Setting value  neutral pole short circuit protection current(A)
+Neutral pole protection
+(code of N pole C/D)
+63
+125
+10~63
+10~125
+Fixed
+Fixed
+Ir ,Ii , ±20%
+Ir ,Ii , ±20%
+160(W125) 160:25~160
+W125:25~125
+Fixed Ir ,Ii , ±20%
+Fixed Ir ,Ii , ±20% 
+250 160~250 Fixed Ir ,Ii , ±20% 
+400
+630
+800(W630)
+315~400
+400~630
+800:630~800 W630:630
+Fixed
+Fixed
+Fixed
+Ir ,Ii , ±20%
+Ir ,Ii , ±20%
+Ir  ,Ii , ±20%
+1000(W800) 1000:800~1000
+W800:800 Fixed Ir  ,Ii , ±20%
+Thermal magnetic 
+release Frame size Inm(A) Rated current In (A) Setting of short 
+circuit protection current
+Setting value of short circuit 
+protection 
+current Ii (A) and allowance
+Set value of single pole operating 
+current for short circuit protection1i(A)
+Short circuit 
+protection
+125 10~125 Stationary 12In ,±20% 17In 
+160(W125)
+160:25~160
+W125:25~125
+Stationary 12lnnð$n=500A 17In nð$n=600A
+250 125~250 Stationary 12In ,±20% 17In 
+400 250~400 Stationary 12In ,±20% 17In 
+630 400~630 Stationary 12In ,±20% 17In 
+800(W630)
+800:630~800
+W630:630
+Stationary 12In ,±20% 17In 
+1000(W8000 1000:800~1000
+W800:800 Stationary 12In ,±20% 17In 
+=== p41
+236 C.1 Moulded Case Circuit Breakers MCCBP-
+Thermal magnetic 
+release
+Frame size  I (A)nm Rated current I (A)n
+Setting of overcurrent 
+protection
+Release feature
+2YHUORDGSURWHFWLRQ 63~1000(W800) 10~1000 Fixed
+I
+2
+t=constant
+1.0In (cold state),>2h non release
+1.2In (hot state), ͻ2h release
+ ,QðPLQ$ð,Qð$
+ðPLQ$ͻ,Qð$ðPLQ$ͻ,Qð$
+ ,QVð73ðV$ð,Qð$
+Vð73ðV(25Aͻ,Qð$Vð73ðV(250Aͻ ,Qð$
+Protection Feature 
+Motor protection—Thermal magnetic release
+Frame size Inm(A)
+Residual 
+current
+release type
+Residual current release type Setting value of rated 
+residual current IäQ (A)
+Residual action 
+current protection
+125/W125/160/250 AC type
+A type
+Non delay
+Single grade and non-adjustable 30/50/100/200/300/500
+Adjustable A/C
+Non delay
+Single grade and non-adjustable 50/100/200/300/500
+Adjustable B/C
+400/630 AC type
+A type
+Non delay
+Single grade and non-adjustable 50/100/200/300/500/1000
+Adjustable B/C/D
+Non delay
+Single grade and non-adjustable 50/100/200/300/500/1000
+Adjustable B/C/D
+800 AC type
+Non delay
+Single grade and non-adjustable 100/200/300/500/1000
+Adjustable C/D
+Non delay
+Single grade and non-adjustable 100/200/300/500/1000
+Adjustable C/D
+=== p42
+237C.1 Moulded Case Circuit BreakersMCCB P-
+Motor protection—Electronic release  
+Electronic release  Frame size Inm  (A) Frame size Inm  (A) Setting of overcurrent protection Ir  (A) Release feature/time
+2YHUORDGORQJWLPHGHOD\
+protection
+160
+32 14-16-18-20-25-28-30-32
+63 32-36-40-45-50-56-60-63
+100 63-70-75-80-85-90-95-100
+125 63-70-75-80-90-100-110-125
+160 80-90-100-110-125-140-150-160
+250
+200 100-125-140-150-160-170-180-200
+250 125-140-150-160-180-200-225-250
+400
+300 150-160-180-200-225-250-280-300
+315 160-180-200-225-250-280-300-315
+320 160-180-220-225-250-280-300-320
+400 200-225-250-280-300-315-350-400
+630
+500 250-300-315-350-400-450-480-500
+630 400-450-480-500-530-560-600-630
+800 800 630-800
+2SHUDWLRQDOORZDQFH ±20%
+Short circuit short-time-  
+delay protection Full range 32~630 Isd=(1.5-2-3-4-5-6-8)Ir2)) tsd=0.3,±0.06s
+Note: Customization, choose one of 0.2s, 0.3s, 0.4s, 
+0.5s, 0.6s, 0.7s, 0.8s.0. 9s2SHUDWLRQDOORZDQFH ±15%
+I
+2
+t=constant
+Name Test 
+current
+Appointment Time(5)
+tr set value
+10A 10 20 30
+It is agreed 
+that the current 
+will not trip
+1.05lr 2h(ln ģ 63A)
+KOQð$
+Agree on the 
+trip current
+1.1.2lr ðK
+1.3lr 2h(ln ģ 63A)
+KOQð$
+1.5lr 53 107 178 267
+2lr 30 60 100 150
+7.2lr 2.3 4.6 7.7 11.6
+=== p43
+238 C.1 Moulded Case Circuit Breakers MCCBP-
+Thermal magnetic 
+release Frame size Inm (A) Rated current In (A) Overload protection 
+current setting Release feature
+2YHUORDGSURWHFWLRQ Full range 10~800 Stationary
+I
+2
+t=constant
+1.0In (cold state),>2h non release
+1.2In (hot state), ͻ2h release
+ ,QðPLQ$ð,Qð$
+ðPLQ$ͻ,Qð$ðPLQ$ͻ,Qð$
+ ,QVð73ðV$ð,Qð$
+Vð73ðV(25Aͻ,Qð$Vð73ðV(250Aͻ ,Qð$
+Protection Feature 
+Motor protection—Only magnetic release + r esidual current release
+Motor protection—Thermal magnetic release+ r esidual current release  
+Thermal magnetic 
+release Frame size Inm(A) Rated current In (A) Setting of short 
+circuit protection current
+Setting value of short circuit 
+protection 
+current Ii (A) and allowance
+Set value of single pole operating 
+current for short circuit protection1i(A)
+Short circuit 
+protection
+125 10~125 Stationary 12In ,±20% 17In 
+160(W125)
+160:25~160
+W125:25~125
+Stationary 12lnnð$n=500A 17In nð$n=600A
+250 125~250 Stationary 12In ,±20% 17In 
+400 250~400 Stationary 12In ,±20% 17In 
+630 400~630 Stationary 12In ,±20% 17In 
+800(W630)
+800:630~800
+W630:630
+Stationary 12In ,±20% 17In 
+Frame size Inm(A)
+Residual 
+current
+release type
+Residual current release type Setting value of rated 
+residual current IäQ (A)
+Residual action 
+current protection
+125/W125/160/250 AC type
+A type
+Non delay
+Single grade and non-adjustable 30/50/100/200/300/500
+Adjustable A/C
+Non delay
+Single grade and non-adjustable 50/100/200/300/500
+Adjustable B/C
+400/630 AC type
+A type
+Non delay
+Single grade and non-adjustable 50/100/200/300/500/1000
+Adjustable B/C/D
+Non delay
+Single grade and non-adjustable 50/100/200/300/500/1000
+Adjustable B/C/D
+800 AC type
+Non delay
+Single grade and non-adjustable 100/200/300/500/1000
+Adjustable C/D
+Non delay
+Single grade and non-adjustable 100/200/300/500/1000
+Adjustable C/D
+=== p44
+239C.1 Moulded Case Circuit BreakersMCCB P-
+Thermal magnetic 
+release Frame size Inm(A) Rated current In (A) Setting of short 
+circuit protection current
+Setting value of short circuit 
+protection 
+current Ii (A) and allowance
+Set value of single pole operating 
+current for short circuit protection1i(A)
+Short circuit 
+protection
+125 10~125 Stationary 12In ,±20% 17In 
+160(W125)
+160:25~160
+W125:25~125
+Stationary 12lnnð$n=500A 17In nð$n=600A
+250 125~250 Stationary 12In ,±20% 17In 
+400 250~400 Stationary 12In ,±20% 17In 
+630 400~630 Stationary 12In ,±20% 17In 
+800(W630)
+800:630~800
+W630:630
+Stationary 12In ,±20% 17In 
+ 
+Frame size Inm(A)
+Residual 
+current
+release type
+Residual current release type Setting value of rated 
+residual current IäQ (A)
+Residual current 
+protection
+125/W125/160/250 AC type
+A type
+Non delay
+Single grade and non-adjustable 30/50/100/200/300/500
+Adjustable A/C
+Non delay
+Single grade and non-adjustable 50/100/200/300/500
+Adjustable B/C
+400/630 AC type
+A type
+Non delay
+Single grade and non-adjustable 50/100/200/300/500/1000
+Adjustable B/C/D
+Non delay
+Single grade and non-adjustable 50/100/200/300/500/1000
+Adjustable B/C/D
+800 AC type
+Non delay
+Single grade and non-adjustable 100/200/300/500/1000
+Adjustable C/D
+Non delay
+Single grade and non-adjustable 100/200/300/500/1000
+Adjustable C/D
+Motor protection—Thermal magnetic release+ residual current release
+=== p45
+240 C.1 Moulded Case Circuit Breakers MCCBP-
+AX-M3 auxiliary contact  
+Schematic diagram of  assembly 
+of auxiliary  contact with the body  
+For example: 63/125 frame right auxiliary contact code: AX-M1R  
+7 RLQGLFDWHWKH21RU2))VWDWHRIFLUFXLWEUHDNHU
+Wiring diagram
+Auxiliary contact can be wired  with indicator light. 
+7KH RSHUDWRU FDQ NQRZ WKH ORFDWLRQ RI VZLWFK C
+21C
+RUC
+2))C
+ ZLWKRXW RSHQ WKH SRZHU GLVWULEXWLRQ
+cabinet via indicator light.
+Table1 Frame size code
+AX     
+2SHQLQJRUIUHHWULS
+2))	75,3
+&ORVLQJ21
+Electrical characteristics  
+FX12    
+FX14     
+FX12    
+FX14     
+F11  QF    
+F14  
+F12  
+H  
+L12  
+Power supply  
+loop of  
+switching on  
+Loop of  
+VZLWFKLQJRŴ
+FX11     
+FX11  
+Inner Accessories
+)XQFWLRQ 5HPRWH LQGLFDWLRQ RI 21  jj2))jj SRVLWLRQ RI WKH EUHDNHU  FRQQHFW WR WKHFRQWURO FLUFXLW RI
+breaker.
+Applicable product: general (omit)ͫresidual current type (LE)
+Applicable product poles: 2P(2), general (omit)
+Frame size code (see table1)
+Installation site code : left side installation (code L) and right side 
+installation (code R)
+Name code of auxiliary contact
+Model description
+AX- ͇ ͇ ͇ ͇
+AX auxiliary contact
+Frame size 63/125 160(W125) 250 400/630 800(W630) 1000(W800) 1250/1600
+Code M1   M2 M3 M4 M5 M6 8/M8
+Operational voltage (V)
+AC-15 DC-13
+AC380/400/415 DC110 DC220/250
+2SHUDWLRQDO
+current (A)
+63~320 0.26 0.14 0.14
+400~1000 0.4 0.2 0.2
+1250,1600 0.47 0.27 0.27
+=== p46
+241C.1 Moulded Case Circuit BreakersMCCB P-
+Wiring diagram
+Alarm contact can be connected with indicator light, buzzer and the like, and thus the operator can be 
+timely informed in case of release of circuit breaker.
+For instance: the left alarm contact code of 63/125 frame is: AL-M1L
+Table1 frame size code
+7 RLQGLFDWHWKH21RU2))kVWDWHRIFLUFXLWEUHDNHU
+Electrical characteristics
+AL-M6 alarm contact  
+Schematic diagram of assembly 
+of  alarm contact with the body
+AL  
+2SHQRUFORVH
+2))	21
+TRIP  
+B12 
+B14  
+B12 
+B14  
+B11  
+B11  
+B11   QF     
+B14     
+B12  
+Power supply  
+Inner Accessories
+Function: It is mainly used to provide signal in case of failure of circuit breaker or free trip.
+Reasons for alarm contact to send failure indication signal:
+Applicable product: general (omit)ͫresidual current type (LE)
+Applicable product poles: 2P(2), general (omit)
+Frame size code (see table1)
+Name code of alarm contact
+͆2YHUORDGRUVKRUWFLUFXLWWULS
+͆ Under voltage trip
+͆ Residual current operated trip
+͆ Manual free trip
+Installation site code : left side installation (code L) and right side 
+installation (code R)
+Model description
+AL- ͇ ͇ ͇ ͇
+AL alarm contact
+Frame size 63/125 160(W125) 250 400/630 800(W630) 1000(W800) 1250/1600
+Code M1   M2 M3 M4 M5 M6 8/M8
+Operational voltage (V)
+AC-15 DC-13
+AC380/400/415 DC110 DC220/250
+2SHUDWLRQDO
+current (A)
+63~250 0.26 0.14 0.14
+400~1000 0.4 0.2 0.2
+1250,1600 0.47 0.27 0.27
+=== p47
+242 C.1 Moulded Case Circuit Breakers MCCBP-
+Frame size (A)
+Under voltage release code (VA or W)
+AC220V/230V/240V   AC380V/400V/415V
+63/125
+160(W125)
+250/320
+400/630
+800(W630)
+1000(W800)
+1600
+3.1
+3.2
+3.3
+2.5
+1.6
+1.6
+1.6
+4
+3.9
+4.3
+3.6
+2
+2
+2
+UV T-M4 under voltage release  
+Schematic diagram of assembly 
+of under voltage release and non-
+release module with the body  
+Electricalcharacteristics   
+2SHUDWLQJFKDUDFWHULVWLFV
+Inner Accessories
+)XQFWLRQ7 RVZLWFKRŴWKHFLUFXLWEUHDNHULQFDVHRIXQGHUYROWDJHRISRZHUVXSSO\VRDVWRSURWHFWWKH
+electric equipment.
+͆ 7KHXQGHUYROWDJHUHOHDVHVKDOOVZLWFKRŴWKHFLUFXLWEUHDNHUUHOLDEO\ZKHQWKHSRZHUVXSSO\YROWDJH
+decreases (or even decrease slowly) to 70%-35% of rated control power supply voltage.
+͆ It shall ensure the closing of breaker when the power supply voltage equals to or is more than 85% of 
+rated control power supply voltage of under voltage release.
+͆ The under voltage release shall be able to prevent closing of circuit breaker when the supply voltage is 
+less than 35% of rated control supply voltage of under voltage release.
+Table2 Applicable voltage code
+For example: right under voltage release code of 63/125 frame 400V: UV T-M1A2
+Table1 frame size code
+Model description
+UVT- ͇ ͇ ͇ ͇ ͇
+UVT under voltage release
+Applicable product: Thermal-magnetic (omit)ͫresidual current 
+type(LE): Electronic(E)
+Applicable product poles: 2P(2), general (omit)
+Applicable voltage code (see table2, only A1, A2 are applicable)
+Frame size code (see table1)
+Name code of under voltage release
+Installation site code : left side installation (code L) and right side 
+installation (code R)
+Frame size
+Voltage AC220V/230V/240V AC380V/400V/415V
+63/125 160(W125) 250 400/630 800(W630) 1000(W800) 1250/1600
+Code
+Code
+2SHUDWLQJFRQGLWLRQV;86)
+6ZLWFKLQJRŴUHOLDEO\ 35%~70%
+Preventing closing ð
+Closing reliably ñ
+1s
+10002SHUDWLRQWLPHV
+A1 A2
+M1   M2 M3 M4 M5 M6 M7
+Response time
+=== p48
+243C.1 Moulded Case Circuit BreakersMCCB P-
+Wiring diagram
+X   Uc2  Uc  P1   P2  
+power supply  
+=== p49
+244 C.1 Moulded Case Circuit Breakers MCCBP-
+Reliable operating voltage  70%~110%XUs
+Conduction time 
+(pulse mode)
+minimum 10ms
+maximum 1s
+Response time
+Number of operations  
+30ms
+1000
+Frame size(A) Code of under voltage release (VA or W)
+AC220V/230V/240V AC380V/400V/415V DC24V DC110V DC220V
+63/125
+160(W125)
+250/320
+400/630
+800(W630)
+1000(W800)
+1250/1600
+76
+73
+68.5
+62.5
+153
+153
+175
+91.5
+96.5
+112
+68
+168
+163
+183
+91
+91
+85.3
+100
+120
+120
+140
+80
+52.8
+58
+105
+105
+105
+143
+136
+71
+66
+56
+56
+56
+286
+SHT-M2 shunt release  
+Schematic diagram of assembly 
+of shunt release with the body  
+Electrical characteristics
+2SHUDWLQJFKDUDFWHULVWLFV
+Inner Accessories
+Function: Shunt release is an accessory for remote control. 
+The shunt release shall be able to make circuit breaker operating reliably when the power voltage 
+equals to any voltage within the range of 70%~110% of rated control power voltage.
+For example: left shunt release code of 63/125 housing 400V: SHT-M1A2L
+Table2 Applicable voltage code
+Table1 frame size code
+Model description
+SHT- ͇ ͇ ͇ ͇ ͇
+SHT shunt release
+Applicable product poles: 2P(2), general (omit)
+Applicable voltage code (see table2, only A1, A2 are applicable)
+Frame size code (see table1)
+Name code of shunt release
+Applicable product: general (omit)ͫresidual current type (LE)
+Installation site code : left side installation (code L) and right side 
+installation (code R)
+Frame size
+Voltage AC220V/230V/240V AC380V/400V/415V DC24V  DC110V  DC220V
+63/125 160(W125) 250 400/630 800(W630) 1000(W800) 1250/1600
+Code
+Code A1 A2 D1 D2 D3
+M1   M2 M3 M4 M5 M6 M7
+=== p50
+245C.1 Moulded Case Circuit BreakersMCCB P-
+Wiring diagram
+Shunt release  
+K  
+C1  C2  
+SB  
+=== p51
+246 C.1 Moulded Case Circuit Breakers MCCBP-
+Category Model
+Structural style
+9ROWDJHVSHFLnFDWLRQ
+Rated frequency  50/60 Hz
+Wiring diagram  
+X  
+Power supply  
+P1    
+ Control appliance
+ P2    
+External power source  
+ S1     S2    
+SB1(Making)  
+SB2(Breaking)  
+ S4  
+ All series
+ DC-AC
+AC110V , 230V , 400V ,   AC220V , 230V , 240V ,  
+AC380V , 400V , 415V , 
+DC24V , 110V , 220V , DC110V , 220V
+MD-M2 electric operational mechanism  
+Schematic diagram of assembly of 
+motor-driven mechanism with the body  
+External Accessories
+Function: it is applicable for switching circuit breaker on and off and retrip remotely, as well as 
+automation application.
+Model description
+MD - ͇ ͇ ͇ ͇
+MD motor-driven mechanism
+Product breaking capacity: General (omit), S,H.
+Applicable voltage code (see table2, only A1, A2 are applicable)
+Frame size code (see table1)
+Name code of motor-driven mechanism
+Applicable product: Thermal-magnetic (omit), Electronic type (E),
+residual current type (LE).
+For example: motor driven code of 63/125 frame moulded case circuit breaker 
+400V: MD-M1A2
+Table1 frame size code
+Electrical characteristics
+Table2 Applicable voltage code
+'HVFULSWLRQ6%6%LVVHSDUDWHO\WKHRQDQGRŴEXWWRQ
+P1, P2 are the external power line terminal. P1 will be connected to“+”, and P2 will be connected to “-”if 
+the external power source is DC.
+Frame size
+Voltage AC220V/230V/240V AC380V/400V/415V DC24V  DC110V  DC220V
+63/125 160(W125) 250 400/630 800(W630) 1000(W800) 1250/1600
+Code
+Code A1 A2 D1 D2 D3
+M1   M2 M3 M4 M5 M6 M7
+=== p52
+247C.1 Moulded Case Circuit BreakersMCCB P-
+Frame size
+63A
+160(W125)A
+400A
+800(W630)A 1000(W800)A 1250/1600A
+125A 630A
+Installation size H(mm) 92 97 97 .5 154 153 154.5 156
+H  
+Motor-driven mechanism 
+Installation sketch of electric operational mechanism
+250A
+=== p53
+248 C.1 Moulded Case Circuit Breakers MCCBP-
+Frame size
+63A
+160(W125)A 250A
+400A
+800(W630)A 1000(W800)A
+125A 630A
+Installation sizesH(mm) 53.5 61.5 63.5 98 97 97
+Handle length L(mm) 65 95
+Installation diagram of manual operational mechanism
+H  
+18  
+Min=160mm  
+30.5  
+10
+77
+frame current͹63, 125, 160(W125), 250, 
+400, 630, 800(W630), 1000(W800) 
+53  
+Ő36  
+frame current͹1250, 1600  
+ERH-M6  
+Scheme diagram of assembly  of 
+manual operational  mechanism 
+with the body  
+PIA-M2  
+External Accessories
+Function: It realizes switching on, off and restriping via rotary handle according to human body 
+mechanics with unique design and transmission device. 
+For example: manual operational mechanism code of 63/125 frame residual current 
+operating: ERH-M1LE
+Model description
+ERH - ͇ ͇
+ERH manual operational mechanism
+Frame size (table 1)
+Name code of manual operational mechanism
+Table1 frame size code
+&DWHJRU\FRGHRIDGDSWLYHSURGXFWVWKHUPDOPDJQHWLFW\SH
+electronic type (no code)
+residual current (code LE)
+Frame size 63/125 160(W125) 250 400/630 800(W630) 1000(W800) 1250/1600
+Code M1   M2 M3 M4 M5 M6 M7 
+ 2- 5.5Ő
+ 45°
+D
+Ő78  
+=== p54
+249C.1 Moulded Case Circuit BreakersMCCB P-
+PIA plug-in basement 
+Function: It is convenient to replace moulded case circuit breaker without disassembling inlet-outlet line. 
+Model description 
+PIA- ͇ ͇  
+Applicable product poles: 3(3p),4(4p)  
+Frame size code(see table1)  
+Name code of plug-in basement  
+For example: plug-in basement code of 160 frame three-pole circuit breaker: PIA-M2 3  
+Frame size code
+Frame size 63/125 160(W125) 250 400/630 800(W630) 1000(W800)
+Code M1 M2 M3 M4 M5 M6
+=== p55
+250 C.1 Moulded Case Circuit Breakers MCCBP-
+Frame size 63/125 160(W125) 250 400/630 800(W630) 1000(W800) 1250/1600
+Code M1 M2 M3 M4 M5 M6 M7
+Frame size 63/125 160(W125) 250 400/630 800(W630) 1000(W800)
+Code M1 M2 M3 M4 M5 M6
+FCP-M4  
+Assembly scheme diagram of  
+front connection plate and the 
+body  
+RCP-M3  
+Assembly scheme diagram of 
+rear connection plate and the 
+body
+External Accessories
+Function: It grants the breaker a flexible line connecting way. The phase spacing can increase via 
+accessories so as to increase the electrical space between the adjacent phases of line terminal of input 
+and output of breaker, and thus increase the safety among the lines.
+)XQFWLRQ,WJUDQWVWKHEUHDNHUZLWKoH[LEOHOLQHFRQQHFWLQJZD\ZKLFKLVXVHGWRPDWFKWKHVZLWFKERDUG
+or other requirements so as to realize the line connecting on the back of the installation plate.
+For example: 63/125 frame three-pole circuit front connection place code: FCP-M13
+For example: 63/125 frame three-pole circuit breaker with rear connection plate 
+code: RCP-M 13
+Table1 frame size code
+Table1 frame size code
+Model description
+Model description
+FCP - ͇ ͇
+RCP - ͇ ͇
+FCP front connection plate
+RCP rear connection plate
+Frame size code (table 1)
+Frame size code (table 1)
+Name code of front connection plate
+Name code of rear connection plate
+Pole number code of adaptive product: two poles (code 2), three poles 
+(code 3), four poles (code 4)
+Pole number code of adaptive product: two poles (code 2), three poles 
+(code 3), four poles (code 4)
+=== p56
+251C.1 Moulded Case Circuit BreakersMCCB P-
+Complementary Technical Data
+1RWH7KHUHLVQRQHHGRIFXUUHQWGHUDWLQJDVQRVSHFLnFDWLRQLQWKHWDEOH
+Plug-in and rear connection current derating table 
+It has no impact on the breaker feature where the altitude equals to 2000 m or below. The breaker electrical feature shall be corrected according to the 
+following table.
+$OWLWXGHUHGXFLQJFDSDFLW\DQGFRUUHFWLRQFRHŵFLHQWWDEOH
+Altitude (m) 2000 3000 4000 5000
+&RUUHFWLRQFRHŵFLHQWRIRSHUDWLQJFXUUHQW 1In 0.94In 0.88In 0.85In
+Maximum operationnal voltage (V) 690 600 500 440
+Insulation voltage (V) 1000 800 700 600
+Power frequency withstand voltage (V) 2000 1500 1000 800
+Frame size Rated current(A) Plug-in derating current(A) Note
+630
+500 450
+630 520
+800
+700 650
+800 720
+1000
+900 850
+1000 920
+=== p57
+252 C.1 Moulded Case Circuit Breakers MCCBP-
+Power loss table  
+Parameter table of connecting cable/copper bar 
+Product model Making current(A) Single pole resistancePå
+3/4pole total power loss 
+Front connection Rear connection Plug-in rear connection
+NXM-63 63 1.8 21 25 28
+NXM-125 125 0.6 36 44 51
+NXM-W125 125 0.42 23 30 48
+NXM-160 160 0.42 38 45 53
+NXM-250 250 0.35 47 55 65
+NXM-400 400 0.13 88 95 145
+NXM-630 630 0.09 180 190 200
+NXM-W630 630 0.07 178 140(520A) 152(520A)
+NXM-800 800 0.07 200 230 290
+NXM-W800 800 0.058 160 212 234
+NXM-1000 1000 0.058 250 280 300
+NXM-1250 1250 0.042 265 - -
+NXM-1600 1600 0.027 280 - -
+NXMS-160 160 0.38 35 42 50
+NXMS-250 250 0.3 44 52 62
+NXMS-400 400 0.13 82 90 140
+NXMS-630 630 0.07 140 130(520A) 150(520A)
+NXMS-1000 1000 0.05 230 250(920A) 270(920A)
+NXMS-1250 1250 0.04 265 - -
+NXMS-1600 1600 0.027 280 - -
+NXMLE-125 125 0.65 40 48 54
+NXMLE-160(W125) 160 0.5 48 56 68
+NXMLE-250 250 0.4 55 64 74
+NXMLE-400 400 0.15 103 112 162
+NXMLE-630 630 0.11 170 160(520A) 180(520A)
+NXMLE-800 800 0.09 220 180(720A) 200(720A)
+NXHM-63 63 1.8 21 25 28
+NXHM-125 125 0.6 36 44 51
+NXHM-160 160 0.42 38 45 53
+NXHM-250 250 0.35 47 55 65
+NXHM-400 400 0.13 88 95 145
+NXHM-630 630 0.09 178 140(520A) 152(520A)
+NXHM-800 800 0.07 200 160(720A) 180(720A)
+NXHM-1000 1000 0.058 250 280(920A) 310(920A)
+Rated current (A) Section of wire (mm
+2
+)
+10 1.5
+16, 20 2.5
+25 4.0
+32 6.0
+40, 50 10
+63 16
+80 25
+100 35
+125, 140 50
+160 70
+180, 200, 225 95
+250 120
+280, 315, 320, 350 185
+400 240
+7KHUHIHUHQFHVHFWLRQRIFRQQHFWLQJFDEOHFRSSHUEDUZLWKGLŴHUHQWUDWHGFXUUHQWLVDVIROORZV
+=== p58
+253C.1 Moulded Case Circuit BreakersMCCB P-
+The above reference section is the reference value under 40 degrees operating environmental temperature. 
+7KHUHFRPPHQGHGYDOXHRIWLJKWHQLQJWRUTXHRIGLŴHUHQWKRXVLQJFXUUHQWFRQQHFWLQJFDEOHFRSSHUEDULVDVIROORZV
+1)
+ Tighten the torque of busbar (or extension busbar/connection lug) in case of connecting with the body directly. 
+2)
+ Tighten the torque of connecting terminal behind the stationary breaker/tighten the torque of connecting terminal of plug in breaker. 
+3)
+ Tighten the torque of extension busbar of terminal on the plug-in pedestal. 
+4)
+  Value of torque is 3 for 10A~63A of frame current 63 and 125A breaker, value of torque is 6 for 70A~125A for frame current 125A breaker.  
+Rated current (A)
+Cable Copper bar
+Section (mm
+2
+) Quantity Width × thickness (mm) Quantity
+500 150 2 30×5 2
+630 185 2 40×5 2
+700, 800 240 2
+50×5 2
+50×10 1
+900, 1000 - -
+50×5 3
+63×10 1
+1250 - -
+50×5 3
+40×10 2
+1600 - -
+60×5 4
+60×10 2
+Rated current (A) 63A/125A 160A(W125) 250A/320A 400A/630A 800A(W630) 1000A(W800) 1250A/1600A
+Torque (N m)
+1)
+3/6
+4)
+10 12 30 40 40 30
+Torque (N m)
+2)
+3/6
+4)
+10 12 30 40 40 30
+Torque (N m)
+3)
+3/6
+4)
+10 12 30 40 40 30
+Upstream NXM-63 NXM-125 NXM-160 NXM-250 NXM-400 NXM-630 NXM-800 NXM-1000
+breaking capacity
+IcuͧkA rms)
+S H S H S H S H S H S H S H S H
+25 50 25 50 36 50 36 50 50 70 50 70 50 70 50 70
+Downstream Breaking capacityIcu(kA rms)
+NXB-40 4.5 10 10 10 10 10 10 - - - - - - - - - -
+NXB-63 6 10 10 10 10 10 10 10 10 - - - - - - - -
+NB1-63 6 10 10 10 10 10 10 10 10 - - - - - - - -
+NXB-125 10 15 15 15 15 15 15 15 15 - - - - - - - -
+NXM-63S 25 36 36 36 36 36 36 36 50 36 50 36 50
+NXM-63H 50 50 50 70 70 70
+NXM-125S 25 36 36 36 36 36 36 50 36 50 36 50
+NXM-125H 50 50 50 50 70 50 70 50 70
+NXM-160S 36 50 50 50 70 50 70 50 70
+NXM-160H 50 70 70 70
+NXM-250S 36 50 50 70 50 70 50 70 50 70
+NXM-250H 50 70 70 70 70
+NXM-400S 50 70 70 70 70
+NXM-400H 70
+NXM-630S 50 70 70 70
+NXM-630H 70
+NXM-800S 50 70 70
+NXM-800H 70
+NXM-1000S 50 70
+NXM-1000H 70
+Cascading (AC380/400/415V)
+=== p59
+254 C.1 Moulded Case Circuit Breakers MCCBP-
+Upstream NXM-160
+NXMS-160 NXM-250 NXMS-250 NXM-400 NXMS-400 NXM-630 NXMS-630 NXM-800 NXMS-800 NXM-1000 NXMS-1000NXM-125
+NXM-63
+Downstream In(A) 10 16 20 25 32 40 50 63 80 100 125 160 32 63 100 125 160 125 160 180 200 225 250 160 200 225 250 250 315 350 400 250 300 315 400 400 500 630 400 500 630 630 700 800 630 700 800 630 700 800 1000 630 800 1000
+NB1-63
+NBX-63
+tripping curve:B/C
+ð 130 160 200 260 320 400 500 630 800 1000 1300 260 500 800 1000 1300 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+16 200 260 320 400 500 630 800 1000 1300 260 500 800 1000 1300 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+20 320 400 500 630 800 1000 1300 500 800 1000 1300 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+25 400 500 630 800 1000 1300 500 800 1000 1300 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+32 500 630 800 1000 1300 500 800 1000 1300 2000 5000 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+40 630 800 1000 1300 800 1000 1300 2000 5000 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+50 800 1000 1300 800 1000 1300 2000 5000 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+63 1000 1300 1000 1300 2000 5000 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+NXM-
+160
+NXM-
+63
+10 630 800 1000 1300 260 500 800 1000 1300 1000 1300 2500 2500 2500 2800 1300 2500 2500 2800 T T T T T T T T T T T T T T T T T T T T T T T T T T T
+16 630 800 1000 1300 260 500 800 1000 1300 1000 1300 2500 2500 2500 2800 1300 2500 2500 2800 T T T T T T T T T T T T T T T T T T T T T T T T T T T
+20 630 800 1000 1300 260 500 800 1000 1300 1000 1300 2500 2500 2500 2800 1300 2500 2500 2800 T T T T T T T T T T T T T T T T T T T T T T T T T T T
+25 630 800 1000 1300 500 800 1000 1300 1000 1300 2500 2500 2500 2800 1300 2500 2500 2800 T T T T T T T T T T T T T T T T T T T T T T T T T T T
+32 630 800 1000 1300 500 800 1000 1300 1000 1300 2500 2500 2500 2800 1300 2500 2500 2800 T T T T T T T T T T T T T T T T T T T T T T T T T T T
+NXM-
+125 40 630 800 1000 1300 500 800 1000 1300 1000 1300 2000 2500 2500 2800 1300 2500 2500 2800 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+50 630 800 1000 1300 800 1000 1300 1000 1300 2000 2500 2500 2800 1300 2500 2500 2800 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+63 800 1000 1300 800 1000 1300 1000 1300 2000 2500 2500 2800 1300 2500 2500 2800 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+80 1000 1300 1000 1300 1000 1300 1500 2500 2500 2800 1300 2500 2500 2800 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+100 1300 1300 1300 1500 2000 2000 2800 1300 2000 2000 2800 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+125 1600 1800 2800 1600 1800 2800 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+160 2000 2000 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+NXM-250
+2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+3500 4000 5000 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+4000 5000 5000 T T T T T T T T T T T T T T T T T T T
+5000 5000 T T T T T T T T T T T T T T T T T T T
+5000 5000 T T T T T T T T T T T T T T T T T T T
+NXMS-250
+2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+3500 4000 5000 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+4000 5000 5000 T T T T T T T T T T T T T T T T T T T
+5000 5000 T T T T T T T T T T T T T T T T T T T
+NXM-400
+5000 5000 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+NXMS-400
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+=== p60
+255C.1 Moulded Case Circuit BreakersMCCB P-
+Upstream NXM-160
+NXMS-160 NXM-250 NXMS-250 NXM-400 NXMS-400 NXM-630 NXMS-630 NXM-800 NXMS-800 NXM-1000 NXMS-1000NXM-125
+NXM-63
+Downstream In(A) 10 16 20 25 32 40 50 63 80 100 125 160 32 63 100 125 160 125 160 180 200 225 250 160 200 225 250 250 315 350 400 250 300 315 400 400 500 630 400 500 630 630 700 800 630 700 800 630 700 800 1000 630 800 1000
+NB1-63
+NBX-63
+tripping curve:B/C
+ð 130 160 200 260 320 400 500 630 800 1000 1300 260 500 800 1000 1300 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+16 200 260 320 400 500 630 800 1000 1300 260 500 800 1000 1300 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+20 320 400 500 630 800 1000 1300 500 800 1000 1300 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+25 400 500 630 800 1000 1300 500 800 1000 1300 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+32 500 630 800 1000 1300 500 800 1000 1300 2000 5000 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+40 630 800 1000 1300 800 1000 1300 2000 5000 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+50 800 1000 1300 800 1000 1300 2000 5000 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+63 1000 1300 1000 1300 2000 5000 T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T
+NXM-
+160
+NXM-
+63
+10 630 800 1000 1300 260 500 800 1000 1300 1000 1300 2500 2500 2500 2800 1300 2500 2500 2800 T T T T T T T T T T T T T T T T T T T T T T T T T T T
+16 630 800 1000 1300 260 500 800 1000 1300 1000 1300 2500 2500 2500 2800 1300 2500 2500 2800 T T T T T T T T T T T T T T T T T T T T T T T T T T T
+20 630 800 1000 1300 260 500 800 1000 1300 1000 1300 2500 2500 2500 2800 1300 2500 2500 2800 T T T T T T T T T T T T T T T T T T T T T T T T T T T
+25 630 800 1000 1300 500 800 1000 1300 1000 1300 2500 2500 2500 2800 1300 2500 2500 2800 T T T T T T T T T T T T T T T T T T T T T T T T T T T
+32 630 800 1000 1300 500 800 1000 1300 1000 1300 2500 2500 2500 2800 1300 2500 2500 2800 T T T T T T T T T T T T T T T T T T T T T T T T T T T
+NXM-
+125 40 630 800 1000 1300 500 800 1000 1300 1000 1300 2000 2500 2500 2800 1300 2500 2500 2800 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+50 630 800 1000 1300 800 1000 1300 1000 1300 2000 2500 2500 2800 1300 2500 2500 2800 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+63 800 1000 1300 800 1000 1300 1000 1300 2000 2500 2500 2800 1300 2500 2500 2800 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+80 1000 1300 1000 1300 1000 1300 1500 2500 2500 2800 1300 2500 2500 2800 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+100 1300 1300 1300 1500 2000 2000 2800 1300 2000 2000 2800 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+125 1600 1800 2800 1600 1800 2800 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+160 2000 2000 2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+NXM-250
+2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+3500 4000 5000 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+4000 5000 5000 T T T T T T T T T T T T T T T T T T T
+5000 5000 T T T T T T T T T T T T T T T T T T T
+5000 5000 T T T T T T T T T T T T T T T T T T T
+NXMS-250
+2800 3500 4000 5000 2800 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+3500 4000 5000 3500 3500 5000 T T T T T T T T T T T T T T T T T T T
+4000 5000 5000 T T T T T T T T T T T T T T T T T T T
+5000 5000 T T T T T T T T T T T T T T T T T T T
+NXM-400
+5000 5000 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+NXMS-400
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 9500 12000 9500 9500 12000
+=== p61
+256 C.1 Moulded Case Circuit Breakers MCCBP-
+NXM-63S/H, 125S/H 
+NXM-63S/H, 125S/H         
+NXM-63S/H, 125S/H         
+Front connection, dimension (mm)
+Installation size of baseplate
+Coupling plates, dimension (mm)
+6SHFLnFDWLRQ
+and model Hmax H1 H2
+H3
+10-63(A) 65-125(A)
+NXM-63E/Sa125E/S 90 71 64 20.5 21
+NXM-63F/Ha125F/H 100 81 74 30.5 31
+
+=== p62
+257C.1 Moulded Case Circuit BreakersMCCB P-
+NXM-63S/H, 125S/H 
+NXM-63S/H, 125S/H 
+NXM-63S/H, 125S/H 
+Rear connection (mm)
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+
+=== p63
+258 C.1 Moulded Case Circuit Breakers MCCBP-
+Rear connection (mm)
+Plug-in rear connection (mm)
+NXM-63S/H, 125S/H 
+NXM-63S/H, 125S/H 
+=== p64
+259C.1 Moulded Case Circuit BreakersMCCB P-
+NXM-160(W125)S/H  
+NXM-160(W125)S/H  
+Rear connection, dimension (mm)
+Installation size of baseplate (mm)
+G
+6SHFLnFDWLRQ
+and model Hmax H1 H2 G Remark
+NXM-160(W125)S 96 75.5 62 19 2P/3P/4P
+NXM-160(W125)H 112 91 77 .5 17 3P/4P
+NXM-160(W125)S/H    
+Coupling plates, dimension (mm)
+
+=== p65
+260 C.1 Moulded Case Circuit Breakers MCCBP-
+Plug-in back-panel wiring, outline and installation size (mm)
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+13
+NXM-160(W125)S/H    
+NXM-160(W125)S/H    
+NXM-160(W125)S/H    
+=== p66
+261C.1 Moulded Case Circuit BreakersMCCB P-
+Rear connection, dimension (mm)
+Plug-in rear connection, dimension (mm)
+63.5
+60
+3P
+Y
+3
+M8
+135Y
+NXM-160(W125)S/H    
+NXM-160(W125)S/H    
+=== p67
+262 C.1 Moulded Case Circuit Breakers MCCBP-
+Front-panel wiring, installation size (mm)
+NXM-250S/H
+NXM-250S/H
+NXM-250S/H
+Front connection, dimension (mm)
+165
+x
+Z
+23
+10
+6SHFLnFDWLRQ
+and model Hmax H1 H2 H3
+125/160A 180/200A 225/250A
+NXM-250S 98 77 62 23 23 23
+NXM-250H 123 102 87 23 23.5 24
+Coupling plates, dimension (mm)
+
+=== p68
+263C.1 Moulded Case Circuit BreakersMCCB P-
+Installation size of baseplate (mm)
+NXM-250S/H
+NXM-250S/H
+NXM-250S/H
+Cabinet gate hole (small) size (mm)  
+Cabinet gate hole (large) size (mm)  
+S:77.5
+
+=== p69
+264 C.1 Moulded Case Circuit Breakers MCCBP-
+Installation size of baseplate (mm)
+Plug-in rear connection, dimension (mm)
+NXM-250S/H
+NXM-250S/H
+=== p70
+265C.1 Moulded Case Circuit BreakersMCCB P-
+NXM-400S/H, 630S/H
+NXM-400S/H, 630S/H
+NXM-400S/H, 630S/H
+Front connection, dimension (mm)  
+Installation size of baseplate (mm)
+6SHFLnFDWLRQ
+and model H3 H4 Remark
+NXM-400S/H
+NXM-630S/H
+37 39 250A~380A
+37 .5 400A~450A
+38.5 41 500A~550A
+40 600A~630A
+Coupling plates, dimension (mm)
+
+=== p71
+266 C.1 Moulded Case Circuit Breakers MCCBP-
+Rear connection, dimension (mm)
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+NXM-400S/H, 630S/H
+NXM-400S/H, 630S/H
+NXM-400S/H, 630S/H
+=== p72
+267C.1 Moulded Case Circuit BreakersMCCB P-
+NXM-400S/H, 630S/H
+NXM-400S/H, 630S/H
+Installation size of baseplate (mm)
+Plug-in rear connection, dimension (mm)
+258
+=== p73
+268 C.1 Moulded Case Circuit Breakers MCCBP-
+Installation size of baseplate(mm)
+NXM-800(W630)S/H
+NXM-800(W630)S/H
+NXM-800(W630)S/H
+Front connection, dimension (mm)
+6SHFLnFDWLRQ
+and model H3 H4 Remark
+NXM-800(W630)S/H
+41 43 630A
+42 44 700A
+43 45 800A
+Coupling plates, dimension (mm)
+
+=== p74
+269C.1 Moulded Case Circuit BreakersMCCB P-
+Cabinet gate hole (small) size (mm)
+NXM-800(W630)S/H
+NXM-800(W630)S/H
+NXM-800(W630)S/H
+Cabinet gate hole (large) size (mm)
+Rear connection, dimension (mm)
+=== p75
+270 C.1 Moulded Case Circuit Breakers MCCBP-
+Rear connection, dimension(mm)
+Plug-in rear connection, dimension (mm)
+281
+NXM-800(W630)S/H
+NXM-800(W630)S/H
+=== p76
+271C.1 Moulded Case Circuit BreakersMCCB P-
+NXM-1000(W800)S/H  
+NXM-1000(W800)S/H  
+NXM-1000(W800)S/H  
+Front connection, dimension (mm)
+Installation size of baseplate (mm)
+6SHFLnFDWLRQ
+and model H3 H4 Remark
+NXM-1000(W800)S/H 41 41 800A
+42.5 43.5 900-1000A
+Coupling plates, dimension (mm)
+
+=== p77
+272 C.1 Moulded Case Circuit Breakers MCCBP-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+X
+NXM-1000(W800)S/H 
+NXM-1000(W800)S/H 
+NXM-1000(W800)S/H 
+Rear connection, dimension (mm)
+
+=== p78
+273C.1 Moulded Case Circuit BreakersMCCB P-
+Plug-in rear connection, dimension (mm)
+289 9
+NXM-1000(W800)S/H 
+NXM-1000(W800)S/H 
+Rear connection, dimension (mm)
+=== p79
+274 C.1 Moulded Case Circuit Breakers MCCBP-
+NXM-1600S/H, NXM-1250S/H
+NXM-1600S/H, NXM-1250S/H
+NXM-1600S/H, NXM-1250S/H
+Front connection, dimension (mm)
+Installation size of baseplate (mm)
+6SHFLnFDWLRQ
+and model Hmax H1 H2 H3 H5 H6 Remark
+NXM-1250S/H
+NXM-1600S/H
+242 153 143 55 136.5 202 1000A
+242 153 143 57 136.5 202 1250A
+247 158 148 65 141.5 207 1600A
+6SHFLnFDWLRQ
+and model h
+1600A 20
+1250A/1000A 15
+Coupling plates, dimension (mm)
+
+=== p80
+275C.1 Moulded Case Circuit BreakersMCCB P-
+NXM-1600S/H, NXM-1250S/H  
+127($$
+127($$
+1600A:158.5
+1600A:149
+NXM-1600S/H, NXM-1250S/H       
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+
+=== p81
+276 C.1 Moulded Case Circuit Breakers MCCBP-
+NXMS-160H
+NXMS-160H
+NXMS-160H
+Front connection, dimension (mm)
+Installation size of baseplate (mm)
+Coupling plates, dimension (mm)
+
+=== p82
+277C.1 Moulded Case Circuit BreakersMCCB P-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+X
+NXMS-160H
+NXMS-160H
+NXMS-160H
+Rear connection, dimension (mm)
+
+=== p83
+278 C.1 Moulded Case Circuit Breakers MCCBP-
+Plug-in rear connection, dimension (mm)
+NXMS-160H
+NXMS-160H
+Rear connection, dimension (mm)
+
+=== p84
+279C.1 Moulded Case Circuit BreakersMCCB P-
+NXMS-250H
+NXMS-250H
+NXMS-250H
+Front connection, dimension (mm)
+Installation size of baseplate (mm)
+Coupling plates, dimension (mm)
+
+=== p85
+280 C.1 Moulded Case Circuit Breakers MCCBP-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+X
+NXMS-250H
+NXMS-250H
+NXMS-250H
+Rear connection, dimension (mm)
+
+=== p86
+281C.1 Moulded Case Circuit BreakersMCCB P-
+Plug-in rear connection, dimension (mm)
+NXMS-250H
+NXMS-250H
+Rear connection, dimension (mm)
+
+=== p87
+282 C.1 Moulded Case Circuit Breakers MCCBP-
+NXMS-400S/H, 630S/H
+NXMS-400S/H, 630S/H
+NXMS-400S/H, 630S/H
+Front connection, dimension (mm)
+Installation size of baseplate (mm)
+Coupling plates, dimension (mm)
+6SHFLnFDWLRQ
+and model H3 H4 Remark
+NXMS-400S/H 37 .5 39
+NXMS-630S/H 41 41
+=== p88
+283C.1 Moulded Case Circuit BreakersMCCB P-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+X
+NXMS-400S/H, 630S/H
+NXMS-400S/H, 630S/H
+NXMS-400S/H, 630S/H
+Rear connection, dimension (mm)
+
+=== p89
+284 C.1 Moulded Case Circuit Breakers MCCBP-
+Plug-in rear connection, dimension (mm)
+NXMS-400S/H, 630S/H
+NXMS-400S/H, 630S/H
+Rear connection, dimension (mm)
+=== p90
+285C.1 Moulded Case Circuit BreakersMCCB P-
+NXMS-1000S/H
+NXMS-1000S/H
+NXMS-1000S/H
+Front connection, dimension (mm)
+Installation size of baseplate (mm)
+Coupling plates, dimension (mm)
+
+=== p91
+286 C.1 Moulded Case Circuit Breakers MCCBP-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+X
+NXMS-1000S/H
+NXMS-1000S/H
+NXMS-1000S/H
+Rear connection, dimension (mm)
+
+=== p92
+287C.1 Moulded Case Circuit BreakersMCCB P-
+Plug-in rear connection, dimension (mm)
+NXMS-1000S/H
+NXMS-1000S/H
+Rear connection, dimension (mm)
+
+=== p93
+288 C.1 Moulded Case Circuit Breakers MCCBP-
+NXMS-1600S/H , NXMS-1250S/H
+NXMS-1600S/H , NXMS-1250S/H
+NXMS-1600S/H , NXMS-1250S/H
+Front connection, dimension (mm)
+Installation size of baseplate (mm)
+Coupling plates, dimension (mm)
+6SHFLnFDWLRQ
+and model Hmax H1 H2 H3 H5 H6 Remark
+NXMS-400S/H 242 153 143 57 136.5 202 1250A
+NXMS-630S/H 247 158 148 65 141.5 207 1600A
+
+=== p94
+289C.1 Moulded Case Circuit BreakersMCCB P-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+X
+NXMS-1600S/H , NXMS-1250S/H
+NXMS-1600S/H , NXMS-1250S/H
+127(
+127(
+=== p95
+290 C.1 Moulded Case Circuit Breakers MCCBP-
+NXMLE-125S/H
+NXMLE-125S/H
+NXMLE-125S/H
+Front connection, dimension (mm)
+Installation size of baseplate (mm)
+Coupling plates, dimension (mm)
+6SHFLnFDWLRQ
+and model Hmax H1 H2 H3
+10-63(A) 65-125(A)
+NXMLE-125S 90 71 64 20.5 21
+NXMLE-125H 100 81 74 30.5 31
+
+=== p96
+291C.1 Moulded Case Circuit BreakersMCCB P-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+NXMLE-125S/H
+NXMLE-125S/H
+NXMLE-125S/H
+Rear connection, dimension (mm)
+
+=== p97
+292 C.1 Moulded Case Circuit Breakers MCCBP-
+Plug-in rear connection, dimension (mm)
+NXMLE-125S/H
+NXMLE-125S/H
+Rear connection, dimension (mm)
+
+=== p98
+293C.1 Moulded Case Circuit BreakersMCCB P-
+NXMLE-160S/H(W125S/H)
+NXMLE-160S/H(W125S/H)
+NXMLE-160S/H(W125S/H)
+Front connection, dimension (mm)
+Installation size of baseplate (mm)
+Coupling plates, dimension (mm)
+6SHFLnFDWLRQ
+and model H2 H1 Hmax G Remark
+NXMLE-160S 62 75.5 96 1P+N/2P:16.5
+3P/4P:19 1P+N/2P/3P/3P+N/4P
+NXMLE-160H 77 .5 91 112 16.5 3P/3P+N/4P
+=== p99
+294 C.1 Moulded Case Circuit Breakers MCCBP-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+NXMLE-160S/H(W125S/H)
+NXMLE-160S/H(W125S/H)
+NXMLE-160S/H(W125S/H)
+Rear connection, dimension (mm)
+
+=== p100
+295C.1 Moulded Case Circuit BreakersMCCB P-
+Plug-in rear connection, dimension (mm)
+NXMLE-160S/H(W125S/H)
+NXMLE-160S/H(W125S/H)
+Rear connection, dimension (mm)
+13
+=== p101
+296 C.1 Moulded Case Circuit Breakers MCCBP-
+NXMLE-250S/H
+NXMLE-250S/H
+NXMLE-250S/H
+Front connection, dimension (mm)
+Installation size of baseplate (mm)
+Coupling plates, dimension (mm)
+6SHFLnFDWLRQ
+and model G G1 Remark
+NXMLE-250S 24 11.5 3P/4P
+23 10 2P
+NXMLE-250H 23 10 3P/4P
+=== p102
+297C.1 Moulded Case Circuit BreakersMCCB P-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+NXMLE-250S/H
+NXMLE-250S/H
+NXMLE-250S/H
+Rear connection, dimension (mm)
+
+=== p103
+298 C.1 Moulded Case Circuit Breakers MCCBP-
+Plug-in rear connection, dimension (mm)
+NXMLE-250S/H
+NXMLE-250S/H
+Rear connection, dimension (mm)
+
+=== p104
+299C.1 Moulded Case Circuit BreakersMCCB P-
+NXMLE-400S/H, 630S/H
+NXMLE-400S/H, 630S/H
+NXMLE-400S/H, 630S/H
+Front connection, dimension (mm)
+Installation size of baseplate (mm)
+Coupling plates, dimension (mm)
+6SHFLnFDWLRQ
+and model H3 H4 Remark
+NXMLE-400S/H
+NXMLE-630S/H
+38 39 250A-280A
+37 39 300A-315A-320A
+37 39 350A-380A
+38 39 400A-450A
+40 41 500A-550A
+40 41 600A-630A
+
+=== p105
+300 C.1 Moulded Case Circuit Breakers MCCBP-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+NXMLE-400S/H, 630S/H
+NXMLE-400S/H, 630S/H
+NXMLE-400S/H, 630S/H
+Rear connection, dimension (mm)
+
+=== p106
+301C.1 Moulded Case Circuit BreakersMCCB P-
+Plug-in rear connection, dimension (mm)
+NXMLE-400S/H, 630S/H
+NXMLE-400S/H, 630S/H
+Rear connection, dimension (mm)
+268
+=== p107
+302 C.1 Moulded Case Circuit Breakers MCCBP-
+NXMLE-800S/H
+NXMLE-800S/H
+NXMLE-800S/H
+Front connection, dimension (mm)
+Installation size of baseplate (mm)
+Coupling plates, dimension (mm)
+6SHFLnFDWLRQ
+and model H3 H4 Remark
+NXMLE-800S/H 40 40 630A
+41 41 700/800A
+=== p108
+303C.1 Moulded Case Circuit BreakersMCCB P-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+NXMLE-800S/H
+NXMLE-800S/H
+NXMLE-800S/H
+Rear connection, dimension (mm)
+
+=== p109
+304 C.1 Moulded Case Circuit Breakers MCCBP-
+Plug-in rear connection, dimension (mm)
+NXMLE-800S/H
+NXMLE-800S/H
+Rear connection, dimension (mm)
+289
+=== p110
+305C.1 Moulded Case Circuit BreakersMCCB P-
+Installation size of baseplate(mm)
+NXHM-63,125
+NXHM-63,125
+NXHM-63,125
+Front connection, dimension (mm)
+6SHFLnFDWLRQ
+and model Hmax H1 H2 Remark
+10-63(A) 65-125(A)
+NXHM-125(63) 90 71 64 20.5 21
+Coupling plates, dimension (mm)
+
+=== p111
+306 C.1 Moulded Case Circuit Breakers MCCBP-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+X
+NXHM-63,125
+NXHM-63,125
+NXHM-63,125
+Rear connection, dimension (mm)
+
+=== p112
+307C.1 Moulded Case Circuit BreakersMCCB P-
+Plug-in rear connection, dimension (mm)
+NXHM-63,125
+NXHM-63,125
+Rear connection, dimension (mm)
+
+=== p113
+308 C.1 Moulded Case Circuit Breakers MCCBP-
+Installation size of baseplate(mm)
+NXHM-160
+NXHM-160
+NXHM-160
+Front connection, dimension (mm)
+Coupling plates, dimension (mm)
+
+=== p114
+309C.1 Moulded Case Circuit BreakersMCCB P-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+X
+NXHM-160
+NXHM-160
+NXHM-160 Rear connection, dimension (mm)
+
+=== p115
+310 C.1 Moulded Case Circuit Breakers MCCBP-
+Plug-in rear connection, dimension (mm)
+NXHM-160
+NXHM-160
+Rear connection, dimension (mm)
+
+=== p116
+311C.1 Moulded Case Circuit BreakersMCCB P-
+Installation size of baseplate(mm)
+NXHM-250
+NXHM-250
+NXHM-250
+Front connection, dimension (mm)
+Coupling plates, dimension (mm)
+6SHFLnFDWLRQ
+and model Hmax H1 H2
+H3
+125/160A 180/200A 225/250A
+NXHM-250 98 77 62 23 23 23
+=== p117
+312 C.1 Moulded Case Circuit Breakers MCCBP-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+X
+NXHM-250
+NXHM-250
+NXHM-250 Rear connection, dimension (mm)
+
+=== p118
+313C.1 Moulded Case Circuit BreakersMCCB P-
+Plug-in rear connection, dimension (mm)
+NXHM-250
+NXHM-250
+Rear connection, dimension (mm)
+
+=== p119
+314 C.1 Moulded Case Circuit Breakers MCCBP-
+Installation size of baseplate(mm)
+NXHM-400,630
+NXHM-400,630
+NXHM-400,630
+Front connection, dimension (mm)
+Coupling plates, dimension (mm)
+6SHFLnFDWLRQ
+and model H3 H4 Remark
+NXHM-400
+NXHM-630
+37 39 250A~380A
+37 .5 400A~450A
+38.5 41 500A~550A
+40 600A~630A
+=== p120
+315C.1 Moulded Case Circuit BreakersMCCB P-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+X
+NXHM-400,630
+NXHM-400,630
+NXHM-400,630 Rear connection, dimension (mm)
+
+=== p121
+316 C.1 Moulded Case Circuit Breakers MCCBP-
+Plug-in rear connection, dimension (mm)
+NXHM-400,630
+NXHM-400,630
+Rear connection, dimension (mm)
+
+=== p122
+317C.1 Moulded Case Circuit BreakersMCCB P-
+Installation size of baseplate(mm)
+NXHM-800
+NXHM-800
+NXHM-800
+Front connection, dimension (mm)
+Coupling plates, dimension (mm)
+
+=== p123
+318 C.1 Moulded Case Circuit Breakers MCCBP-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+X
+NXHM-800
+NXHM-800
+NXHM-800 Rear connection, dimension (mm)
+
+=== p124
+319C.1 Moulded Case Circuit BreakersMCCB P-
+Plug-in rear connection, dimension (mm)
+NXHM-800
+NXHM-800
+Rear connection, dimension (mm)
+
+=== p125
+320 C.1 Moulded Case Circuit Breakers MCCBP-
+Installation size of baseplate(mm)
+NXHM-1000
+NXHM-1000
+NXHM-1000
+Front connection, dimension (mm)
+Coupling plates, dimension (mm)
+
+=== p126
+321C.1 Moulded Case Circuit BreakersMCCB P-
+Cabinet gate hole (small) size (mm)
+Cabinet gate hole (large) size (mm)
+X
+NXHM-1000
+NXHM-1000
+NXHM-1000 Rear connection, dimension (mm)
+
+=== p127
+322 C.1 Moulded Case Circuit Breakers MCCBP-
+Plug-in rear connection, dimension (mm)
+NXHM-1000
+NXHM-1000
+Rear connection, dimension (mm)
+
+=== p128
+323C.1 Moulded Case Circuit BreakersMCCB P-
+Actuation time (s)  Actuation time (s)  Actuation time (s)  
+Rated current (%)  Rated current (%)  Rated current (%)  
+NXM-125, 63 16A-25A
+NXM-125, 63 16A-25A
+NXM-125, 63 16A-25A
+NXM-125, 63 16A-25A
+Rated current multiples  
+Rated current multiples  
+NXM-125, 63 32A-63A NXM-125, 63 32A-63A
+Rated current multiples  Ambient temperature (°C)  
+Ambient temperature (°C)  
+Ambient temperature (°C)  
+Temperature compensation curve
+Temperature compensation curve
+Temperature compensation curve
+Tripping curve
+Tripping characteristic curve of motor protection
+Tripping curve
+=== p129
+324 C.1 Moulded Case Circuit Breakers MCCBP-Actuation time (s)  
+Rated current (%)  
+NXM-125 63A + NXM-125 63A +
+Rated current multiples  Ambient temperature (°C)  
+Temperature compensation curveTripping characteristic curve of motor protection
+Actuation time (s)  Actuation time (s)  
+Rated current (%)  Rated current (%)  
+Tripping curve
+Tripping curve
+Rated current multiples  
+Ambient temperature (°C)  
+NXM-125, 63 32A-63A NXM-125, 63 32A-63A
+NXM-125 63A + NXM-125 63A +
+Rated current multiples  
+Temperature compensation curve
+Temperature compensation curve
+Ambient temperature (°C)  
+=== p130
+325C.1 Moulded Case Circuit BreakersMCCB P-
+Actuation time (s)  
+Actuation time (s)  
+Rated current (%)  Rated current (%)  
+Rated current multiples  
+Rated current multiples  Ambient temperature (°C)  
+Ambient temperature (°C)  
+NXM-160(W125) 16A-20A
+NXM-160(W125) 25A-63A
+NXM-160(W125) 16A-20A
+NXM-160(W125) 25A-63A
+Temperature compensation curve
+Temperature compensation curve
+Tripping curve
+Tripping curve
+Actuation time (s)  
+Rated current (%)  
+NXM-160(W125) 16A-20A NXM-160(W125) 16A-20A
+Rated current multiples  Ambient temperature (°C)  
+Temperature compensation curveTripping characteristic curve of motor protection
+=== p131
+326 C.1 Moulded Case Circuit Breakers MCCBP-
+Actuation time (s)  Actuation time (s)  
+Rated current (%)  Rated current (%)  
+NXM-160(W125) 25A-63A
+NXM-160(W125) 63A+
+NXM-160(W125) 25A-63A
+NXM-160(W125) 63A+
+Rated current multiples  
+Rated current multiples  Ambient temperature (°C)  
+Ambient temperature (°C)  
+Tripping curve
+Tripping curve
+Temperature compensation curve
+Temperature compensation curve
+Actuation time (s)  
+Rated current (%)  
+NXM-160(W125) 63A+ NXM-160(W125) 63A+
+Rated current multiples  Ambient temperature (°C)  
+Temperature compensation curveTripping characteristic curve of motor protection
+=== p132
+327C.1 Moulded Case Circuit BreakersMCCB P-
+Actuation time (s)  
+Actuation time (s)  
+Rated current (%)  Rated current (%)  
+Rated current multiples  
+Rated current multiples  Ambient temperature (°C)  
+Ambient temperature (°C)  
+NXM-250
+NXM-400, 630
+NXM-250
+NXM-400, 630
+Temperature compensation curve
+Temperature compensation curve
+Tripping curve
+Tripping curve
+Actuation time (s)  
+Rated current (%)  
+NXM-250 NXM-250
+Rated current multiples  Ambient temperature (°C)  
+Temperature compensation curveTripping characteristic curve of motor protection
+=== p133
+328 C.1 Moulded Case Circuit Breakers MCCBP-
+Actuation time (s)  
+Rated current (%)  
+Rated current multiples  Ambient temperature (°C)  
+NXM-800(W630) NXM-800(W630)
+Actuation time (s)  
+Rated current (%)  
+NXM-800(W630) NXM-800(W630)
+Rated current multiples  Ambient temperature (°C)  
+Tripping curve Temperature compensation curve
+Actuation time (s)  
+Rated current (%)  
+NXM-400, 630 NXM-400, 630
+Rated current multiples  Ambient temperature (°C)  
+Temperature compensation curve
+Temperature compensation curve
+Tripping characteristic curve of motor protection
+Tripping characteristic curve of motor protection
+=== p134
+329C.1 Moulded Case Circuit BreakersMCCB P-
+Actuation time (s)  
+Actuation time (s)  
+Rated current (%)  Rated current (%)  
+Rated current multiples  
+Rated current multiples  Ambient temperature (°C)  
+Ambient temperature (°C)  
+NXM-1000(W800)
+NXM-1250, 1600
+NXM-1000(W800)
+NXM-1250, 1600
+Temperature compensation curve
+Temperature compensation curve
+Tripping curve
+Tripping curve
+Actuation time (s)  
+Rated current (%)  
+NXM-1000(W800) NXM-1000(W800)
+Rated current multiples  Ambient temperature (°C)  
+Temperature compensation curveTripping characteristic curve of motor protection
+=== p135
+330 C.1 Moulded Case Circuit Breakers MCCBP-
+NXMS-160 Acceptable curves
+NXMS-400,630 Acceptable curves
+NXMS-1250,1600 Acceptable curves
+NXMS-1000 Acceptable curves
+NXMS-160 Acceptable curves NXMS-250 Acceptable curves160 shell frame pass-through curves
+400/630 shell frame pass-through curve
+1250/1600 shell frame pass-through curve
+800/1000 shell frame pass-through curve
+4>399澝.
+630A
+4>399澝.
+630A
+4>399澝.
+1000A
+4>399澝.
+1600A
+4>399澝.
+1250A
+=== p136
+331C.1 Moulded Case Circuit BreakersMCCB P-
+Rated current (%)  Rated current (%)  
+Ambient temperature (°C)  
+Ambient temperature (°C)  
+NXMLE-125 16A~25A
+NXMLE-125 32A~63A
+NXMLE-125 16A~25A
+NXMLE-125 16A~25A
+NXMLE-125 32A~63A
+NXMLE-125 16A~25A
+Temperature compensation curve
+Temperature compensation curve
+Tripping curve
+Tripping curve
+Rated current (%)  
+Ambient temperature (°C)  
+Temperature compensation curveTripping characteristic curve of motor protection
+=== p137
+332 C.1 Moulded Case Circuit Breakers MCCBP-
+Rated current (%)  Rated current (%)  
+Ambient temperature (°C)  
+Ambient temperature (°C)  
+NXMLE-125 32A~63A
+NXMLE-125 >63A
+NXMLE-125 >63A
+NXMLE-125 32A~63A
+NXMLE-125 >63A
+NXMLE-125 >63A
+Temperature compensation curveTripping curve
+Rated current (%)  
+Ambient temperature (°C)  
+Temperature compensation curve
+Temperature compensation curve
+Tripping characteristic curve of motor protection
+Tripping characteristic curve of motor protection
+=== p138
+333C.1 Moulded Case Circuit BreakersMCCB P-
+Rated current (%)  Rated current (%)  
+Ambient temperature (°C)  
+Ambient temperature (°C)  
+NXMLE-160(W125) 16A-20A
+NXMLE-160(W125) 25A-63A
+NXMLE-160(W125) 16A-20A
+NXMLE-160(W125) 16A-20A
+NXMLE-160(W125) 25A-63A
+NXMLE-160(W125) 16A-20A
+Temperature compensation curve
+Temperature compensation curve
+Tripping curve
+Tripping curve
+Rated current (%)  
+Ambient temperature (°C)  
+Temperature compensation curveTripping characteristic curve of motor protection
+=== p139
+334 C.1 Moulded Case Circuit Breakers MCCBP-
+Rated current (%)  Rated current (%)  
+Ambient temperature (°C)  
+Ambient temperature (°C)  
+NXMLE-160(W125) 25A-63A
+NXMLE-160(W125) 63A +
+NXMLE-160(W125) 63A +
+NXMLE-160(W125) 25A-63A
+NXMLE-160(W125) 63A +
+NXMLE-160(W125) 63A +
+Temperature compensation curveTripping curve
+Rated current (%)  
+Ambient temperature (°C)  
+Temperature compensation curve
+Temperature compensation curve
+Tripping characteristic curve of motor protection
+Tripping characteristic curve of motor protection
+=== p140
+335C.1 Moulded Case Circuit BreakersMCCB P-
+Rated current (%)  Rated current (%)  
+Ambient temperature (°C)  
+Ambient temperature (°C)  
+NXMLE-250
+NXMLE-400
+NXMLE-250
+NXMLE-250
+NXMLE-400
+NXMLE-250
+Temperature compensation curve
+Temperature compensation curve
+Tripping curve
+Tripping curve
+Rated current (%)  
+Ambient temperature (°C)  
+Temperature compensation curveTripping characteristic curve of motor protection
+=== p141
+336 C.1 Moulded Case Circuit Breakers MCCBP-
+Rated current (%)  Rated current (%)  
+Ambient temperature (°C)  
+Ambient temperature (°C)  
+NXMLE-400
+NXMLE-630
+NXMLE-630
+NXMLE-400
+NXMLE-630
+NXMLE-630
+Temperature compensation curveTripping curve
+Rated current (%)  
+Ambient temperature (°C)  
+Temperature compensation curve
+Temperature compensation curve
+Tripping characteristic curve of motor protection
+Tripping characteristic curve of motor protection
+=== p142
+337C.1 Moulded Case Circuit BreakersMCCB P-
+Rated current (%)  
+Ambient temperature (°C)  
+NXMLE-800
+NXMLE-800
+NXMLE-800
+NXMLE-800
+Temperature compensation curveTripping curve
+Rated current (%)  
+Ambient temperature (°C)  
+Temperature compensation curveTripping characteristic curve of motor protection
+=== p143
+338 C.1 Moulded Case Circuit Breakers MCCBP-
+NXMS-125 Acceptable curves
+NXMLE-250 Acceptable curves
+NXMLE-160(W125)
+Acceptable curves
+NXMLE-400/600
+Acceptable curves
+NXMS-800 Acceptable curves
+125 shell frame pass-through curves
+250 shell frame pass-through curves
+160(W125) shell frame pass-through curves
+400/600 shell frame pass-through curves
+800 shell frame pass-through curve
+=== p144
+339C.1 Moulded Case Circuit BreakersMCCB P-
+NXMS series electronic moulded case circuit breaker
+Tripping curve of motor protection
+=== p145
+340 C.1 Moulded Case Circuit Breakers MCCBP-
+NXM 160
+Product 
+code
+Frame
+size
+code
+63A E: 15kA
+S: 25kA
+F: 36kA
+H: 50kA
+No code:
+direct 
+handle 
+operation
+P: motor 
+operation
+Z:rotary 
+handle 
+operation
+No code:
+distribution 
+protection
+2: motor 
+protection
+First number 
+represents the 
+release type
+2: only 
+magnetic type
+3: thermal 
+magnetic type
+The second 
+number and 
+the third 
+number are 
+codes of inner 
+accessories
+A: there is no over 
+current release 
+installed at pole N 
+and the N pole will 
+always connect, 
+which will not 
+operate with the 
+other three poles.
+B: there is no over 
+current release 
+installed at pole N 
+and the N pole will 
+operate with the 
+RWKHUWKUHHSROHV
+C: there is over 
+current release 
+installed at N pole, 
+and the N pole will 
+operate with the 
+RWKHUWKUHHSROHV
+D: there is over 
+current release 
+installed at N pole, 
+and the N pole will 
+always connects, 
+which will operate 
+with the other three 
+poles
+2: 2 poles
+3: 3 poles
+4: 4 poles
+E: 20kA
+S: 36kA
+F: 36kA
+H: 50kA
+E: 36kA
+S: 50kA
+F: 50kA
+H: 70kA
+S: 50kA
+F: 50kA
+H: 70kA
+S: 50kA
+H: 70kA
+Breaking
+capacity
+code2)
+Operation
+way code
+Numberof 
+poles code
+Usage 
+code
+Product with N 
+pole the code is 
+selectable
+Rated 
+current
+1)
+ 
+10A~
+1600A
+No code: 
+front 
+connection
+R: rear 
+connection
+DR: plug-
+in type rear 
+connection
+Code of 
+installation 
+or secondary 
+voltage
+Code of release 
+type and inner
+accessories3)
+NXM: 
+moulded 
+case circuit 
+breaker
+300 160S P 2 A Other4
+125A
+160A
+(W125A)
+250A
+400A
+630A
+800A
+(W630A)
+1000A
+(W800A)
+1250A
+1600A
+=== p146
+341C.1 Moulded Case Circuit BreakersMCCB P-
+Type In Icu Ics Pole NO. description code
+Thermomagnetic
+10A 25KA 15KA 2 NXM-125S/2300 10A 259289
+10A 15KA 15KA 3 NXM-63E/3300 10A 269969
+10A 15KA 15KA 4 NXM-63E/4300B 10A 269985
+10A 36KA 36KA 3 NXM-63F/3300 10A 269977
+10A 36KA 36KA 4 NXM-63F/4300B 10A 270133
+10A 50KA 36KA 3 NXM-63H/3300 10A 205890
+10A 50KA 36KA 4 NXM-63H/4300B 10A 205898
+10A 25KA 15KA 2 NXM-63S/2300 10A 259281
+10A 25KA 15KA 3 NXM-63S/3300 10A 205882
+10A 25KA 15KA 4 NXM-63S/4300B 10A 205906
+16A 50KA 36KA 3 NXM-125H/3300 16A 292459
+16A 50KA 36KA 4 NXM-125H/4300B 16A 292461
+16A 25KA 15KA 2 NXM-125S/2300 16A 259290
+16A 25KA 15KA 3 NXM-125S/3300 16A 292463
+16A 25KA 15KA 4 NXM-125S/4300B 16A 292465
+16A 15KA 15KA 3 NXM-63E/3300 16A 269970
+16A 15KA 15KA 4 NXM-63E/4300B 16A 269986
+16A 36KA 36KA 3 NXM-63F/3300 16A 269978
+16A 36KA 36KA 4 NXM-63F/4300B 16A 270134
+16A 50KA 36KA 3 NXM-63H/3300 16A 205891
+16A 50KA 36KA 4 NXM-63H/4300B 16A 205899
+16A 25KA 15KA 2 NXM-63S/2300 16A 259282
+16A 25KA 15KA 3 NXM-63S/3300 16A 205883
+16A 25KA 15KA 4 NXM-63S/4300B 16A 205907
+20A 50KA 36KA 3 NXM-125H/3300 20A 292460
+20A 50KA 36KA 4 NXM-125H/4300B 20A 292462
+20A 25KA 15KA 2 NXM-125S/2300 20A 259291
+20A 25KA 15KA 3 NXM-125S/3300 20A 292464
+20A 25KA 15KA 4 NXM-125S/4300B 20A 292466
+20A 15KA 15KA 2 NXM-63E/2300 20A 435349
+20A 15KA 15KA 3 NXM-63E/3300 20A 269971
+20A 15KA 15KA 4 NXM-63E/4300B 20A 269987
+20A 36KA 36KA 3 NXM-63F/3300 20A 269979
+20A 36KA 36KA 4 NXM-63F/4300B 20A 270135
+20A 50KA 36KA 3 NXM-63H/3300 20A 205892
+20A 50KA 36KA 4 NXM-63H/4300B 20A 205900
+20A 25KA 15KA 2 NXM-63S/2300 20A 259283
+20A 25KA 15KA 3 NXM-63S/3300 20A 205884
+20A 25KA 15KA 4 NXM-63S/4300B 20A 205908
+25A 15KA 15KA 3 NXM-125E/3300 25A 270141
+25A 15KA 15KA 4 NXM-125E/4300B 25A 270149
+=== p147
+342 C.1 Moulded Case Circuit Breakers MCCBP-
+Type In Icu Ics Pole NO. description code
+Thermomagnetic
+25A 36KA 36KA 3 NXM-125F/3300 25A 947446
+25A 36KA 36KA 4 NXM-125F/4300B 25A 947454
+25A 50KA 36KA 3 NXM-125H/3300 25A 844285
+25A 50KA 36KA 4 NXM-125H/4300B 25A 844293
+25A 25KA 15KA 2 NXM-125S/2300 25A 209634
+25A 25KA 15KA 3 NXM-125S/3300 25A 844299
+25A 25KA 15KA 4 NXM-125S/4300B 25A 844305
+25A 20KA 20KA 3 NXM-160E/3300 25A 947544
+25A 36KA 36KA 3 NXM-160F/3300 25A 147037
+25A 36KA 36KA 4 NXM-160F/4300B 25A 147044
+25A 50KA 36KA 3 NXM-160H/3300 25A 146346
+25A 50KA 36KA 4 NXM-160H/4300B 25A 146353
+25A 36KA 20KA 2 NXM-160S/2300 25A 190877
+25A 36KA 20KA 3 NXM-160S/3300 25A 146332
+25A 36KA 20KA 4 NXM-160S/4300B 25A 146339
+25A 15KA 15KA 3 NXM-63E/3300 25A 269972
+25A 15KA 15KA 4 NXM-63E/4300B 25A 269988
+25A 36KA 36KA 3 NXM-63F/3300 25A 269980
+25A 36KA 36KA 4 NXM-63F/4300B 25A 270136
+25A 50KA 36KA 3 NXM-63H/3300 25A 205893
+25A 50KA 36KA 4 NXM-63H/4300B 25A 205901
+25A 25KA 15KA 2 NXM-63S/2300 25A 259284
+25A 25KA 15KA 3 NXM-63S/3300 25A 205885
+25A 25KA 15KA 4 NXM-63S/4300B 25A 205909
+30A 36KA 36KA 3 NXM-63F/3300 30A 435353
+32A 15KA 15KA 3 NXM-125E/3300 32A 270142
+32A 15KA 15KA 4 NXM-125E/4300B 32A 270150
+32A 36KA 36KA 3 NXM-125F/3300 32A 947447
+32A 36KA 36KA 4 NXM-125F/4300B 32A 947455
+32A 50KA 36KA 3 NXM-125H/3300 32A 844286
+32A 50KA 36KA 4 NXM-125H/4300B 32A 844294
+32A 25KA 15KA 2 NXM-125S/2300 32A 209635
+32A 25KA 15KA 3 NXM-125S/3300 32A 844300
+32A 25KA 15KA 4 NXM-125S/4300B 32A 844306
+32A 20KA 20KA 3 NXM-160E/3300 32A 947545
+32A 36KA 36KA 3 NXM-160F/3300 32A 147038
+32A 36KA 36KA 4 NXM-160F/4300B 32A 147045
+32A 50KA 36KA 3 NXM-160H/3300 32A 146347
+32A 50KA 36KA 4 NXM-160H/4300B 32A 146354
+32A 36KA 20KA 2 NXM-160S/2300 32A 190876
+32A 36KA 20KA 3 NXM-160S/3300 32A 146333
+=== p148
+343C.1 Moulded Case Circuit BreakersMCCB P-
+Type In Icu Ics Pole NO. description code
+Thermomagnetic
+32A 36KA 20KA 4 NXM-160S/4300B 32A 146340
+32A 15KA 15KA 3 NXM-63E/3300 32A 269973
+32A 15KA 15KA 4 NXM-63E/4300B 32A 269989
+32A 36KA 36KA 3 NXM-63F/3300 32A 269981
+32A 36KA 36KA 4 NXM-63F/4300B 32A 270137
+32A 50KA 36KA 3 NXM-63H/3300 32A 205894
+32A 50KA 36KA 4 NXM-63H/4300B 32A 205902
+32A 25KA 15KA 2 NXM-63S/2300 32A 259285
+32A 25KA 15KA 3 NXM-63S/3300 32A 205886
+32A 25KA 15KA 4 NXM-63S/4300B 32A 205910
+35A 25KA 15KA 3 NXM-125S/3300 35A 255759
+35A 25KA 15KA 4 NXM-125S/4300B 35A 255760
+40A 15KA 15KA 3 NXM-125E/3300 40A 270143
+40A 15KA 15KA 4 NXM-125E/4300B 40A 270151
+40A 36KA 36KA 3 NXM-125F/3300 40A 947448
+40A 36KA 36KA 4 NXM-125F/4300B 40A 947456
+40A 50KA 36KA 3 NXM-125H/3300 40A 844287
+40A 50KA 36KA 4 NXM-125H/4300B 40A 844295
+40A 25KA 15KA 2 NXM-125S/2300 40A 209636
+40A 25KA 15KA 3 NXM-125S/3300 40A 844301
+40A 25KA 15KA 4 NXM-125S/4300B 40A 844307
+40A 20KA 20KA 3 NXM-160E/3300 40A 947546
+40A 36KA 36KA 3 NXM-160F/3300 40A 147039
+40A 36KA 36KA 4 NXM-160F/4300B 40A 147046
+40A 50KA 36KA 3 NXM-160H/3300 40A 146348
+40A 50KA 36KA 4 NXM-160H/4300B 40A 146355
+40A 36KA 20KA 2 NXM-160S/2300 40A 190875
+40A 36KA 20KA 3 NXM-160S/3300 40A 146334
+40A 36KA 20KA 4 NXM-160S/4300B 40A 146341
+40A 15KA 15KA 2 NXM-63E/2300 40A 435350
+40A 15KA 15KA 3 NXM-63E/3300 40A 269974
+40A 15KA 15KA 4 NXM-63E/4300B 40A 269990
+40A 36KA 36KA 3 NXM-63F/3300 40A 269982
+40A 36KA 36KA 4 NXM-63F/4300B 40A 270138
+40A 50KA 36KA 3 NXM-63H/3300 40A 205895
+40A 50KA 36KA 4 NXM-63H/4300B 40A 205903
+40A 25KA 15KA 2 NXM-63S/2300 40A 259286
+40A 25KA 15KA 3 NXM-63S/3300 40A 205887
+40A 25KA 15KA 4 NXM-63S/4300B 40A 205911
+50A 15KA 15KA 3 NXM-125E/3300 50A 270144
+50A 15KA 15KA 4 NXM-125E/4300B 50A 270152
+=== p149
+344 C.1 Moulded Case Circuit Breakers MCCBP-
+Type In Icu Ics Pole NO. description code
+Thermomagnetic
+50A 36KA 36KA 3 NXM-125F/3300 50A 947449
+50A 36KA 36KA 4 NXM-125F/4300B 50A 947457
+50A 50KA 36KA 3 NXM-125H/3300 50A 844288
+50A 50KA 36KA 4 NXM-125H/4300B 50A 844296
+50A 25KA 15KA 2 NXM-125S/2300 50A 209637
+50A 25KA 15KA 3 NXM-125S/3300 50A 844302
+50A 25KA 15KA 4 NXM-125S/4300B 50A 844308
+50A 20KA 20KA 3 NXM-160E/3300 50A 947547
+50A 36KA 36KA 3 NXM-160F/3300 50A 147040
+50A 36KA 36KA 4 NXM-160F/4300B 50A 147047
+50A 50KA 36KA 3 NXM-160H/3300 50A 146349
+50A 50KA 36KA 4 NXM-160H/4300B 50A 146356
+50A 36KA 20KA 2 NXM-160S/2300 50A 190874
+50A 36KA 20KA 3 NXM-160S/3300 50A 146335
+50A 36KA 20KA 4 NXM-160S/4300B 50A 146342
+50A 15KA 15KA 3 NXM-63E/3300 50A 269975
+50A 15KA 15KA 4 NXM-63E/4300B 50A 269991
+50A 36KA 36KA 3 NXM-63F/3300 50A 269983
+50A 36KA 36KA 4 NXM-63F/4300B 50A 270139
+50A 50KA 36KA 3 NXM-63H/3300 50A 205896
+50A 50KA 36KA 4 NXM-63H/4300B 50A 205904
+50A 25KA 15KA 2 NXM-63S/2300 50A 259287
+50A 25KA 15KA 3 NXM-63S/3300 50A 205888
+50A 25KA 15KA 4 NXM-63S/4300B 50A 205912
+63A 15KA 15KA 3 NXM-125E/3300 63A 270145
+63A 15KA 15KA 4 NXM-125E/4300B 63A 270153
+63A 36KA 36KA 3 NXM-125F/3300 63A 947450
+63A 36KA 36KA 4 NXM-125F/4300B 63A 947458
+63A 50KA 36KA 3 NXM-125H/3300 63A 844289
+63A 50KA 36KA 4 NXM-125H/4300B 63A 844297
+63A 25KA 15KA 2 NXM-125S/2300 63A 209638
+63A 25KA 15KA 3 NXM-125S/3300 63A 131360
+63A 25KA 15KA 4 NXM-125S/4300B 63A 844309
+63A 20KA 20KA 3 NXM-160E/3300 63A 947548
+63A 36KA 36KA 3 NXM-160F/3300 63A 147041
+63A 36KA 36KA 4 NXM-160F/4300B 63A 147048
+63A 50KA 36KA 3 NXM-160H/3300 63A 146350
+63A 50KA 36KA 4 NXM-160H/4300B 63A 146357
+63A 36KA 20KA 2 NXM-160S/2300 63A 190873
+63A 36KA 20KA 3 NXM-160S/3300 63A 146336
+63A 36KA 20KA 4 NXM-160S/4300B 63A 146343
+=== p150
+345C.1 Moulded Case Circuit BreakersMCCB P-
+Type In Icu Ics Pole NO. description code
+Thermomagnetic
+63A 15KA 15KA 3 NXM-63E/3300 63A 269976
+63A 15KA 15KA 4 NXM-63E/4300B 63A 269992
+63A 36KA 36KA 3 NXM-63F/3300 63A 269984
+63A 36KA 36KA 4 NXM-63F/4300B 63A 270140
+63A 50KA 36KA 3 NXM-63H/3300 63A 205897
+63A 50KA 36KA 4 NXM-63H/4300B 63A 205905
+63A 25KA 15KA 2 NXM-63S/2300 63A 259288
+63A 25KA 15KA 3 NXM-63S/3300 63A 205889
+63A 25KA 15KA 4 NXM-63S/4300B 63A 205913
+70A 36KA 36KA 3 NXM-125F/3300 70A 379115
+70A 25KA 15KA 3 NXM-125S/3300 70A 379114
+75A 25KA 15KA 3 NXM-125S/3300 75A 297287
+80A 15KA 15KA 2 NXM-125E/2300 80A 435351
+80A 15KA 15KA 3 NXM-125E/3300 80A 270146
+80A 15KA 15KA 4 NXM-125E/4300B 80A 270154
+80A 36KA 36KA 3 NXM-125F/3300 80A 947451
+80A 36KA 36KA 4 NXM-125F/4300B 80A 947459
+80A 50KA 36KA 3 NXM-125H/3300 80A 844290
+80A 50KA 36KA 4 NXM-125H/4300B 80A 844298
+80A 25KA 15KA 2 NXM-125S/2300 80A 209639
+80A 25KA 15KA 3 NXM-125S/3300 80A 131361
+80A 25KA 15KA 4 NXM-125S/4300B 80A 844310
+80A 20KA 20KA 3 NXM-160E/3300 80A 947549
+80A 36KA 36KA 3 NXM-160F/3300 80A 147042
+80A 36KA 36KA 4 NXM-160F/4300B 80A 147049
+80A 50KA 36KA 3 NXM-160H/3300 80A 146351
+80A 50KA 36KA 4 NXM-160H/4300B 80A 146358
+80A 36KA 20KA 2 NXM-160S/2300 80A 190872
+80A 36KA 20KA 3 NXM-160S/3300 80A 146337
+80A 36KA 20KA 4 NXM-160S/4300B 80A 146344
+100A 15KA 15KA 3 NXM-125E/3300 100A 270147
+100A 15KA 15KA 4 NXM-125E/4300B 100A 270155
+100A 36KA 36KA 3 NXM-125F/3300 100A 947452
+100A 36KA 36KA 4 NXM-125F/4300B 100A 947460
+100A 50KA 36KA 3 NXM-125H/3300 100A 844283
+100A 50KA 36KA 4 NXM-125H/4300B 100A 844291
+100A 25KA 15KA 2 NXM-125S/2300 100A 209640
+100A 25KA 15KA 3 NXM-125S/3300 100A 131362
+100A 25KA 15KA 4 NXM-125S/4300B 100A 844303
+100A 20KA 20KA 3 NXM-160E/3300 100A 947550
+100A 36KA 36KA 3 NXM-160F/3300 100A 147043
+=== p151
+346 C.1 Moulded Case Circuit Breakers MCCBP-
+Type In Icu Ics Pole NO. description code
+Thermomagnetic
+100A 36KA 36KA 4 NXM-160F/4300B 100A 147050
+100A 50KA 36KA 3 NXM-160H/3300 100A 146352
+100A 50KA 36KA 4 NXM-160H/4300B 100A 146359
+100A 36KA 20KA 2 NXM-160S/2300 100A 190871
+100A 36KA 20KA 3 NXM-160S/3300 100A 146338
+100A 36KA 20KA 4 NXM-160S/4300B 100A 146345
+125A 15KA 15KA 3 NXM-125E/3300 125A 270148
+125A 15KA 15KA 4 NXM-125E/4300B 125A 270156
+125A 36KA 36KA 3 NXM-125F/3300 125A 947453
+125A 36KA 36KA 4 NXM-125F/4300B 125A 947461
+125A 50KA 36KA 3 NXM-125H/3300 125A 844284
+125A 50KA 36KA 4 NXM-125H/4300B 125A 844292
+125A 25KA 15KA 2 NXM-125S/2300 125A 209641
+125A 25KA 15KA 3 NXM-125S/3300 125A 131363
+125A 25KA 15KA 4 NXM-125S/4300B 125A 844304
+125A 20KA 20KA 3 NXM-160E/3300 125A 947496
+125A 20KA 20KA 4 NXM-160E/4300B 125A 947498
+125A 36KA 36KA 3 NXM-160F/3300 125A 947462
+125A 36KA 36KA 4 NXM-160F/4300B 125A 947464
+125A 50KA 36KA 3 NXM-160H/3300 125A 844322
+125A 50KA 36KA 4 NXM-160H/4300B 125A 844324
+125A 36KA 20KA 2 NXM-160S/2300 125A 190870
+125A 36KA 20KA 3 NXM-160S/3300 125A 844326
+125A 36KA 20KA 4 NXM-160S/4300B 125A 844327
+125A 36KA 20KA 3 NXM-250S/3300 125A 457106
+140A 36KA 20KA 3 NXM-160S/3300 140A 511971
+150A 20KA 20KA 3 NXM-160E/3300 150A 309505
+150A 20KA 20KA 4 NXM-160E/4300B 150A 309507
+150A 36KA 36KA 3 NXM-160F/3300 150A 309654
+150A 36KA 36KA 4 NXM-160F/4300B 150A 309656
+150A 50KA 36KA 3 NXM-160H/3300 150A 309506
+150A 50KA 36KA 4 NXM-160H/4300B 150A 309508
+150A 36KA 20KA 3 NXM-160S/3300 150A 309655
+150A 36KA 20KA 4 NXM-160S/4300B 150A 309657
+160A 20KA 20KA 3 NXM-160E/3300 160A 947497
+160A 20KA 20KA 4 NXM-160E/4300B 160A 947499
+160A 36KA 36KA 3 NXM-160F/3300 160A 947463
+160A 36KA 36KA 4 NXM-160F/4300B 160A 947465
+160A 50KA 36KA 3 NXM-160H/3300 160A 844323
+160A 50KA 36KA 4 NXM-160H/4300B 160A 844325
+160A 36KA 20KA 2 NXM-160S/2300 160A 190869
+=== p152
+347C.1 Moulded Case Circuit BreakersMCCB P-
+Type In Icu Ics Pole NO. description code
+Thermomagnetic
+160A 36KA 20KA 3 NXM-160S/3300 160A 131364
+160A 36KA 20KA 4 NXM-160S/4300B 160A 844328
+160A 20KA 20KA 3 NXM-250E/3300 160A 947500
+160A 20KA 20KA 4 NXM-250E/4300B 160A 947505
+160A 36KA 36KA 3 NXM-250F/3300 160A 947466
+160A 36KA 36KA 4 NXM-250F/4300B 160A 947471
+160A 50KA 36KA 3 NXM-250H/3300 160A 844329
+160A 50KA 36KA 4 NXM-250H/4300B 160A 844334
+160A 36KA 20KA 2 NXM-250S/2300 160A 947670
+160A 36KA 20KA 3 NXM-250S/3300 160A 131365
+160A 36KA 20KA 4 NXM-250S/4300B 160A 844339
+175A 36KA 20KA 3 NXM-250S/3300 175A 379116
+180A 20KA 20KA 3 NXM-250E/3300 180A 947501
+180A 20KA 20KA 4 NXM-250E/4300B 180A 947506
+180A 36KA 36KA 3 NXM-250F/3300 180A 947467
+180A 36KA 36KA 4 NXM-250F/4300B 180A 947472
+180A 50KA 36KA 3 NXM-250H/3300 180A 844330
+180A 50KA 36KA 4 NXM-250H/4300B 180A 844335
+180A 36KA 20KA 2 NXM-250S/2300 180A 947671
+180A 36KA 20KA 3 NXM-250S/3300 180A 131366
+180A 36KA 20KA 4 NXM-250S/4300B 180A 844340
+200A 20KA 20KA 3 NXM-250E/3300 200A 947502
+200A 20KA 20KA 4 NXM-250E/4300B 200A 947507
+200A 36KA 36KA 3 NXM-250F/3300 200A 947468
+200A 36KA 36KA 4 NXM-250F/4300B 200A 947473
+200A 50KA 36KA 3 NXM-250H/3300 200A 844331
+200A 50KA 36KA 4 NXM-250H/4300B 200A 844336
+200A 36KA 20KA 2 NXM-250S/2300 200A 947672
+200A 36KA 20KA 3 NXM-250S/3300 200A 131367
+200A 36KA 20KA 4 NXM-250S/4300B 200A 844341
+225A 20KA 20KA 3 NXM-250E/3300 225A 947503
+225A 20KA 20KA 4 NXM-250E/4300B 225A 947508
+225A 36KA 36KA 3 NXM-250F/3300 225A 947469
+225A 36KA 36KA 4 NXM-250F/4300B 225A 947474
+225A 50KA 36KA 3 NXM-250H/3300 225A 844332
+225A 50KA 36KA 4 NXM-250H/4300B 225A 844337
+225A 36KA 20KA 2 NXM-250S/2300 225A 947673
+225A 36KA 20KA 3 NXM-250S/3300 225A 131368
+225A 36KA 20KA 4 NXM-250S/4300B 225A 844342
+250A 20KA 20KA 3 NXM-250E/3300 250A 947504
+250A 20KA 20KA 4 NXM-250E/4300B 250A 947509
+=== p153
+348 C.1 Moulded Case Circuit Breakers MCCBP-
+Type In Icu Ics Pole NO. description code
+Thermomagnetic
+250A 36KA 36KA 3 NXM-250F/3300 250A 947470
+250A 36KA 36KA 4 NXM-250F/4300B 250A 947475
+250A 50KA 36KA 3 NXM-250H/3300 250A 844333
+250A 50KA 36KA 4 NXM-250H/4300B 250A 844338
+250A 36KA 20KA 2 NXM-250S/2300 250A 947674
+250A 36KA 20KA 3 NXM-250S/3300 250A 131369
+250A 36KA 20KA 4 NXM-250S/4300B 250A 844343
+250A 70KA 50KA 3 NXM-400H/3300 250A 409451
+250A 70KA 50KA 4 NXM-400H/4300B 250A 409449
+250A 50KA 36KA 3 NXM-400S/3300 250A 389619
+250A 50KA 36KA 4 NXM-400S/4300B 250A 406061
+280A 50KA 36KA 3 NXM-400S/3300 280A 517254
+300A 50KA 50KA 3 NXM-400F/3300 300A 309511
+300A 50KA 50KA 4 NXM-400F/4300B 300A 309512
+300A 70KA 50KA 3 NXM-400H/3300 300A 309513
+300A 70KA 50KA 4 NXM-400H/4300B 300A 309514
+300A 50KA 36KA 3 NXM-400S/3300 300A 205876
+315A 50KA 50KA 3 NXM-400F/3300 315A 947482
+315A 50KA 50KA 4 NXM-400F/4300B 315A 947486
+315A 70KA 50KA 3 NXM-400H/3300 315A 844355
+315A 70KA 50KA 4 NXM-400H/4300B 315A 844359
+315A 50KA 36KA 3 NXM-400S/3300 315A 131371
+315A 50KA 36KA 4 NXM-400S/4300B 315A 844364
+320A 50KA 50KA 3 NXM-400F/3300 320A 947483
+320A 50KA 50KA 4 NXM-400F/4300B 320A 947487
+320A 70KA 50KA 3 NXM-400H/3300 320A 844356
+320A 70KA 50KA 4 NXM-400H/4300B 320A 844360
+320A 50KA 36KA 3 NXM-400S/3300 320A 844363
+320A 50KA 36KA 4 NXM-400S/4300B 320A 844365
+350A 50KA 50KA 3 NXM-400F/3300 350A 947484
+350A 50KA 50KA 4 NXM-400F/4300B 350A 947488
+350A 70KA 50KA 3 NXM-400H/3300 350A 844357
+350A 70KA 50KA 4 NXM-400H/4300B 350A 844361
+350A 50KA 36KA 3 NXM-400S/3300 350A 131372
+350A 50KA 36KA 4 NXM-400S/4300B 350A 844366
+400A 36KA 36KA 3 NXM-400E/3300 400A 435352
+400A 50KA 50KA 3 NXM-400F/3300 400A 947485
+400A 50KA 50KA 4 NXM-400F/4300B 400A 947489
+400A 70KA 50KA 3 NXM-400H/3300 400A 844358
+400A 70KA 50KA 4 NXM-400H/4300B 400A 844362
+400A 50KA 36KA 3 NXM-400S/3300 400A 131373
+=== p154
+349C.1 Moulded Case Circuit BreakersMCCB P-
+Type In Icu Ics Pole NO. description code
+Thermomagnetic
+400A 50KA 36KA 4 NXM-400S/4300B 400A 844367
+400A 36KA 36KA 3 NXM-630F/3300 400A 947490
+400A 36KA 36KA 4 NXM-630F/4300B 400A 947493
+400A 70KA 50KA 3 NXM-630H/3300 400A 844368
+400A 70KA 50KA 4 NXM-630H/4300B 400A 844371
+400A 50KA 36KA 3 NXM-630S/3300 400A 844374
+400A 50KA 36KA 4 NXM-630S/4300B 400A 844375
+450A 50KA 36KA 3 NXM-630S/3300 450A 379117
+500A 36KA 36KA 3 NXM-630F/3300 500A 947491
+500A 36KA 36KA 4 NXM-630F/4300B 500A 947494
+500A 70KA 50KA 3 NXM-630H/3300 500A 844369
+500A 70KA 50KA 4 NXM-630H/4300B 500A 844372
+500A 50KA 36KA 3 NXM-630S/3300 500A 131374
+500A 50KA 36KA 4 NXM-630S/4300B 500A 844376
+600A 36KA 36KA 3 NXM-630E/3300 600A 309499
+600A 36KA 36KA 4 NXM-630E/4300B 600A 309653
+600A 36KA 36KA 3 NXM-630F/3300 600A 309500
+600A 36KA 36KA 4 NXM-630F/4300B 600A 309502
+600A 70KA 50KA 3 NXM-630H/3300 600A 309501
+600A 70KA 50KA 4 NXM-630H/4300B 600A 309504
+600A 50KA 36KA 3 NXM-630S/3300 600A 309515
+600A 50KA 36KA 4 NXM-630S/4300B 600A 309503
+630A 36KA 36KA 3 NXM-630F/3300 630A 947492
+630A 36KA 36KA 4 NXM-630F/4300B 630A 947495
+630A 70KA 50KA 3 NXM-630H/3300 630A 844370
+630A 70KA 50KA 4 NXM-630H/4300B 630A 844373
+630A 50KA 36KA 3 NXM-630S/3300 630A 131375
+630A 50KA 36KA 4 NXM-630S/4300B 630A 844377
+630A 50KA 50KA 3 NXM-800F/3300 630A 203792
+630A 50KA 50KA 4 NXM-800F/4300B 630A 507878
+630A 70KA 50KA 3 NXM-800H/3300 630A 844378
+630A 70KA 50KA 4 NXM-800H/4300B 630A 844380
+630A 50KA 36KA 3 NXM-800S/3300 630A 844382
+630A 50KA 36KA 4 NXM-800S/4300B 630A 844383
+700A 50KA 50KA 3 NXM-800F/3300 700A 203793
+700A 50KA 50KA 4 NXM-800F/4300B 700A 507879
+700A 50KA 36KA 3 NXM-800S/3300 700A 328725
+800A 70KA 50KA 3 NXM-1000H/3300 800A 844277
+800A 70KA 50KA 4 NXM-1000H/4300B 800A 844279
+800A 50KA 36KA 3 NXM-1000S/3300 800A 844280
+800A 50KA 36KA 4 NXM-1000S/4300B 800A 844282
+=== p155
+350 C.1 Moulded Case Circuit Breakers MCCBP-
+Type In Icu Ics Pole NO. description code
+Thermomagnetic
+800A 50KA 50KA 3 NXM-800F/3300 800A 203794
+800A 50KA 50KA 4 NXM-800F/4300B 800A 507880
+800A 70KA 50KA 3 NXM-800H/3300 800A 844379
+800A 70KA 50KA 4 NXM-800H/4300B 800A 844381
+800A 50KA 36KA 3 NXM-800S/3300 800A 131376
+800A 50KA 36KA 4 NXM-800S/4300B 800A 844384
+900A 50KA 36KA 3 NXM-1000S/3300 900A 511972
+1000A 70KA 50KA 3 NXM-1000H/3300 1000A 844276
+1000A 70KA 50KA 4 NXM-1000H/4300B 1000A 844278
+1000A 50KA 36KA 3 NXM-1000S/3300 1000A 131377
+1000A 50KA 36KA 4 NXM-1000S/4300B 1000A 844281
+1000A 70KA 50KA 3 NXM-1250H/3300T 1000A 218741
+1000A 70KA 50KA 4 NXM-1250H/4300TB 1000A 423724
+1000A 50KA 36KA 3 NXM-1250S/3300T 1000A 218739
+1000A 50KA 36KA 4 NXM-1250S/4300TB 1000A 423722
+1000A 70KA 50KA 3 NXM-1600H/3300T 1000A 844311
+1000A 70KA 50KA 4 NXM-1600H/4300TB 1000A 844314
+1000A 50KA 36KA 3 NXM-1600S/3300T 1000A 844317
+1000A 50KA 36KA 4 NXM-1600S/4300TB 1000A 844319
+1250A 70KA 50KA 3 NXM-1250H/3300T 1250A 218742
+1250A 70KA 50KA 4 NXM-1250H/4300TB 1250A 423725
+1250A 50KA 36KA 3 NXM-1250S/3300T 1250A 218740
+1250A 50KA 36KA 4 NXM-1250S/4300TB 1250A 423723
+1250A 70KA 50KA 3 NXM-1600H/3300T 1250A 844312
+1250A 70KA 50KA 4 NXM-1600H/4300TB 1250A 844315
+1250A 50KA 36KA 3 NXM-1600S/3300T 1250A 844318
+1250A 50KA 36KA 4 NXM-1600S/4300TB 1250A 844320
+1600A 70KA 50KA 3 NXM-1600H/3300T 1600A 844313
+1600A 70KA 50KA 4 NXM-1600H/4300TB 1600A 844316
+1600A 50KA 36KA 3 NXM-1600S/3300T 1600A 131378
+1600A 50KA 36KA 4 NXM-1600S/4300TB 1600A 844321
+=== p156
+351C.1 Moulded Case Circuit BreakersMCCB P-
+Type In Icu Ics Pole NO. Description Code
+Electronic
+32A 36KA 36KA 3 NXMS-160F/3300 32A 264744
+32A 36KA 36KA 4 NXMS-160F/4300C 32A 264749
+32A 50KA 36KA 3 NXMS-160H/3300 32A 450934
+32A 50KA 36KA 4 NXMS-160H/4300C 32A 450939
+63A 36KA 36KA 3 NXMS-160F/3300 63A 264745
+63A 36KA 36KA 4 NXMS-160F/4300C 63A 264750
+63A 50KA 36KA 3 NXMS-160H/3300 63A 450935
+63A 50KA 36KA 4 NXMS-160H/4300C 63A 450940
+100A 36KA 36KA 3 NXMS-160F/3300 100A 264746
+100A 36KA 36KA 4 NXMS-160F/4300C 100A 264751
+100A 50KA 36KA 3 NXMS-160H/3300 100A 450936
+100A 50KA 36KA 4 NXMS-160H/4300C 100A 450941
+125A 36KA 36KA 3 NXMS-160F/3300 125A 264747
+125A 36KA 36KA 4 NXMS-160F/4300C 125A 264752
+125A 50KA 36KA 3 NXMS-160H/3300 125A 450937
+125A 50KA 36KA 4 NXMS-160H/4300C 125A 450942
+160A 36KA 36KA 3 NXMS-160F/3300 160A 264748
+160A 36KA 36KA 4 NXMS-160F/4300C 160A 264753
+160A 50KA 36KA 3 NXMS-160H/3300 160A 450938
+160A 50KA 36KA 4 NXMS-160H/4300C 160A 450943
+200A 36KA 36KA 3 NXMS-250F/3300 200A 264754
+200A 36KA 36KA 4 NXMS-250F/4300C 200A 264756
+200A 50KA 36KA 3 NXMS-250H/3300 200A 448652
+200A 50KA 36KA 4 NXMS-250H/4300C 200A 448654
+250A 36KA 36KA 3 NXMS-250F/3300 250A 264755
+250A 36KA 36KA 4 NXMS-250F/4300C 250A 264757
+250A 50KA 36KA 3 NXMS-250H/3300 250A 448653
+250A 50KA 36KA 4 NXMS-250H/4300C 250A 448655
+400A 50KA 50KA 3 NXMS-400F/3300 400A 321222
+400A 50KA 50KA 4 NXMS-400F/4300C 400A 321224
+400A 70KA 50KA 3 NXMS-400H/3300 400A 845726
+P  
+Operation  
+code  
+/  
+Number of 
+poles code
+2)
+No code: direct handle 
+operation
+ 
+P: motor operation
+ 
+Z: rotary handle 
+operation  
+3: 3 poles
+4: 4 polesżȗ
+3  H  NXMS 160  
+Product  
+code  
+F:  36kA
+H: 50kA
+S: 50kA
+H: 70kA
+S: 50kA
+H: 70kA
+S: 50kA
+F: 50kA
+H: 70kA
+Breaking 
+capacity
+code
+2)
+Frame 
+size code
+160A
+250A
+400A
+630A
+1000A
+1250A
+1600A
+NXMS series  
+electronic  
+moulded case  
+circuit breaker   
+-  300
+Releasing method 
+and code  of inner 
+accessories
+3)
+  
+First number represents the 
+release type.  
+3: The second number and 
+the third number are code 
+of inner accessories
+=== p157
+352 C.1 Moulded Case Circuit Breakers MCCBP-
+Type In Icu Ics Pole NO. Description Code
+Electronic
+400A 70KA 50KA 4 NXMS-400H/4300C 400A 845728
+400A 50KA 36KA 3 NXMS-400S/3300 400A 845725
+400A 50KA 36KA 4 NXMS-400S/4300C 400A 845727
+630A 50KA 50KA 3 NXMS-630F/3300 630A 321223
+630A 50KA 50KA 4 NXMS-630F/4300C 630A 296578
+630A 70KA 50KA 3 NXMS-630H/3300 630A 845730
+630A 70KA 50KA 4 NXMS-630H/4300C 630A 845732
+630A 50KA 36KA 3 NXMS-630S/3300 630A 845729
+630A 50KA 36KA 4 NXMS-630S/4300C 630A 845731
+800A 70KA 50KA 3 NXMS-1000H/3300 800A 845707
+800A 70KA 50KA 4 NXMS-1000H/4300C 800A 845709
+800A 50KA 36KA 3 NXMS-1000S/3300 800A 845705
+800A 50KA 36KA 4 NXMS-1000S/4300C 800A 845712
+1000A 70KA 50KA 3 NXMS-1000H/3300 1000A 845708
+1000A 70KA 50KA 4 NXMS-1000H/4300C 1000A 845710
+1000A 50KA 36KA 3 NXMS-1000S/3300 1000A 845706
+1000A 50KA 36KA 4 NXMS-1000S/4300C 1000A 845711
+1250A 70KA 50KA 3 NXMS-1250H/3300 1250A 201719
+1250A 70KA 50KA 4 NXMS-1250H/4300C 1250A 201723
+1250A 50KA 36KA 3 NXMS-1250S/3300 1250A 201717
+1250A 50KA 36KA 4 NXMS-1250S/4300C 1250A 201721
+1600A 70KA 50KA 3 NXMS-1600H/3300 1600A 201720
+1600A 70KA 50KA 4 NXMS-1600H/4300C 1600A 201724
+1600A 50KA 36KA 3 NXMS-1600S/3300 1600A 201718
+1600A 50KA 36KA 4 NXMS-1600S/4300C 1600A 201722
+=== p158
+353C.1 Moulded Case Circuit BreakersMCCB P-
+3P
+Product  
+code  
+NXMLE: 
+residual  
+current  
+circuit 
+breaker   
+NXMLE  -  
+Frame 
+size 
+code  
+400A  
+630A  
+800A  
+125A  
+160A  
+250A  
+125  
+Breaking  
+capacity 
+code
+2)
+H  
+H: 75kA  
+S  25kA  
+F: 18kA 
+H: 36kA  
+S  35kA  
+H  50kA  
+S  50kA  :  
+:  
+:  
+:  magnetic type
+/  3  2  
+Code of
+poles
+number     
+2P  
+3PN 
+4P  
+First number  
+represents the  
+release type. 
+only magnetictype 
+2: type6)  
+Releasing method  
+and code of inner
+accessories
+3)
+  
+3:   
+The second  
+number and the  
+third number  
+are codes of  
+accessories  
+300
+thermal   
+Usage 
+code  
+No code 
+distribution 
+protection
+ 
+2:motor  
+protection  
+A  
+Product with N 
+pole,  selectable 
+code  
+No code: 
+no time 
+delay type
+Y: time 
+delay type  
+Y  
+Openning 
+time
+5)
+Code of 
+residual
+current 
+value
+4)
+   
+A 
+B 
+C 
+D   
+A  
+Rated
+1)
+current  
+10A~
+800A  
+100  
+A: there is no over 
+current release 
+installed at N pole 
+and the N pole will 
+always connect, 
+which will not operate 
+with the other three 
+poles. 
+B: there is no over 
+current release 
+installed at N pole 
+and the N pole will 
+operate with the 
+RWKHUWKUHHSROHV
+=== p159
+354 C.1 Moulded Case Circuit Breakers MCCBP-
+Type In Icu Ics Residual current Pole NO. Description Code
+Residual current
+10A 36KA 18KA 30/50/100mA 3 NXMLE-125H/3300 10A A 411738
+10A 36KA 18KA 100/200/300mA 3 NXMLE-125H/3300 10A C 411787
+10A 36KA 18KA 30/50/100mA 4 NXMLE-125H/4300B 10A A 411741
+10A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300B 10A C 411796
+10A 25KA 13KA 30/50/100mA 3 NXMLE-125S/3300 10A A 411720
+10A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 10A C 411763
+10A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300A 10A A 411723
+10A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300A 10A C 411774
+16A 36KA 18KA 30/50/100mA 3 NXMLE-125H/3300 16A A 411737
+16A 36KA 18KA 100/200/300mA 3 NXMLE-125H/3300 16A C 411786
+16A 36KA 18KA 30/50/100mA 4 NXMLE-125H/4300B 16A A 411740
+16A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300B 16A C 411795
+16A 25KA 13KA 30/50/100mA 3 NXMLE-125S/3300 16A A 411719
+16A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 16A C 411762
+16A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300A 16A A 411722
+16A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300A 16A C 411773
+20A 36KA 18KA 30/50/100mA 3 NXMLE-125H/3300 20A A 411736
+20A 36KA 18KA 100/200/300mA 3 NXMLE-125H/3300 20A C 411785
+20A 36KA 18KA 30/50/100mA 4 NXMLE-125H/4300B 20A A 411739
+20A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300B 20A C 411794
+20A 25KA 13KA 30/50/100mA 3 NXMLE-125S/3300 20A A 411718
+20A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 20A C 411761
+20A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300A 20A A 411721
+20A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300A 20A C 411772
+20A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300B 20A C 480283
+25A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300BY 25A C 0.3s 337240
+25A 36KA 18KA 30/50/100mA 3 NXMLE-125H/3300 25A  A 436101
+25A 36KA 18KA 100/200/300mA 3 NXMLE-125H/3300 25A C 411784
+25A 36KA 18KA 30/50/100mA 4 NXMLE-125H/4300B 25A  A 436107
+25A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300B 25A C 411793
+25A 25KA 13KA 30/50/100mA 3 NXMLE-125S/3300 25A  A 436087
+25A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 25A C 411760
+25A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300A 25A  A 436093
+25A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300A 25A C 411771
+25A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300B 25A A 440968
+25A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300B 25A C 440961
+32A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300BY 32A C 0.3s 337241
+32A 36KA 18KA 30/50/100mA 3 NXMLE-125H/3300 32A  A 436100
+32A 36KA 18KA 100/200/300mA 3 NXMLE-125H/3300 32A C 411783
+32A 36KA 18KA 30/50/100mA 4 NXMLE-125H/4300B 32A  A 436106
+32A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300B 32A C 411792
+=== p160
+355C.1 Moulded Case Circuit BreakersMCCB P-
+Type In Icu Ics Residual current Pole NO. Description Code
+Residual current
+32A 25KA 13KA 30/50/100mA 3 NXMLE-125S/3300 32A  A 436086
+32A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 32A C 411759
+32A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300A 32A  A 436092
+32A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300A 32A C 411770
+32A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300B 32A A 440969
+32A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300B 32A C 440962
+32A 50KA 25KA 30/50/100mA 4 NXMLE-160H/4300B 32A A 495469
+32A 50KA 25KA 100/200/300mA 4 NXMLE-160H/4300B 32A C 495472
+40A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300BY 40A C 0.3s 337242
+40A 36KA 18KA 30/50/100mA 3 NXMLE-125H/3300 40A  A 436099
+40A 36KA 18KA 100/200/300mA 3 NXMLE-125H/3300 40A C 411782
+40A 36KA 18KA 30/50/100mA 4 NXMLE-125H/4300B 40A  A 436105
+40A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300B 40A C 411791
+40A 25KA 13KA 30/50/100mA 3 NXMLE-125S/3300 40A  A 436085
+40A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 40A C 411758
+40A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300A 40A  A 436091
+40A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300A 40A C 411769
+40A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300B 40A A 440970
+40A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300B 40A C 440963
+40A 50KA 25KA 30/50/100mA 4 NXMLE-160H/4300B 40A A 495470
+40A 50KA 25KA 100/200/300mA 4 NXMLE-160H/4300B 40A C 495473
+50A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300BY 50A C 0.3s 337243
+50A 36KA 18KA 30/50/100mA 3 NXMLE-125H/3300 50A  A 436098
+50A 36KA 18KA 100/200/300mA 3 NXMLE-125H/3300 50A C 411781
+50A 36KA 18KA 30/50/100mA 4 NXMLE-125H/4300B 50A  A 436104
+50A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300B 50A C 411790
+50A 25KA 13KA 30/50/100mA 3 NXMLE-125S/3300 50A  A 436084
+50A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 50A C 411757
+50A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300A 50A  A 436090
+50A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300A 50A C 411768
+50A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300B 50A C 480284
+63A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300BY 63A C 0.3s 337245
+63A 36KA 18KA 30/50/100mA 3 NXMLE-125H/3300 63A  A 436097
+63A 36KA 18KA 100/200/300mA 3 NXMLE-125H/3300 63A C 411780
+63A 36KA 18KA 30/50/100mA 4 NXMLE-125H/4300B 63A  A 436103
+63A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300B 63A C 411789
+63A 25KA 13KA 30/50/100mA 3 NXMLE-125S/3300 63A  A 436083
+63A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 63A C 411756
+63A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300A 63A  A 436089
+63A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300A 63A C 411767
+63A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300B 63A A 440971
+=== p161
+356 C.1 Moulded Case Circuit Breakers MCCBP-
+Type In Icu Ics Residual current Pole NO. Description Code
+Residual current
+63A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300B 63A C 440964
+63A 50KA 25KA 30/50/100mA 4 NXMLE-160H/4300B 63A A 495471
+63A 50KA 25KA 100/200/300mA 4 NXMLE-160H/4300B 63A C 495474
+70A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 70A C 337249
+80A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300BY 80A C 0.3s 337244
+80A 36KA 18KA 30/50/100mA 3 NXMLE-125H/3300 80A  A 436096
+80A 36KA 18KA 100/200/300mA 3 NXMLE-125H/3300 80A C 411779
+80A 36KA 18KA 30/50/100mA 4 NXMLE-125H/4300B 80A  A 436102
+80A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300B 80A C 411788
+80A 25KA 13KA 30/50/100mA 3 NXMLE-125S/3300 80A  A 436082
+80A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 80A C 411711
+80A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300A 80A  A 436088
+80A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300A 80A C 411766
+80A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300B 80A A 440972
+80A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300B 80A C 440965
+90A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 90A C 337250
+100A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300BY 100A C 0.3s 337238
+100A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300BY 100A C 0.4s 337284
+100A 36KA 18KA 30/50/100mA 3 NXMLE-125H/3300 100A  A 436095
+100A 36KA 18KA 100/200/300mA 3 NXMLE-125H/3300 100A C 411778
+100A 36KA 18KA 30/50/100mA 4 NXMLE-125H/4300B 100A A 424858
+100A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300B 100A C 508118
+100A 25KA 13KA 30/50/100mA 3 NXMLE-125S/3300 100A  A 436129
+100A 25KA 13KA 30/50/100mA 3 NXMLE-125S/3300 100A A 411712
+100A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 100A C 411755
+100A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300A 100A A 411704
+100A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300A 100A C 411765
+100A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300B 100A A 440973
+100A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300B 100A C 440966
+100A 50KA 25KA 30/50/100mA 3 NXMLE-160H/3300 100A A 443039
+100A 50KA 25KA 100/200/300mA 3 NXMLE-160H/3300 100A C 443040
+100A 50KA 25KA 30/50/100mA 4 NXMLE-160H/4300B 100A A 443043
+100A 50KA 25KA 100/200/300mA 4 NXMLE-160H/4300B 100A C 443044
+125A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300BY 125A C 0.3s 337239
+125A 36KA 18KA 30/50/100mA 3 NXMLE-125H/3300 125A  A 436094
+125A 36KA 18KA 100/200/300mA 3 NXMLE-125H/3300 125A C 411777
+125A 36KA 18KA 30/50/100mA 4 NXMLE-125H/4300B 125A A 411713
+125A 36KA 18KA 100/200/300mA 4 NXMLE-125H/4300B 125A C 508119
+125A 25KA 13KA 30/50/100mA 3 NXMLE-125S/3300 125A  A 436081
+125A 25KA 13KA 100/200/300mA 3 NXMLE-125S/3300 125A C 411754
+125A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300A 125A A 411703
+=== p162
+357C.1 Moulded Case Circuit BreakersMCCB P-
+Type In Icu Ics Residual current Pole NO. Description Code
+Residual current
+125A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300A 125A C 411764
+125A 25KA 13KA 30/50/100mA 4 NXMLE-125S/4300B 125A A 440974
+125A 25KA 13KA 100/200/300mA 4 NXMLE-125S/4300B 125A C 440967
+125A 50KA 25KA 30/50/100mA 3 NXMLE-160H/3300 125A  A 443047
+125A 50KA 25KA 100/200/300mA 3 NXMLE-160H/3300 125A C 443041
+125A 50KA 25KA 30/50/100mA 4 NXMLE-160H/4300B 125A  A 443049
+125A 50KA 25KA 100/200/300mA 4 NXMLE-160H/4300B 125A C 443045
+125A 35KA 18KA 100/200/300mA 4 NXMLE-160S/4300A 125A C 411706
+125A 35KA 18KA 100/200/300mA 4 NXMLE-160S/4300A 125A  C 436127
+125A 50KA 25KA 30/50/100mA 3 NXMLE-250H/3300 125A A 411742
+125A 50KA 25KA 100/200/300mA 3 NXMLE-250H/3300 125A C 411797
+125A 50KA 25KA 100/200/300mA 4 NXMLE-250H/4300B 125A  C 436121
+125A 50KA 25KA 30/50/100mA 4 NXMLE-250H/4300B 125A A 411748
+125A 35KA 18KA 30/50/100mA 3 NXMLE-250S/3300 125A A 411724
+125A 35KA 18KA 100/200/300mA 3 NXMLE-250S/3300 125A C 411775
+125A 35KA 18KA 30/50/100mA 4 NXMLE-250S/4300A 125A A 411730
+125A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300A 125A C 411776
+125A 35KA 18KA 30/50/100mA 4 NXMLE-250S/4300B 125A A 440975
+125A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300B 125A C 440981
+160A 35KA 18KA 100/200/300mA 4 NXMLE-160S/4300BY 160A C 0.3s 337258
+160A 50KA 25KA 30/50/100mA 3 NXMLE-160H/3300 160A  A 443048
+160A 50KA 25KA 100/200/300mA 3 NXMLE-160H/3300 160A C 443042
+160A 50KA 25KA 30/50/100mA 4 NXMLE-160H/4300B 160A A 411714
+160A 50KA 25KA 100/200/300mA 4 NXMLE-160H/4300B 160A C 443046
+160A 35KA 18KA 30/50/100mA 4 NXMLE-160S/4300A 160A A 411707
+160A 35KA 18KA 100/200/300mA 4 NXMLE-160S/4300A 160A C 411705
+160A 50KA 25KA 100/200/300mA 3 NXMLE-250H/3300 160A  C 436116
+160A 50KA 25KA 30/50/100mA 3 NXMLE-250H/3300 160A A 411743
+160A 50KA 25KA 100/200/300mA 4 NXMLE-250H/4300B 160A  C 436122
+160A 50KA 25KA 30/50/100mA 4 NXMLE-250H/4300B 160A A 411749
+160A 35KA 18KA 100/200/300mA 3 NXMLE-250S/3300 160A C 411710
+160A 35KA 18KA 100/200/300mA 3 NXMLE-250S/3300 160A  C 436128
+160A 35KA 18KA 30/50/100mA 3 NXMLE-250S/3300 160A A 411725
+160A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300A 160A  C 436112
+160A 35KA 18KA 30/50/100mA 4 NXMLE-250S/4300A 160A A 411731
+160A 35KA 18KA 30/50/100mA 4 NXMLE-250S/4300B 160A A 440976
+160A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300B 160A C 440982
+180A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300BY 180A C 0.3s 337265
+180A 50KA 25KA 100/200/300mA 3 NXMLE-250H/3300 180A  C 436117
+180A 50KA 25KA 30/50/100mA 3 NXMLE-250H/3300 180A A 411744
+180A 50KA 25KA 100/200/300mA 4 NXMLE-250H/4300B 180A  C 436123
+=== p163
+358 C.1 Moulded Case Circuit Breakers MCCBP-
+Type In Icu Ics Residual current Pole NO. Description Code
+Residual current
+180A 50KA 25KA 30/50/100mA 4 NXMLE-250H/4300B 180A A 411750
+180A 35KA 18KA 100/200/300mA 3 NXMLE-250S/3300 180A  C 436108
+180A 35KA 18KA 30/50/100mA 3 NXMLE-250S/3300 180A A 411726
+180A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300A 180A  C 436113
+180A 35KA 18KA 30/50/100mA 4 NXMLE-250S/4300A 180A A 411732
+180A 35KA 18KA 30/50/100mA 4 NXMLE-250S/4300B 180A A 440977
+180A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300B 180A C 440983
+200A 50KA 25KA 50/100/200mA 4 NXMLE-250H/4300AY 200A B 0.3S 523757
+200A 50KA 25KA 50/100/200mA 4 NXMLE-250H/4300BY 200A B 0.3S 523758
+200A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300BY 200A C 0.3s 337267
+200A 50KA 25KA 100/200/300mA 3 NXMLE-250H/3300 200A  C 436118
+200A 50KA 25KA 30/50/100mA 3 NXMLE-250H/3300 200A A 411745
+200A 50KA 25KA 100/200/300mA 4 NXMLE-250H/4300B 200A  C 436124
+200A 50KA 25KA 30/50/100mA 4 NXMLE-250H/4300B 200A A 411751
+200A 35KA 18KA 100/200/300mA 3 NXMLE-250S/3300 200A  C 436109
+200A 35KA 18KA 30/50/100mA 3 NXMLE-250S/3300 200A A 411727
+200A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300A 200A  C 436114
+200A 35KA 18KA 30/50/100mA 4 NXMLE-250S/4300A 200A A 411733
+200A 35KA 18KA 30/50/100mA 4 NXMLE-250S/4300B 200A A 440978
+200A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300B 200A C 440984
+225A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300BY 225A C 0.3s 337266
+225A 50KA 25KA 100/200/300mA 3 NXMLE-250H/3300 225A  C 436119
+225A 50KA 25KA 30/50/100mA 3 NXMLE-250H/3300 225A A 411746
+225A 50KA 25KA 100/200/300mA 4 NXMLE-250H/4300B 225A  C 436125
+225A 50KA 25KA 30/50/100mA 4 NXMLE-250H/4300B 225A A 411752
+225A 35KA 18KA 100/200/300mA 3 NXMLE-250S/3300 225A  C 436110
+225A 35KA 18KA 30/50/100mA 3 NXMLE-250S/3300 225A A 411728
+225A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300A 225A  C 436115
+225A 35KA 18KA 30/50/100mA 4 NXMLE-250S/4300A 225A A 411734
+225A 35KA 18KA 30/50/100mA 4 NXMLE-250S/4300B 225A A 440979
+225A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300B 225A C 440985
+250A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300BY 250A C 0.3s 337268
+250A 50KA 25KA 100/200/300mA 3 NXMLE-250H/3300 250A  C 436120
+250A 50KA 25KA 30/50/100mA 3 NXMLE-250H/3300 250A A 411747
+250A 50KA 25KA 100/200/300mA 4 NXMLE-250H/4300B 250A  C 436126
+250A 50KA 25KA 30/50/100mA 4 NXMLE-250H/4300B 250A A 411753
+250A 35KA 18KA 100/200/300mA 3 NXMLE-250S/3300 250A  C 436111
+250A 35KA 18KA 30/50/100mA 3 NXMLE-250S/3300 250A A 411729
+250A 35KA 18KA 30/50/100mA 4 NXMLE-250S/4300A 250A A 411735
+250A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300A 250A C 411702
+250A 35KA 18KA 30/50/100mA 4 NXMLE-250S/4300B 250A A 440980
+=== p164
+359C.1 Moulded Case Circuit BreakersMCCB P-
+Type In Icu Ics Residual current Pole NO. Description Code
+Residual current
+250A 35KA 18KA 100/200/300mA 4 NXMLE-250S/4300B 250A C 440986
+250A 70KA 36KA 50/100/200mA 3 NXMLE-400H/3300 250A B 411816
+250A 70KA 36KA 200/300/500mA 3 NXMLE-400H/3300 250A D 411852
+250A 70KA 36KA 50/100/200mA 4 NXMLE-400H/4300B 250A B 411822
+250A 70KA 36KA 200/300/500mA 4 NXMLE-400H/4300B 250A D 411858
+250A 50KA 25KA 50/100/200mA 3 NXMLE-400S/3300 250A B 411798
+250A 50KA 25KA 200/300/500mA 3 NXMLE-400S/3300 250A D 411834
+250A 50KA 25KA 50/100/200mA 4 NXMLE-400S/4300A 250A B 411804
+250A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300A 250A D 411840
+280A 70KA 36KA 50/100/200mA 3 NXMLE-400H/3300 280A B 411817
+280A 70KA 36KA 200/300/500mA 3 NXMLE-400H/3300 280A D 411853
+280A 70KA 36KA 50/100/200mA 4 NXMLE-400H/4300B 280A B 411823
+280A 70KA 36KA 200/300/500mA 4 NXMLE-400H/4300B 280A D 411859
+280A 50KA 25KA 50/100/200mA 3 NXMLE-400S/3300 280A B 411799
+280A 50KA 25KA 200/300/500mA 3 NXMLE-400S/3300 280A D 411835
+280A 50KA 25KA 50/100/200mA 4 NXMLE-400S/4300A 280A B 411805
+280A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300A 280A D 411841
+280A 50KA 25KA 50/100/200mA 4 NXMLE-400S/4300B 280A B 440987
+280A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300B 280A D 440992
+315A 50KA 25KA 100/200/300mA 4 NXMLE-400S/4300BY 315A C 0.3s 387779
+315A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300BY 315A D 0.3s 337281
+315A 70KA 36KA 50/100/200mA 3 NXMLE-400H/3300 315A B 411818
+315A 70KA 36KA 200/300/500mA 3 NXMLE-400H/3300 315A D 411854
+315A 70KA 36KA 50/100/200mA 4 NXMLE-400H/4300B 315A B 411824
+315A 70KA 36KA 100/200/300mA 4 NXMLE-400H/4300B 315A C 508218
+315A 70KA 36KA 200/300/500mA 4 NXMLE-400H/4300B 315A D 411860
+315A 50KA 25KA 50/100/200mA 3 NXMLE-400S/3300 315A B 411800
+315A 50KA 25KA 200/300/500mA 3 NXMLE-400S/3300 315A D 411836
+315A 50KA 25KA 100/200/300mA 4 NXMLE-400S/4300A 315A  C 337276
+315A 50KA 25KA 50/100/200mA 4 NXMLE-400S/4300A 315A B 411806
+315A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300A 315A D 411842
+315A 50KA 25KA 50/100/200mA 4 NXMLE-400S/4300B 315A B 440988
+315A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300B 315A D 440993
+320A 70KA 36KA 50/100/200mA 3 NXMLE-400H/3300 320A B 411819
+320A 70KA 36KA 200/300/500mA 3 NXMLE-400H/3300 320A D 411855
+320A 70KA 36KA 50/100/200mA 4 NXMLE-400H/4300B 320A B 411825
+320A 70KA 36KA 200/300/500mA 4 NXMLE-400H/4300B 320A D 411861
+320A 50KA 25KA 50/100/200mA 3 NXMLE-400S/3300 320A B 411801
+320A 50KA 25KA 200/300/500mA 3 NXMLE-400S/3300 320A D 411837
+320A 50KA 25KA 50/100/200mA 4 NXMLE-400S/4300A 320A B 411807
+320A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300A 320A D 411843
+=== p165
+360 C.1 Moulded Case Circuit Breakers MCCBP-
+Type In Icu Ics Residual current Pole NO. Description Code
+Residual current
+320A 50KA 25KA 50/100/200mA 4 NXMLE-400S/4300B 320A B 440989
+320A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300B 320A D 440994
+350A 50KA 25KA 100/200/300mA 4 NXMLE-400S/4300BY 350A C 0.3s 387780
+350A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300BY 350A D 0.3s 337283
+350A 70KA 36KA 50/100/200mA 3 NXMLE-400H/3300 350A B 411820
+350A 70KA 36KA 200/300/500mA 3 NXMLE-400H/3300 350A D 411856
+350A 70KA 36KA 50/100/200mA 4 NXMLE-400H/4300B 350A B 411826
+350A 70KA 36KA 200/300/500mA 4 NXMLE-400H/4300B 350A D 411862
+350A 50KA 25KA 100/200/300mA 3 NXMLE-400S/3300 350A  C 337270
+350A 50KA 25KA 50/100/200mA 3 NXMLE-400S/3300 350A B 411802
+350A 50KA 25KA 200/300/500mA 3 NXMLE-400S/3300 350A D 411838
+350A 50KA 25KA 100/200/300mA 4 NXMLE-400S/4300A 350A  C 337277
+350A 50KA 25KA 50/100/200mA 4 NXMLE-400S/4300A 350A B 411808
+350A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300A 350A D 411844
+350A 50KA 25KA 50/100/200mA 4 NXMLE-400S/4300B 350A B 440990
+350A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300B 350A D 440995
+400A 50KA 25KA 100/200/300mA 4 NXMLE-400S/4300BY 400A C 0.3s 387781
+400A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300BY 400A D 0.3s 337280
+400A 50KA 25KA 50/100/200mA 4 NXMLE-630S/4300A 400A B A-type 522559
+400A 50KA 25KA 100/200/300mA 4 NXMLE-630S/4300A 400A C A-type 522565
+400A 50KA 25KA 200/300/500mA 4 NXMLE-630S/4300A 400A D A-type 522571
+400A 50KA 25KA 50/100/200mA 4 NXMLE-630S/4300B 400A B A-type 522562
+400A 50KA 25KA 100/200/300mA 4 NXMLE-630S/4300B 400A C A-type 522568
+400A 50KA 25KA 200/300/500mA 4 NXMLE-630S/4300B 400A D A-type 522574
+400A 70KA 36KA 50/100/200mA 3 NXMLE-400H/3300 400A B 411821
+400A 70KA 36KA 200/300/500mA 3 NXMLE-400H/3300 400A D 411857
+400A 70KA 36KA 50/100/200mA 4 NXMLE-400H/4300B 400A B 411827
+400A 70KA 36KA 100/200/300mA 4 NXMLE-400H/4300B 400A C 411716
+400A 70KA 36KA 200/300/500mA 4 NXMLE-400H/4300B 400A D 411863
+400A 50KA 25KA 50/100/200mA 3 NXMLE-400S/3300 400A B 411803
+400A 50KA 25KA 200/300/500mA 3 NXMLE-400S/3300 400A D 411839
+400A 50KA 25KA 50/100/200mA 4 NXMLE-400S/4300A 400A B 411809
+400A 50KA 25KA 100/200/300mA 4 NXMLE-400S/4300A 400A C 411708
+400A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300A 400A D 411845
+400A 50KA 25KA 50/100/200mA 4 NXMLE-400S/4300B 400A B 440991
+400A 50KA 25KA 200/300/500mA 4 NXMLE-400S/4300B 400A D 440996
+400A 70KA 36KA 50/100/200mA 3 NXMLE-630H/3300 400A B 411828
+400A 70KA 36KA 200/300/500mA 3 NXMLE-630H/3300 400A D 411864
+400A 70KA 36KA 50/100/200mA 4 NXMLE-630H/4300B 400A B 411831
+400A 70KA 36KA 200/300/500mA 4 NXMLE-630H/4300B 400A D 411867
+400A 50KA 25KA 50/100/200mA 3 NXMLE-630S/3300 400A B 411810
+=== p166
+361C.1 Moulded Case Circuit BreakersMCCB P-
+Type In Icu Ics Residual current Pole NO. Description Code
+Residual current
+400A 50KA 25KA 200/300/500mA 3 NXMLE-630S/3300 400A D 411846
+400A 50KA 25KA 50/100/200mA 4 NXMLE-630S/4300A 400A B 411813
+400A 50KA 25KA 200/300/500mA 4 NXMLE-630S/4300A 400A D 411849
+400A 50KA 25KA 50/100/200mA 4 NXMLE-630S/4300B 400A B 443034
+400A 50KA 25KA 200/300/500mA 4 NXMLE-630S/4300B 400A D 443035
+500A 50KA 25KA 100/200/300mA 4 NXMLE-630S/4300BY 500A C 0.3s 387782
+500A 50KA 25KA 200/300/500mA 4 NXMLE-630S/4300BY 500A D 0.3s 337285
+500A 50KA 25KA 50/100/200mA 3 NXMLE-630S/3300 500A B A-Type 510320
+500A 50KA 25KA 100/200/300mA 3 NXMLE-630S/3300 500A C A-Type 510321
+500A 50KA 25KA 200/300/500mA 3 NXMLE-630S/3300 500A D A-Type 510322
+500A 50KA 25KA 50/100/200mA 4 NXMLE-630S/4300A 500A B A-type 522560
+500A 50KA 25KA 100/200/300mA 4 NXMLE-630S/4300A 500A C A-type 522566
+500A 50KA 25KA 200/300/500mA 4 NXMLE-630S/4300A 500A D A-type 522572
+500A 50KA 25KA 50/100/200mA 4 NXMLE-630S/4300B 500A B A-type 522563
+500A 50KA 25KA 100/200/300mA 4 NXMLE-630S/4300B 500A C A-type 522569
+500A 50KA 25KA 200/300/500mA 4 NXMLE-630S/4300B 500A D A-type 522575
+500A 70KA 36KA 50/100/200mA 3 NXMLE-630H/3300 500A B 411829
+500A 70KA 36KA 200/300/500mA 3 NXMLE-630H/3300 500A D 411865
+500A 70KA 36KA 50/100/200mA 4 NXMLE-630H/4300B 500A B 411832
+500A 70KA 36KA 200/300/500mA 4 NXMLE-630H/4300B 500A D 411868
+500A 50KA 25KA 50/100/200mA 3 NXMLE-630S/3300 500A B 411811
+500A 50KA 25KA 200/300/500mA 3 NXMLE-630S/3300 500A D 411847
+500A 50KA 25KA 50/100/200mA 4 NXMLE-630S/4300A 500A B 411814
+500A 50KA 25KA 200/300/500mA 4 NXMLE-630S/4300A 500A D 411850
+500A 50KA 25KA 50/100/200mA 4 NXMLE-630S/4300B 500A B 443036
+500A 50KA 25KA 200/300/500mA 4 NXMLE-630S/4300B 500A D 443037
+630A 50KA 25KA 100/200/300mA 4 NXMLE-630S/4300BY 630A C 0.3s 387783
+630A 50KA 25KA 50/100/200mA 4 NXMLE-630S/4300A 630A B A-type 522561
+630A 50KA 25KA 100/200/300mA 4 NXMLE-630S/4300A 630A C A-type 522567
+630A 50KA 25KA 200/300/500mA 4 NXMLE-630S/4300A 630A D A-type 522573
+630A 50KA 25KA 50/100/200mA 4 NXMLE-630S/4300B 630A B A-type 522564
+630A 50KA 25KA 100/200/300mA 4 NXMLE-630S/4300B 630A C A-type 522570
+630A 50KA 25KA 200/300/500mA 4 NXMLE-630S/4300B 630A D A-type 522576
+630A 70KA 36KA 50/100/200mA 3 NXMLE-630H/3300 630A B 411830
+630A 70KA 36KA 200/300/500mA 3 NXMLE-630H/3300 630A D 411866
+630A 70KA 36KA 50/100/200mA 4 NXMLE-630H/4300B 630A B 411833
+630A 70KA 36KA 100/200/300mA 4 NXMLE-630H/4300B 630A C 411717
+630A 70KA 36KA 200/300/500mA 4 NXMLE-630H/4300B 630A D 411869
+630A 50KA 25KA 50/100/200mA 3 NXMLE-630S/3300 630A B 411812
+630A 50KA 25KA 200/300/500mA 3 NXMLE-630S/3300 630A D 411848
+630A 50KA 25KA 50/100/200mA 4 NXMLE-630S/4300A 630A B 411815
+630A 50KA 25KA 100/200/300mA 4 NXMLE-630S/4300A 630A C 411709
+630A 50KA 25KA 200/300/500mA 4 NXMLE-630S/4300A 630A D 411851
+630A 50KA 25KA 50/100/200mA 4 NXMLE-630S/4300B 630A B 443038
+630A 50KA 25KA 100/200/300mA 4 NXMLE-630S/4300B 630A C 443033
+=== p167
+362 C.1 Moulded Case Circuit Breakers MCCBP-
+Category Picture Frame size ,QVWDOODWLRQȜVLGH code description
+Auxiliary Contact
+63/125A Right side 946951 AX-M1 R
+160A Right side 946949 AX-M2 R
+160A Left side 946946 AX-M2 L
+250A Left side 946944 AX-M3 L
+250A Right side 946943 AX-M3 R
+400/630A Left side 946941 AX-M4 L
+800A Left side 946938 AX-M5 L
+800A Right side 946935 AX-M5 R
+800A Left side 946932 AX-M5 L LE
+800A Right side 946929 AX-M5 R LE
+1600A Left side 146145 NXM-1600 AX
+Alarm Contact
+63/125A Right side 201842 AL-M1 R
+160A Left side 946947 AL-M2 L
+160A Right side 946950 AL-M2 R
+250A Left side 203836 AL-M3 L
+400/630A Left side 946939 AL-M4 L
+800A Left side 946937 AL-M5 L
+800A Right side 946934 AL-M5 R
+800A Left side 946931 AL-M5 L LE
+800A Right side 946928 AL-M5 R LE
+1600A Right side 146146 NXM-1600 AL
+Auxiliary/Alarm Contact
+63/125A Right side 201843 AX/AL-M1 R
+160A Right side 946948 AX/AL-M2 R
+160A Left side 946945 AX/AL-M2 L
+250A Left side 146364 AX/AL-M3 L
+400/630A Left side 946940 AX/AL-M4 L
+800A Left side 946936 AX/AL-M5 L
+800A Right side 946933 AX/AL-M5 R
+800A Left side 946930 AX/AL-M5 L LE
+
+=== p168
+363C.1 Moulded Case Circuit BreakersMCCB P-
+Category Picture Frame size voltage ,QVWDOODWLRQȜVLGH code SKU description
+Shunt Release
+63/125A AC220/230/240V Left side 946996 SHT-M1 A1 L(R)                                  SHT-M1 A1 L
+63/125A AC380/400/415V Left side 946995 SHT-M1 A2 L(R)                              SHT-M1 A2 L
+63/125A DC24V Left side 946994 SHT-M1 D1 L(R)                                SHT-M1 D1 L
+1000A AC220/230/240V Right side 946988 SHT-M6 A1 R(R)                                SHT-M6 A1 R
+1000A AC380/400/415V Right side 946987 SHT-M6 A2 R(R)                                     SHT-M6 A2 R
+1000A DC24V Right side 946986 SHT-M6 D1 R(R)                               SHT-M6 D1 R
+800A AC220/230/240V Right side 946981 SHT-M5 A1 R(R)                                  SHT-M5 A1 R
+800A AC380/400/415V Right side 946980 SHT-M5 A2 R(R)                               SHT-M5 A2 R
+800A DC24V Right side 946979 SHT-M5 D1 R(R)                             SHT-M5 D1 R
+160A DC24V Right side 946976 SHT-M2 D1 R(R)                               SHT-M2 D1 R
+160A AC380/400/415V Right side 946975 SHT-M2 A2 R(R)                              SHT-M2 A2 R
+160A AC220/230/240V Right side 946974 SHT-M2 A1 R(R)                                  SHT-M2 A1 R
+250A AC380/400/415V Left side 946973 SHT-M3 A2 L(R)                                  SHT-M3 A2 L
+250A AC220/230/240V Left side 946972 SHT-M3 A1 L(R)                                 SHT-M3 A1 L
+250A DC24V Right side 946971 SHT-M3 D1 R(R)                               SHT-M3 D1 R
+250A AC380/400/415V Right side 946970 SHT-M3 A2 R(R)                               SHT-M3 A2 R
+250A AC220/230/240V Right side 946969 SHT-M3 A1 R(R)                                   SHT-M3 A1 R
+400/630A AC220/230/240V Right side 946966 SHT-M4 A1 R(R)                               SHT-M4 A1 R
+400/630A AC380/400/415V Right side 946965 SHT-M4 A2 R(R)                        SHT-M4 A2 R
+400/630A DC24V Right side 946964 SHT-M4 D1 R(R)                                 SHT-M4 D1 R
+1250/1600A AC380/400/415V Left side 946963 SHT-M7 A2 L(R)                              SHT-M7 A2 L
+1250/1600A DC24V Left side 946962 SHT-M7 D1 L(R)                                    SHT-M7 D1 L
+1250/1600A AC220/230/240V Left side 946961 SHT-M7 A1 L(R)                                  SHT-M7 A1 L
+63/125A AC220/230/240V Right side 946958 SHT-M1 A1 R(R)                                   SHT-M1 A1 R
+63/125A AC380/400/415V Right side 946957 SHT-M1 A2 R(R)                                     SHT-M1 A2 R
+63/125A DC24V Right side 946956 SHT-M1 D1 R(R)                                    SHT-M1 D1 R
+160A DC24V Left side 946955 SHT-M2 D1 L(R)                                  SHT-M2 D1 L
+160A AC380/400/415V Left side 946954 SHT-M2 A2 L(R)                              SHT-M2 A2 L
+160A AC220/230/240V Left side 946953 SHT-M2 A1 L(R)                                 SHT-M2 A1 L
+400/630A AC220/230/240V Left side 201837 SHT-M4 A1 L(R)                                   SHT-M4 A1 L
+63/125A AC220/230/240V Left side 203834 UVT-M1 A1 L(R)                               UVT-M1 A1 L
+Under Voltage 
+Release
+63/125A AC380/400/415V Left side 203835 UVT-M1 A2 L(R)                                 UVT-M1 A2 L
+1000A AC220/230/240V Left side 946985 UVT-M6 A1 L(R)                                   UVT-M6 A1 L
+1000A AC380/400/415V Left side 946984 UVT-M6 A2 L(R)                                  UVT-M6 A2 L
+800A AC220/230/240V Left side 946978 UVT-M5 A1 L(R)                                UVT-M5 A1 L
+800A AC380/400/415V Left side 946977 UVT-M5 A2 L(R)                                   UVT-M5 A2 L
+160A AC380/400/415V Left side 152862 UVT-M2 A2 L(R)                              UVT-M2 A2 L
+160A AC220/230/240V Left side 152863 UVT-M2 A1 L(R)                                   UVT-M2 A1 L
+250A AC380/400/415V Right side 152864 UVT-M3 A2 R(R)                                     UVT-M3 A2 R
+250A AC220/230/240V Right side 152865 UVT-M3 A1 R(R)                                  UVT-M3 A1 R
+400/630A AC220/230/240V Right side 946968 UVT-M4 A1 R(R)                                UVT-M4 A1 R
+400/630A AC380/400/415V Right side 946967 UVT-M4 A2 R(R)                            UVT-M4 A2 R
+1250/1600A AC220/230/240V Left side 946960 UVT-M7 A1 L(R)                                 UVT-M7 A1 L
+1250/1600A AC380/400/415V Left side 946959 UVT-M7 A2 L(R)                                 UVT-M7 A2 L
+
+=== p169
+364 C.1 Moulded Case Circuit Breakers MCCBP-
+Category Picture Frame size voltage ,QVWDOODWLRQȜVLGH code SKU description
+0RWRU2SHUDWRU
+250A AC220/230/240VDC220V 946926 MD-M3 D3/A1(R)                                  MD-M3 D3/A1
+250A AC380/400/415V 946925 MD-M3 A2(R)                                                MD-M3 A2
+63/125A AC220/230/240VDC220V 946922 MD-M1 D3/A1 S(R)                                     MD-M1 D3/A1
+63/125A AC380/400/415V 946921 MD-M1 A2 S(R)                                           MD-M1 A2
+1000A AC220/230/240VDC220V 946916 MD-M6 D3/A1(R)            MD-M6 D3/A1
+1000A AC380/400/415V 946915 MD-M6 A2(R)                                           MD-M6 A2 LE
+1250/1600A AC220/230/240VDC220V 946914 MD-M7 D3/A1(R)                                         MD-M7 D3/A1
+1250/1600A AC380/400/415V 946913 MD-M7 A2(R)                                                 MD-M7 A2
+400/630A AC220/230/240VDC220V 946912 MD-M4 D3/A1(R)                                            MD-M4 D3/A1
+400/630A AC380/400/415V 946911 MD-M4 A2(R)                                               MD-M4 A2
+800A AC220/230/240VDC220V 946908 MD-M5 D3/A1(R)                                         MD-M5 D3/A1
+800A AC380/400/415V 946907 MD-M5 A2(R)                                                MD-M5 A2
+160A AC380/400/415V 946906 MD-M2 A2 H(R)            MD-M2 A2 H
+160A AC220/230/240V 946905 MD-M2  D3/A1 S(R)                                  MD-M2 A1 S
+160A AC220/230/240V 946904 MD-M2  D3/A1 H(R)                       MD-M2 A1 H
+160A AC380/400/415V 946903 MD-M2 A2 S(R)                                       MD-M2 A2 S
+
+=== p170
+365C.1 Moulded Case Circuit BreakersMCCB P-
+Category Picture Frame size code description
+Extended Rotary 
+Handle
+63/125A 946896 ERH-M1
+63/125A 946895 ERH-M1 LE(R)
+1000A 946894 ERH-M6
+800A 946893 ERH-M5 LE(R)
+1250/1600A 946892 ERH-M7
+400/630A 946891 ERH-M4
+400/630A 946890 ERH-M4 LE(R)
+250A 946889 ERH-M3
+250A 946888 ERH-M3 LE(R)
+800A 946887 ERH-M5
+160A 946886 ERH-M2
+160A 946885 ERH-M2 LE(R)
+63/125A 296296 NXM-125(63)S SDRH
+Side Rotary Handle
+125A 296297 NXMLE-125S SDRH
+250A 296298 NXM-250S SDRH
+250A 296299 NXMLE-250S SDRH
+Front Connection 
+plate
+63A/125A 404948 NXM-125(63)2P
+63A/125A 404949 NXM-125(63)3P
+63A/125A 404950 NXM-125(63)4P
+160A 900402 NM1-125(NXM-160) EXT.
+250A 844986 FCP-M3 2(R)
+250A 844985 FCP-M3 3(R)
+250A 844984 FCP-M3 4(R)
+400/630A 844992 FCP-M4 3(R)
+400/630A 844991 FCP-M4 4(R)
+800A 844990 FCP-M5 3(R)
+800A 844989 FCP-M5 4(R)
+1000A 844988 FCP-M6/(M5 LE)3(R)
+1000A 844987 FCP-M6/(M5 LE)4(R)
+1250A 844996 FCP-M7(1250) 3
+1250A 844995 FCP-M7(1250) 4
+1600A 844994 FCP-M7(1600) 3
+1600A 844993 FCP-M7(1600) 4
+
+=== p171
+366 C.1 Moulded Case Circuit Breakers MCCBP-
+Category Picture Frame size code description
+Front Connection 
+plate
+63A/125A 404948 NXM-125(63)2P
+63A/125A 404949 NXM-125(63)3P
+63A/125A 404950 NXM-125(63)4P
+160A 900402 NM1-125(NXM-160) EXT.
+250A 844986 FCP-M3 2(R)
+250A 844985 FCP-M3 3(R)
+250A 844984 FCP-M3 4(R)
+400/630A 844992 FCP-M4 3(R)
+400/630A 844991 FCP-M4 4(R)
+800A 844990 FCP-M5 3(R)
+800A 844989 FCP-M5 4(R)
+1000A 844988 FCP-M6/(M5 LE)3(R)
+1000A 844987 FCP-M6/(M5 LE)4(R)
+1250A 844996 FCP-M7(1250) 3
+1250A 844995 FCP-M7(1250) 4
+1600A 844994 FCP-M7(1600) 3
+1600A 844993 FCP-M7(1600) 4
+
+=== p172
+367C.1 Moulded Case Circuit BreakersMCCB P-
+Category Picture Frame size code description
+Barrier 630A 195909 NXM-630 PHS BLACK
+250A 280982 G NXM(LE)-250S/3P SHD
+250A 280983 G NXM(LE)-250S/3P SHD(TRS)
+250A 280984 G NXM(LE)-250S/4P SHD
+250A 280985 G NXM(LE)-250S/4P SHD(TRS)
+125A 280986 G NXM(LE)-125(63)S/3P SHD
+Protective cover 125A 280987 G NXM(LE)-125(63)S/3P SHD(TRS)
+125A 280988 G NXM(LE)-125(63)S/4P SHD
+125A 280989 G NXM(LE)-125(63)S/4P SHD(TRS)
+400/630A 297453 NXM(LE)-630(400)/3P SHD
+400/630A 297454 NXM(LE)-630(400)/3P SHD(TRS)
+400/630A 297455 NXM(LE)-630(400)/4P SHD
+400/630A 297456 NXM(LE)-630(400)/4P SHD(TRS)

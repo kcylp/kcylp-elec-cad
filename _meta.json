@@ -1,0 +1,14 @@
+{
+  "name": "开诚电气施工图（kcylp）",
+  "installedAt": 0,
+  "source": "local",
+  "version": "2.0",
+  "examples_zh": [
+    "根据这份技术方案画一套低压配电柜施工图，出材料表",
+    "按这张参考图纸的风格，把这个项目的 PLC 柜画出来",
+    "帮我核对一下这份配置清单里的型号，能不能买到"
+  ],
+  "description_zh": "把技术方案/技术协议/配置清单转成可直接施工的电气自控图纸：配电系统图、PLC 配置图、控制原理图、端子排图、柜内布置图、材料表。型号逐个可溯源，禁止编造；支持按参考图纸风格出图。",
+  "description_en": "Turn technical proposals and configuration lists into construction-ready electrical drawings with a verifiable BOM.",
+  "category": "engineering"
+}

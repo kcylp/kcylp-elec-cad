@@ -1,0 +1,115 @@
+"""配电系统图（单线图）：竖向母线 + 横向馈线，逐回路标注型号与电缆。
+
+纸面毫米坐标；列宽按 A3 可用宽度（约 380mm）分配。
+"""
+from .. import symbols as sym
+
+# (表头, 宽度)
+COLS = [("回路", 60.0), ("容量", 22.0), ("开关型号", 78.0), ("接触器", 50.0), ("热继", 40.0), ("电缆", 58.0)]
+X_TAB = 50.0          # 表左边界（相对图框内线）
+
+
+def _fmt_kw(v):
+    if v in (None, ""):
+        return ""
+    try:
+        return f"{float(v):g}kW"
+    except (TypeError, ValueError):
+        return str(v)
+
+
+def draw_system(s, res, cab_no, title="低压配电系统图", page=(1, 1)):
+    box = res["cabinets"][cab_no]
+    cab = box["cab"]
+    field = {
+        "company": "", "project": "", "subproject": "", "drawing_set": "",
+        "title": f"{cab.get('name') or ''} {title}", "drawing_no": "", "stage": "",
+        "scale": s.style.data.get("scale_label", "1:100"), "date": "",
+        "page": page[0], "pages": page[1],
+    }
+    s.draw_frame(field)
+    x0, y0, x1, y1 = s.area
+    s.text_fit(f"{cab.get('name') or cab_no} {title}", (x0 + 6, y1 - 9), x1 - x0 - 18, "title", "ML", bold=True)
+    s.text(f"柜号 {cab_no}    防护等级 {cab.get('ip') or ''}    {cab.get('location') or ''}",
+           (x0 + 6, y1 - 15), "small", "ML")
+
+    x_bus = x0 + 26
+    y_top = y1 - 26
+    y_bot = y0 + 8
+    u = cab.get("u_in") or 380
+    ph = cab.get("phases") or 3
+
+    # ---- 进线 ----
+    feeders = box.get("feeders") or []
+    yin = y_top
+    s.text(f"{u}V {ph}相 + N + PE", (x0 + 3, yin + 3.4), "desc", "ML")
+    s.line((x0 + 8, yin), (x_bus, yin), "incoming")
+    if feeders:
+        f0 = feeders[0]
+        sym.switch(s, (x0 + 8, yin), "h", 14.0, "breaker", "power")
+        s.text_fit(f"进线总开关 {f0['model']}（{f0['in_a']:.0f}A）",
+                   (x0 + 24, yin - 2.6), 150, "model", "ML")
+    # 母线
+    s.line((x_bus, yin), (x_bus, y_bot), "bus")
+    s.text(f"{u}V 母线", (x_bus - 2.2, y_bot + 18), "small", "MR", rot=90)
+
+    # ---- 表头 ----
+    yh = y_top - 14
+    x = x0 + X_TAB
+    seps = [x]
+    for name, w in COLS:
+        s.text(name, (x + 2, yh), "table_head", "ML")
+        x += w
+        seps.append(x)
+    s.line((x0 + X_TAB, yh + 3.6), (x, yh + 3.6), "table")
+    s.line((x0 + X_TAB, yh - 1.4), (x, yh - 1.4), "table")
+
+    # ---- 回路 ----
+    pitch = 8.4
+    y = yh - 6.4
+    n_row = 0
+    for r in box["circuits"]:
+        if y < y_bot + 6:
+            s.text("（本柜回路较多，其余见分图）", (x0 + X_TAB - 4, y), "small", "ML")
+            break
+        s.line((x_bus, y), (x0 + 30, y), "feeder")
+        sym.switch(s, (x0 + 30, y), "h", 13.0, "breaker", "power")
+        xx = x0 + X_TAB
+        s.text_fit(f"{r['tag']} {r.get('name') or ''}", (xx + 2, y + 1.5), COLS[0][1] - 4, "desc", "ML")
+        xx += COLS[0][1]
+        cap = _fmt_kw(r.get("kw"))
+        if r.get("in_a"):
+            cap = f"{cap}/{r['in_a']:.0f}A" if cap else f"{r['in_a']:.0f}A"
+        s.text_fit(cap, (xx + 2, y + 1.5), COLS[1][1] - 4, "small", "ML")
+        xx += COLS[1][1]
+        br = r.get("breaker") or {}
+        s.text_fit(br.get("model", ""), (xx + 2, y + 1.5), COLS[2][1] - 4, "model", "ML")
+        xx += COLS[2][1]
+        km = (r.get("contactor") or {}).get("model", "")
+        fr = (r.get("thermal") or {}).get("model", "")
+        s.text_fit(km, (xx + 2, y + 1.5), COLS[3][1] - 4, "small", "ML")
+        xx += COLS[3][1]
+        s.text_fit(fr, (xx + 2, y + 1.5), COLS[4][1] - 4, "small", "ML")
+        xx += COLS[4][1]
+        s.text_fit(f"{r.get('cable_model') or ''} {r.get('cable_mm2') or ''}mm2",
+                   (xx + 2, y + 1.5), COLS[5][1] - 4, "cable", "ML")
+        s.line((x0 + X_TAB, y - 2.8), (xx + COLS[5][1], y - 2.8), "table")
+        y -= pitch
+        n_row += 1
+    # 备用
+    for _ in range(int(cab.get("spare") or 0)):
+        if y < y_bot + 6:
+            break
+        s.line((x_bus, y), (x0 + 32, y), "feeder")
+        sym.terminal(s, (x0 + 32, y))
+        s.text("备用", (x0 + X_TAB + 2, y + 1.5), "desc", "ML")
+        s.text("—", (x0 + X_TAB + COLS[0][1] + 2, y + 1.5), "small", "ML")
+        s.line((x0 + X_TAB, y - 2.8), (x0 + X_TAB + sum(w for _, w in COLS), y - 2.8), "table")
+        y -= pitch
+        n_row += 1
+
+    # ---- 表格竖线 ----
+    y_end = y + pitch - 2.8 if n_row else yh - 1.4
+    for xs in seps:
+        s.line((xs, yh + 3.6), (xs, y_end), "table")
+    return s

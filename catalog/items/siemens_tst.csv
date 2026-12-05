@@ -1,0 +1,1087 @@
+﻿brand,maker,type,order_no,name,spec,family,di,dq,ai,aq,w,h,d,siplus,source_id,page
+西门子,西门子(中国)有限公司,plc_im,6ES7155-5AA00-0AA0,接口模块(ET 200MP),"ET 200MP, IM 155 -5 PN BA (35mm)",ET 200MP,,,,,35,,,,SIEMENS-ET200MP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-5AA01-0AB0,接口模块(ET 200MP),"ET 200MP, IM 155 -5 PN ST (35mm)",ET 200MP,,,,,35,,,,SIEMENS-ET200MP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-5AA00-0AC0,接口模块(ET 200MP),"ET 200MP, IM 155 -5 PN HF (35mm)",ET 200MP,,,,,35,,,,SIEMENS-ET200MP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-5MU00-0CN0,接口模块(ET 200MP),"ET 200MP, IM 155 -5 MF HF (35mm)",ET 200MP,,,,,35,,,,SIEMENS-ET200MP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-5BA00-0AB0,接口模块(ET 200MP),"ET 200MP, IM 155 -5 DP ST (35mm)",ET 200MP,,,,,35,,,,SIEMENS-ET200MP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6AG1155-5AA00-2AC0,接口模块(ET 200MP),SIPLUS ET 200MP IM155- 5 PN HF,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG1155-5BA00-2AB0,接口模块(ET 200MP),SIPLUS ET 200MP IM155- 5 DP ST,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG2155-5AA00-1AC0,接口模块(ET 200MP),SIPLUS ET 200MP IM 155-5 PN HF T1 RAIL,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG2155-5AA01-4AB0,接口模块(ET 200MP),SIPLUS ET 200MP IM155- 5 PN ST TX RAIL,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG1155-5AA01-7AB0,接口模块(ET 200MP),SIPLUS ET 200MP IM 155-5 PN ST,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG1155-5MU00-7CN0,接口模块(ET 200MP),SIPLUS ET 200MP IM155- 5 MF HF,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_di,6ES7521-1BH10-0AA0,数字量输入模块(ET 200MP),"S7-1500/ ET 200MP, DI 16x24VDC BA (25mm)",ET 200MP,16,,,,25,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6ES7521-1BH50-0AA0,数字量输入模块(ET 200MP),"S7-1500/ ET 200MP, DI 16x24VDC SRC BA (35",ET 200MP,16,,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6ES7521-7BH00-0AB0,数字量输入模块(ET 200MP),"S7-1500/ ET 200MP, DI 16x24VDC HS (35mm)",ET 200MP,16,,,,35,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6ES7521-1BH00-0AB0,数字量输入模块(ET 200MP),"S7-1500/ ET 200MP, DI 16x24VDC HF (35mm)",ET 200MP,16,,,,35,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6ES7521-7TH00-0AB0,数字量输入模块(ET 200MP),"S7-1500/ ET 200MP, DI 16xNAMUR HF (35mm)",ET 200MP,16,,,,35,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6ES7521-1FH00-0AA0,数字量输入模块(ET 200MP),"S7-1500/ ET 200MP, DI 16x230VAC BA (35mm)",ET 200MP,16,,,,35,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6ES7521-7EH00-0AB0,数字量输入模块(ET 200MP),"S7-1500/ ET 200MP, DI 16 x 24...125V UC H",ET 200MP,16,,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6ES7521-1BL10-0AA0,数字量输入模块(ET 200MP),"S7-1500/ ET 200MP, DI 32x24VDC BA (25mm)",ET 200MP,32,,,,25,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6ES7521-1BL00-0AB0,数字量输入模块(ET 200MP),"S7-1500/ ET 200MP, DI 32x24VDC HF (35mm)",ET 200MP,32,,,,35,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6ES7521-1BP00-0AA0,数字量输入模块(ET 200MP),"S7-1500/ ET 200MP, DI 64x24VDC SNK/SRC BA",ET 200MP,64,,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6ES7526-1BH00-0AB0,数字量输入模块(ET 200MP),"ET 200MP, F-DI 16X24VDC",ET 200MP,16,,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6AG1526-1BH00-2AB0,数字量输入模块(ET 200MP),SIPLUS S7-1500 F-DI 16x24VDC,ET 200MP,16,,,,,,,1,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6AG2526-1BH00-1AB0,数字量输入模块(ET 200MP),SIPLUS S7-1500 F-DI 16x24VDC T1 RAIL,ET 200MP,16,,,,,,,1,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6AG1521-1BH00-7AB0,数字量输入模块(ET 200MP),SIPLUS S7-1500 DI 16X24VDC HF,ET 200MP,16,,,,,,,1,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6AG1521-1BH50-7AA0,数字量输入模块(ET 200MP),SIPLUS S7-1500 DI 16X24VDC SRC BA,ET 200MP,16,,,,,,,1,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6AG1521-1BL00-7AB0,数字量输入模块(ET 200MP),SIPLUS S7-1500 DI 32X24VDC HF,ET 200MP,32,,,,,,,1,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6AG1521-1FH00-7AA0,数字量输入模块(ET 200MP),SIPLUS S7-1500 DI 16X230VAC BA,ET 200MP,16,,,,,,,1,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6AG1521-7EH00-7AB0,数字量输入模块(ET 200MP),SIPLUS S7-1500 DI 48VUC/125 VDC HF,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6AG2521-1BH00-4AB0,数字量输入模块(ET 200MP),SIPLUS S7-1500 DI 16x24VDC HF TX RAIL,ET 200MP,16,,,,,,,1,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_di,6AG2521-7EH00-4AB0,数字量输入模块(ET 200MP),SIPLUS S7-1500 DI 16x110VDC HF TX RAIL,ET 200MP,16,,,,,,,1,SIEMENS-ET200MP-TST,p4 Digital modules/Digital input
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-1BF00-0AB0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 8x24VDC/2A HF (35mm",ET 200MP,,8,,,35,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-5BF00-0AB0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 8x24VDC/5A HS (35mm",ET 200MP,,8,,,35,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-5FF00-0AB0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 8x230VAC/2A ST (Tri",ET 200MP,,8,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-5HF00-0AB0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 8x230VAC/5A ST (Rel",ET 200MP,,8,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-1BH10-0AA0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 16x24VDC/0.5A BA (2",ET 200MP,,16,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-1BH01-0AB0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 16x24V DC/0.5A HF (",ET 200MP,,16,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-5FH00-0AB0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 16x230VAC/1A ST (Tr",ET 200MP,,16,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-5HH00-0AB0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 16x230VAC/2A ST (Re",ET 200MP,,16,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-5EH00-0AB0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 16x24...48VUC/125VD",ET 200MP,,16,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-1BL10-0AA0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 32x24VDC/0.5A BA (2",ET 200MP,,32,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-1BL01-0AB0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 32x24VDC/0.5A HF (3",ET 200MP,,32,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-1BP00-0AA0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 64x24VDC/0.3A BA (3",ET 200MP,,64,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7522-1BP50-0AA0,数字量输出模块(ET 200MP),"S7-1500/ ET 200MP, DQ 64x24VDC/0.3A SNK B",ET 200MP,,64,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6ES7526-2BF00-0AB0,数字量输出模块(ET 200MP),"ET 200MP, F-DQ 8x24VDC 2A PPM",ET 200MP,,8,,,,,,,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6AG1522-5HF00-2AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 DQ 8X230VAC/5A ST (RELAY),ET 200MP,,8,,,,,,1,SIEMENS-ET200MP-TST,p4 Digital modules/Digital output
+西门子,西门子(中国)有限公司,plc_dq,6AG1526-2BF00-2AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 F-DQ 8x24VDC/2A,ET 200MP,,8,,,,,,1,SIEMENS-ET200MP-TST,p5 Digital modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2522-5HF00-1AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 DQ 8x230VAC ST 5A T1 RAIL,ET 200MP,,8,,,,,,1,SIEMENS-ET200MP-TST,p5 Digital modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2526-2BF00-1AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 F-DQ 8x24VDC 2A T1 RAIL,ET 200MP,,8,,,,,,1,SIEMENS-ET200MP-TST,p5 Digital modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1522-1BF00-7AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 DQ 8X24VDC/2A HF,ET 200MP,,8,,,,,,1,SIEMENS-ET200MP-TST,p5 Digital modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1522-1BH01-7AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 DQ 16X24VDC/0.5A HF,ET 200MP,,16,,,,,,1,SIEMENS-ET200MP-TST,p5 Digital modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1522-1BL01-7AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 DQ 32X24VDC/0.5A HF,ET 200MP,,32,,,,,,1,SIEMENS-ET200MP-TST,p5 Digital modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1522-5EH00-7AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 DQ 16x48VUC/125VDC ST,ET 200MP,,16,,,,,,1,SIEMENS-ET200MP-TST,p5 Digital modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1522-5FF00-7AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 DQ 8X230VAC/2A ST (TRIAC),ET 200MP,,8,,,,,,1,SIEMENS-ET200MP-TST,p5 Digital modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1522-5FH00-7AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 16DQ 230VAC 1A ST TRIAC,ET 200MP,,16,,,,,,1,SIEMENS-ET200MP-TST,p5 Digital modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1522-5HH00-7AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 16DQ 230VAC 2A RLY,ET 200MP,,16,,,,,,1,SIEMENS-ET200MP-TST,p5 Digital modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2522-1BH01-4AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 DQ 16x24VDC HF TX RAIL,ET 200MP,,16,,,,,,1,SIEMENS-ET200MP-TST,p5 Digital modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2522-5EH00-4AB0,数字量输出模块(ET 200MP),SIPLUS S7-1500 DQ 16x110VDC ST TX RAIL,ET 200MP,,16,,,,,,1,SIEMENS-ET200MP-TST,p5 Digital modules/
+西门子,西门子(中国)有限公司,plc_dio,6ES7523-1BL00-0AA0,数字量输入输出模块(ET 200MP),"S7-1500/ ET 200MP, DI 16x24VDC / DQ 16x24",ET 200MP,16,16,,,,,,,SIEMENS-ET200MP-TST,p5 Digital modules/Digital inputs/outputs
+西门子,西门子(中国)有限公司,plc_dio,6ES7523-1BP50-0AA0,数字量输入输出模块(ET 200MP),"S7-1500/ ET 200MP, DI 32x24VDC / DQ 32x24",ET 200MP,32,32,,,,,,,SIEMENS-ET200MP-TST,p5 Digital modules/Digital inputs/outputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7531-7QD00-0AB0,模拟量输入模块(ET 200MP),"S7-1500/ ET 200MP, AI 4xU/I/RTD/TC ST (25",ET 200MP,,,4,,,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_rtd,6ES7531-7QF00-0AB0,热电阻输入模块(ET 200MP),"S7-1500/ ET 200MP, AI 8xU/I/R/RTD BA (35m",ET 200MP,,,8,,,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6ES7531-7KF00-0AB0,模拟量输入模块(ET 200MP),"S7-1500/ ET 200MP, AI 8xU/I/RTD/TC ST (35",ET 200MP,,,8,,,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6ES7531-7NF10-0AB0,模拟量输入模块(ET 200MP),"S7-1500/ ET 200MP, AI 8xU/I HS (35mm)",ET 200MP,,,8,,35,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6ES7531-7PF00-0AB0,模拟量输入模块(ET 200MP),"S7-1500/ ET 200MP, AI 8 X U/R/RTD/TC HF (",ET 200MP,,,8,,,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6ES7531-7NF00-0AB0,模拟量输入模块(ET 200MP),"S7-1500/ ET 200MP, AI 8xU/I HF (35mm)",ET 200MP,,,8,,35,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6ES7531-7TF00-0AB0,模拟量输入模块(ET 200MP),"S7-1500/ ET 200MP, AI 8xHART HF (35mm)",ET 200MP,,,8,,35,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6ES7531-7LH00-0AB0,模拟量输入模块(ET 200MP),"S7-1500/ ET 200MP, AI 16xU BA (35mm)",ET 200MP,,,16,,35,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6ES7531-7MH00-0AB0,模拟量输入模块(ET 200MP),"S7-1500/ ET 200MP, AI 16xI BA (35mm)",ET 200MP,,,16,,35,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6ES7531-7LK00-0AB0,模拟量输入模块(ET 200MP),"S7-1500/ ET 200MP, AI 24xCVM HF (25mm)",ET 200MP,,,24,,25,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6ES7536-1MF00-0AB0,模拟量输入模块(ET 200MP),"ET 200MP, F-AI 8xI 0(4)..20mA",ET 200MP,,,8,,,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6AG1531-7PF00-4AB0,模拟量输入模块(ET 200MP),SIPLUS S7-1500 AI 8XU/R/RTD/TC HF,ET 200MP,,,8,,,,,1,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6AG1531-7KF00-7AB0,模拟量输入模块(ET 200MP),SIPLUS S7-1500 AI 8XU/I/RTD/TC ST,ET 200MP,,,8,,,,,1,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6AG1531-7LH00-7AB0,模拟量输入模块(ET 200MP),SIPLUS S7-1500 AI 16xU BA,ET 200MP,,,16,,,,,1,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6AG1531-7MH00-7AB0,模拟量输入模块(ET 200MP),SIPLUS S7-1500 AI 16xI BA,ET 200MP,,,16,,,,,1,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6AG1531-7NF00-7AB0,模拟量输入模块(ET 200MP),SIPLUS S7-1500 AI 8XU/I HF,ET 200MP,,,8,,,,,1,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6AG1531-7NF10-7AB0,模拟量输入模块(ET 200MP),SIPLUS S7-1500 AI 8XU/I HS,ET 200MP,,,8,,,,,1,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6AG2531-7KF00-4AB0,模拟量输入模块(ET 200MP),SIPLUS S7-1500 AI 8xU/ I/RTD/TC TX RAIL,ET 200MP,,,8,,,,,1,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_ai,6AG2531-7NF10-4AB0,模拟量输入模块(ET 200MP),SIPLUS S7-1500 AI 8xU/ I HS TX RAIL,ET 200MP,,,8,,,,,1,SIEMENS-ET200MP-TST,p5 Analog modules/Analog input
+西门子,西门子(中国)有限公司,plc_aq,6ES7532-5NB00-0AB0,模拟量输出模块(ET 200MP),"S7-1500/ ET 200MP, AQ 2xU/I ST (25mm)",ET 200MP,,,,2,25,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog output
+西门子,西门子(中国)有限公司,plc_aq,6ES7532-5HD00-0AB0,模拟量输出模块(ET 200MP),"S7-1500/ ET 200MP, AQ 4xU/I ST (35mm)",ET 200MP,,,,4,35,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog output
+西门子,西门子(中国)有限公司,plc_aq,6ES7532-5ND00-0AB0,模拟量输出模块(ET 200MP),"S7-1500, AQ 4xU/I HF",ET 200MP,,,,4,,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog output
+西门子,西门子(中国)有限公司,plc_aq,6ES7532-5HF00-0AB0,模拟量输出模块(ET 200MP),"S7-1500/ ET 200MP, AQ 8xU/I HS (35mm)",ET 200MP,,,,8,35,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog output
+西门子,西门子(中国)有限公司,plc_aq,6ES7532-8TF00-0AB0,模拟量输出模块(ET 200MP),"S7-1500/ ET 200MP, AQ 8xHART HF (35mm)",ET 200MP,,,,8,35,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog output
+西门子,西门子(中国)有限公司,plc_aq,6AG1532-5HD00-7AB0,模拟量输出模块(ET 200MP),SIPLUS S7-1500 AQ 4XU/I ST,ET 200MP,,,,4,,,,1,SIEMENS-ET200MP-TST,p5 Analog modules/Analog output
+西门子,西门子(中国)有限公司,plc_aq,6AG1532-5HF00-7AB0,模拟量输出模块(ET 200MP),SIPLUS S7-1500 AQ 8XU/I HS,ET 200MP,,,,8,,,,1,SIEMENS-ET200MP-TST,p5 Analog modules/Analog output
+西门子,西门子(中国)有限公司,plc_aq,6AG2532-5HD00-4AB0,模拟量输出模块(ET 200MP),SIPLUS S7-1500 AQ 4xU/I ST TX RAIL,ET 200MP,,,,4,,,,1,SIEMENS-ET200MP-TST,p5 Analog modules/Analog output
+西门子,西门子(中国)有限公司,plc_ai,6ES7534-7QE00-0AB0,模拟量输入模块(ET 200MP),"S7-1500/ ET 200MP, AI 4x U/I/RTD/TC / AQ",ET 200MP,,,4,,,,,,SIEMENS-ET200MP-TST,p5 Analog modules/Analog inputs/outputs
+西门子,西门子(中国)有限公司,plc_cm,6ES7540-1AD01-0AA0,通信模块(ET 200MP),"S7-1500, CM PTP RS232 BA",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p6 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6ES7540-1AB01-0AA0,通信模块(ET 200MP),"S7-1500, CM PTP RS422/485 BA",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p6 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6ES7541-1AD01-0AB0,通信模块(ET 200MP),"S7-1500, CM PTP RS232 HF",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p6 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6ES7541-1AB01-0AB0,通信模块(ET 200MP),"S7-1500, CM PTP RS422/485 HF",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p6 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6ES7547-1JF00-0AB0,通信模块(ET 200MP),"S7-1500, CM 8xIO-Link",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p6 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6AG1540-1AB00-7AA0,通信模块(ET 200MP),SIPLUS S7-1500 CM PTP RS422/485 BA,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p6 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1540-1AD00-7AA0,通信模块(ET 200MP),SIPLUS S7-1500 CM PTP RS232 BA,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p6 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1541-1AB00-7AB0,通信模块(ET 200MP),SIPLUS S7-1500 CM PTP RS422/485 HF,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p6 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1541-1AD00-7AB0,通信模块(ET 200MP),SIPLUS S7-1500 CM PTP RS232 HF,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p6 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG2541-1AB00-4AB0,通信模块(ET 200MP),SIPLUS S7-1500 CM PTP RS422/485 TX RAIL,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p6 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG2541-1AD00-4AB0,通信模块(ET 200MP),SIPLUS S7-1500 CM PtP RS232 HF TX RAIL,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p6 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1540-1AB01-7AA0,通信模块(ET 200MP),SIPLUS S7-1500 CM PTP RS422/485 BA,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p6 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1540-1AD01-7AA0,通信模块(ET 200MP),SIPLUS S7-1500 CM PTP RS232 BA,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p6 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG2541-1AB01-4AB0,通信模块(ET 200MP),SIPLUS S7-1500 CM PTP RS422/485 RAIL,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p6 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG2541-1AD01-4AB0,通信模块(ET 200MP),SIPLUS S7-1500 CM PTP RS232 HF RAIL,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p6 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_tm,6ES7551-1AB01-0AB0,工艺模块(ET 200MP),"S7-1500, TM PosInput 2",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p6 Technology modules/Counting
+西门子,西门子(中国)有限公司,plc_tm,6ES7552-1AA01-0AB0,工艺模块(ET 200MP),"S7-1500, TM Timer DIDQ 24x24V",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p6 Technology modules/Counting
+西门子,西门子(中国)有限公司,plc_tm,6ES7550-1AA01-0AB0,工艺模块(ET 200MP),"S7-1500, TM Count 2x24V",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p6 Technology modules/Counting
+西门子,西门子(中国)有限公司,plc_tm,6AG1550-1AA01-7AB0,工艺模块(ET 200MP),SIPLUS S7-1500 TM COUNT 2X24V,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p6 Technology modules/Counting
+西门子,西门子(中国)有限公司,plc_tm,6AG1551-1AB01-7AB0,工艺模块(ET 200MP),SIPLUS S7-1500 TM POSINPUT 2,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p6 Technology modules/Counting
+西门子,西门子(中国)有限公司,plc_tm,6ES7553-1AA01-0AB0,工艺模块(ET 200MP),"S7-1500, TM PTO4",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p6 Technology modules/Stepper motor control
+西门子,西门子(中国)有限公司,plc_tm,6ES7558-1AA00-0AB0,工艺模块(ET 200MP),"S7-1500, TM MFP",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p6 Technology modules/Stepper motor control
+西门子,西门子(中国)有限公司,plc_tm,6AG2552-1AA00-4AB0,工艺模块(ET 200MP),SIPLUS S7-1500 TM TIMER DIDQ 16x24V RAIL,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p7 Technology modules/Cam controller
+西门子,西门子(中国)有限公司,plc_tm,6ES7554-1AA00-0AB0,工艺模块(ET 200MP),"S7-1500, TM FAST",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p7 Technology modules/Programmable high-speed module
+西门子,西门子(中国)有限公司,plc_tm,6ES7556-1AA00-0AB0,工艺模块(ET 200MP),"S7-1500, TM NPU",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p7 Technology modules/Applications with artificial intelligence
+西门子,西门子(中国)有限公司,plc_ps,6ES7505-0KA00-0AB0,系统电源模块(ET 200MP),"S7-1500, PS 25W 24V DC",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p7 System power supplies/
+西门子,西门子(中国)有限公司,plc_ps,6ES7505-0KA01-0AB0,系统电源模块(ET 200MP),"S7-1500, PS 25W 24V DC",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p7 System power supplies/
+西门子,西门子(中国)有限公司,plc_ps,6ES7505-0RA00-0AB0,系统电源模块(ET 200MP),"S7-1500, PS 60W 24/48/60V DC",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p7 System power supplies/
+西门子,西门子(中国)有限公司,plc_ps,6ES7505-0RB00-0AB0,系统电源模块(ET 200MP),"S7-1500, PS 60W 24/48/60V DC HF",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p7 System power supplies/
+西门子,西门子(中国)有限公司,plc_ps,6ES7507-0RA00-0AB0,系统电源模块(ET 200MP),"S7-1500, PS 60W 120/230 V AC/DC",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p7 System power supplies/
+西门子,西门子(中国)有限公司,plc_ps,6AG1505-0RA00-7AB0,系统电源模块(ET 200MP),SIPLUS S7-1500 PS 60W 24/48/60V DC,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p7 System power supplies/SIPLUS
+西门子,西门子(中国)有限公司,plc_ps,6AG1507-0RA00-7AB0,系统电源模块(ET 200MP),SIPLUS S7-1500 PS 60W 120 /230V AC/DC,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p7 System power supplies/SIPLUS
+西门子,西门子(中国)有限公司,plc_ps,6AG1505-0KA00-7AB0,系统电源模块(ET 200MP),SIPLUS S7-1500 PS 25W 24V DC,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p7 System power supplies/SIPLUS
+西门子,西门子(中国)有限公司,plc_ps,6AG1505-0KA01-7AB0,系统电源模块(ET 200MP),SIPLUS S7-1500 PS 1505 25W 24VDC,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p7 System power supplies/SIPLUS
+西门子,西门子(中国)有限公司,psu,6EP1332-4BA00-8AA0,负载电源模块(ET 200MP),SIMATIC PM 1507/1AC/24VDC/3A/EX,ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p7 Load current supplies/
+西门子,西门子(中国)有限公司,psu,6EP1333-4BA00-8AA0,负载电源模块(ET 200MP),SIMATIC PM 1507/1AC/24VDC/8A/EX,ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p7 Load current supplies/
+西门子,西门子(中国)有限公司,psu,6AG1332-4BA00-7AA0,负载电源模块(ET 200MP),SIPLUS S7-1500 PM 1507 24V/3A,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p7 Load current supplies/SIPLUS
+西门子,西门子(中国)有限公司,psu,6AG1333-4BA00-7AA0,负载电源模块(ET 200MP),SIPLUS S7-1500 PM 1507 24V/8A,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p7 Load current supplies/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6ES7590-0CA00-0AA0,附件(ET 200MP),"S7-1500/ ET 200MP, slot cover active back",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p7 Slot protector/
+西门子,西门子(中国)有限公司,plc_acc,6ES7592-1AM00-0XB0,附件(ET 200MP),"S7-1500/ ET 200MP, front connector screw-",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Front connector
+西门子,西门子(中国)有限公司,plc_acc,6ES7592-1BM00-0XB0,附件(ET 200MP),"S7-1500/ ET 200MP, front connector push-i",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Front connector
+西门子,西门子(中国)有限公司,plc_acc,6ES7592-1BM00-0XA0,附件(ET 200MP),"S7-1500/ ET 200MP, front connector push-i",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Front connector
+西门子,西门子(中国)有限公司,plc_acc,6ES7528-0AA00-7AA0,附件(ET 200MP),"S7-1500/ ET 200MP, Front door I/O (35mm),",ET 200MP,,,,,35,,,,SIEMENS-ET200MP-TST,p8 Accessories/Front door
+西门子,西门子(中国)有限公司,plc_acc,6ES7528-0AA00-0AA0,附件(ET 200MP),"S7-1500/ ET 200MP, Front door I/O (25mm),",ET 200MP,,,,,25,,,,SIEMENS-ET200MP-TST,p8 Accessories/Front door
+西门子,西门子(中国)有限公司,plc_acc,6ES7528-0AA70-7AA0,附件(ET 200MP),"ET 200MP, Front door IM BA/ST (35mm), 5",ET 200MP,,,,,35,,,,SIEMENS-ET200MP-TST,p8 Accessories/Front door
+西门子,西门子(中国)有限公司,plc_acc,6ES7592-2AX00-0AA0,附件(ET 200MP),"S7-1500/ ET 200MP, labeling sheets (35mm,",ET 200MP,,,,,35,,,,SIEMENS-ET200MP-TST,p8 Accessories/Labeling sheets
+西门子,西门子(中国)有限公司,plc_acc,6ES7592-1AX00-0AA0,附件(ET 200MP),"S7-1500/ ET 200MP, labeling sheets (25mm,",ET 200MP,,,,,25,,,,SIEMENS-ET200MP-TST,p8 Accessories/Labeling sheets
+西门子,西门子(中国)有限公司,plc_acc,6ES7592-2CX00-0AA0,附件(ET 200MP),"S7-1500/ ET 200MP, labeling sheets (35mm,",ET 200MP,,,,,35,,,,SIEMENS-ET200MP-TST,p8 Accessories/Labeling sheets
+西门子,西门子(中国)有限公司,plc_acc,6ES7590-5AA00-0AA0,附件(ET 200MP),"S7-1500/ ET 200MP, grounding screw for mo",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6ES7590-0AA00-0AA0,附件(ET 200MP),"S7-1500/ ET 200MP, U- connector, 5 pcs.",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6ES7590-5CA10-0XA0,附件(ET 200MP),"S7-1500/ ET 200MP, complete I/O infeed an",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6ES7590-5CA00-0AA0,附件(ET 200MP),"S7-1500/ ET 200MP, complete I/O infeed an",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6ES7590-8AA00-0AA0,附件(ET 200MP),Connector Plug for Power Supply (PS/PM),ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6ES7590-5BA00-0AA0,附件(ET 200MP),"S7-1500/ ET 200MP, shield terminal I/O, 1",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6ES7592-3AA00-0AA0,附件(ET 200MP),"S7-1500/ ET 200MP, potential bridges (35m",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6ES7972-0AA02-0XA0,附件(ET 200MP),Repeater RS485 f. PROFIBUS /MPI,ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6ES7972-0AB01-0XA0,附件(ET 200MP),"Diagnostic repeater f. PROFIBUS-DP,",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6ES7592-6EF00-1AA0,附件(ET 200MP),"ET 200MP, 5 E-coding Elements Type F",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6ES7554-1AA00-5AA0,附件(ET 200MP),"S7-1500, TM FAST Debug Connector",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6AG1592-6EF00-2AA0,附件(ET 200MP),SIPLUS S7-1500 E-CODING ELEMENTS TYPE F,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6AG1972-0AB01-4XA0,附件(ET 200MP),SIPLUS Diagnose-Repeater fuer Profibus,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6AG1590-0AA00-7AA0,附件(ET 200MP),SIPLUS S7-1500 U-Verbinder,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6AG1972-0AA02-7XA0,附件(ET 200MP),SIPLUS DP RS485 -Repeater,ET 200MP,,,,,,,,1,SIEMENS-ET200MP-TST,p8 Accessories/Miscellaneous
+西门子,西门子(中国)有限公司,plc_acc,6ES7194-6KA00-0XA0,附件(ET 200MP),"ET200, Y Cable",ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,"p8 Accessories/Accessories M8, M12"
+西门子,西门子(中国)有限公司,plc_acc,6GK1908-0DC10-6AA0,附件(ET 200MP),Control M12 Cable Connector PRO,ET 200MP,,,,,,,,,SIEMENS-ET200MP-TST,"p8 Accessories/Accessories M8, M12"
+西门子,西门子(中国)有限公司,plc_im,6ES7155-6AR01-0AN0,接口模块(ET 200SP),"ET 200SP, IM 155-6 PN Basic",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-6AU02-0BN0,接口模块(ET 200SP),"ET 200SP, IM 155-6 PN ST",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-6AU01-0BN0,接口模块(ET 200SP),"ET 200SP, IM155-6PN ST",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-6AA02-0BN0,接口模块(ET 200SP),"ET 200SP, IM 155-6 PN ST incl. BA 2xRJ45",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-6AA01-0BN0,接口模块(ET 200SP),"ET 200SP, IM155-6PN ST incl. BA 2xRJ45",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-6AU00-0DN0,接口模块(ET 200SP),"ET 200SP, IM155-6PN HS",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-6AU01-0CN0,接口模块(ET 200SP),"ET 200SP, IM155-6PN/2 HF",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-6AU30-0CN0,接口模块(ET 200SP),"ET 200SP, IM155-6PN/3 HF",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-6BA01-0CN0,接口模块(ET 200SP),"ET 200SP, IM155-6DP HF incl. DP-Connect.",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-6MU01-0CN0,接口模块(ET 200SP),"ET 200SP, IM 155-6 MF HF",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-6AU00-0HM0,接口模块(ET 200SP),"ET 200SP, IM 155-6 PN R1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6ES7155-6AW02-0BN0,接口模块(ET 200SP),"ET 200SP, IM 155-6 PN ST f. BaseCarrier",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Interface modules/
+西门子,西门子(中国)有限公司,plc_im,6AG1155-6AU01-2CN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN HF,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG2155-6AU01-1CN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN HF T1 RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG1155-6AA01-7BN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN ST / BA,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG1155-6AU00-7HM0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN R1,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG1155-6AU01-7BN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN ST,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG1155-6AU01-7CN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN HF,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG1155-6BA01-7CN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6DP HF,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG2155-6AA01-4BN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN ST BA TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG2155-6AU01-4BN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN ST TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG2155-6AU01-4CN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN HF TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG1155-6AA02-7BN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN ST / BA,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG1155-6AU02-7BN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN ST,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG1155-6MU01-2CN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6 MF HF,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG1155-6MU01-7CN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6 MF HF,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG2155-6AA02-4BN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN ST / BA RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG2155-6AU02-4BN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6PN ST RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG2155-6MU01-1CN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6 MF HF RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_im,6AG2155-6MU01-4CN0,接口模块(ET 200SP),SIPLUS ET 200SP IM155-6 MF HF RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Interface modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6ES7510-1DK03-0AB0,PLC CPU(ET 200SP),"CPU 1510SP-1 PN, 200KB Prog., 1MB Data",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6ES7510-1SK03-0AB0,PLC CPU(ET 200SP),"CPU1510SP F-1 PN, 300KB Prog., 1MB Data",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6ES7512-1DM03-0AB0,PLC CPU(ET 200SP),"CPU 1512SP-1 PN, 400KB Prog., 2MB Data",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6ES7512-1SM03-0AB0,PLC CPU(ET 200SP),"CPU 1512SP F-1 PN, 600KB Prog.2MB Data",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6ES7514-2DN03-0AB0,PLC CPU(ET 200SP),"CPU 1514SP-2 PN, 600KB Prog.,3,5MB Data",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6ES7514-2SN03-0AB0,PLC CPU(ET 200SP),"CPU 1514SP F-2 PN, 900KB Prog.3,5MB Data",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6ES7514-2VN03-0AB0,PLC CPU(ET 200SP),"CPU 1514SP T-2 PN, 900KB Prg., 3,5MB Dat",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6ES7514-2WN03-0AB0,PLC CPU(ET 200SP),"CPU 1514SP TF-2 PN, 900KB Prg, 3,5MB Dat",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6ES7510-1DJ01-0AB0,PLC CPU(ET 200SP),"CPU 1510SP-1 PN, 100KB Prog./750KB Data",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Central processing units/Predecessor CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7510-1SJ01-0AB0,PLC CPU(ET 200SP),"CPU1510SP F-1 PN, 150KB Prog./750KB Data",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Central processing units/Predecessor CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7512-1DK01-0AB0,PLC CPU(ET 200SP),"CPU 1512SP-1 PN, 200KB Prog./1MB Data",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Central processing units/Predecessor CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7512-1SK01-0AB0,PLC CPU(ET 200SP),"CPU 1512SP F-1 PN, 300KB Prog./1MB Data",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p4 Central processing units/Predecessor CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1510-1SJ01-2AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1510SP F-1PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Central processing units/Predecessor CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1512-1SK01-2AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP F-1PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Central processing units/Predecessor CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1510-1DJ01-2AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1510SP-1 PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Central processing units/Predecessor CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1512-1DK01-2AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP-1 PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Central processing units/Predecessor CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG2510-1DJ01-1AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1510SP-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p4 Central processing units/Predecessor CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG2510-1SJ01-1AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1510 F-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG2512-1DK01-1AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG2512-1SK01-1AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512 F-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG1510-1DJ01-7AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1510SP-1 PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG1512-1DK01-7AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP-1 PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG1512-1SK01-7AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP F-1 PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG2510-1DJ01-4AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1510SP-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG2512-1DK01-4AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG2512-1SK01-4AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512 F-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG1510-1DK03-2AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1510SP-1 PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG1510-1SK03-2AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1510SP F-1 PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG1512-1DM03-2AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP-1 PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG1512-1SM03-2AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP F-1 PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG2512-1DM03-1AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG2512-1SM03-1AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP F-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG1510-1DK03-7AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1510SP-1 PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG1512-1SM03-7AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP F-1 PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG2512-1DM03-4AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG2512-1SM03-4AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP F-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG1512-1DM03-7AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1512SP-1 PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_aio,6AG2233-4HF50-4XB0,模拟量输入输出模块(ET 200SP),SIPLUS S7-1200 SM1233 4AI / 4AQ RAIL,ET 200SP,,,4,4,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG2510-1DK03-1AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1510SP-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG2510-1DK03-4AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1510SP-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG2510-1SK03-1AB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1510SP F-1 PN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG2677-2SB43-2GB1,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1515SP PC2 F L RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p5 Central processing units/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2DD42-0GB0,PLC CPU(ET 200SP),CPU1515SP PC3,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2DD43-0GB0,PLC CPU(ET 200SP),CPU1515SP PC3 IndOS,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2SD42-0GB0,PLC CPU(ET 200SP),CPU1515SP PC3 F,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2SD43-0GB0,PLC CPU(ET 200SP),CPU1515SP PC3 F IndOS,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2DB42-0GB1,PLC CPU(ET 200SP),CPU1515SP PC2,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2DB43-0GB1,PLC CPU(ET 200SP),CPU1515SP PC2 - IndOS,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2SB42-0GB1,PLC CPU(ET 200SP),CPU1515SP PC2 F,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2SB43-0GB1,PLC CPU(ET 200SP),CPU1515SP PC2 F - IndOS,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2DB42-0GK0,PLC CPU(ET 200SP),CPU1515SP PC2 + HMI 128PT,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2SB42-0GK0,PLC CPU(ET 200SP),CPU1515SP PC2 F + HMI 128PT,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2DB42-0GL0,PLC CPU(ET 200SP),CPU1515SP PC2 + HMI 512PT,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2SB42-0GL0,PLC CPU(ET 200SP),CPU1515SP PC2 F + HMI 512PT,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2DB42-0GM0,PLC CPU(ET 200SP),CPU1515SP PC2 + HMI 2048PT,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2SB42-0GM0,PLC CPU(ET 200SP),CPU1515SP PC2 F + HMI 2048PT,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2DB42-0GB0,PLC CPU(ET 200SP),CPU1515SP PC2,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2DB43-0GB0,PLC CPU(ET 200SP),CPU1515SP PC2,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2SB42-0GB0,PLC CPU(ET 200SP),CPU1515SP PC2 F,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2SB43-0GB0,PLC CPU(ET 200SP),CPU1515SP PC2 F,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1677-2DB42-2GB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU1515SP PC2,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1677-2SB42-2GB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU1515SP PC2 F,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG2677-2DB42-2GB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1515SP PC2 RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG2677-2SB42-2GB0,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU1515SP PC2 F RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p6 Open Controller/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2VB42-0GB1,PLC CPU(ET 200SP),CPU1515SP PC2 T,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2WB42-0GB1,PLC CPU(ET 200SP),CPU1515SP PC2 TF,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2VB42-0GK0,PLC CPU(ET 200SP),CPU1515SP PC2 T + HMI 128PT,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2WB42-0GK0,PLC CPU(ET 200SP),CPU1515SP PC2 TF + HMI 128PT,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2VB42-0GL0,PLC CPU(ET 200SP),CPU1515SP PC2 T + HMI 512PT,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2WB42-0GL0,PLC CPU(ET 200SP),CPU1515SP PC2 TF + HMI 512PT,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2VB42-0GM0,PLC CPU(ET 200SP),CPU1515SP PC2 T + HMI 2048PT,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2WB42-0GM0,PLC CPU(ET 200SP),CPU1515SP PC2 TF + HMI 2048PT,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2VB42-0GB0,PLC CPU(ET 200SP),CPU1515SP PC2 T,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7677-2WB42-0GB0,PLC CPU(ET 200SP),CPU1515SP PC2 TF,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p6 Open Controller/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1677-2DB42-2GB1,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1515SP PC2,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p6 Open Controller/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6AG1677-2SB42-2GB1,PLC CPU(ET 200SP),SIPLUS ET 200SP CPU 1515SP PC2 F,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p6 Open Controller/SIPLUS
+西门子,西门子(中国)有限公司,plc_di,6ES7131-6BF01-0AA0,数字量输入模块(ET 200SP),"ET 200SP, DI 8x 24V DC Basic, PU 1",ET 200SP,8,,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6ES7131-6BF01-0BA0,数字量输入模块(ET 200SP),"ET 200SP, DI 8x 24V DC ST, PU 1",ET 200SP,8,,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6ES7131-6BF00-0CA0,数字量输入模块(ET 200SP),"ET 200SP, DI 8x24VDC HF, PU 1",ET 200SP,8,,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6ES7131-6BF00-0DA0,数字量输入模块(ET 200SP),"ET 200SP, DI 8x24VDC High Speed",ET 200SP,8,,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6ES7131-6BH01-0BA0,数字量输入模块(ET 200SP),"ET 200SP, DI 16x 24V DC ST, PU 1",ET 200SP,16,,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6ES7131-6BH60-0AA0,数字量输入模块(ET 200SP),"ET 200SP, DI 16x24VDC SRC BA",ET 200SP,16,,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6ES7131-6BF61-0AA0,数字量输入模块(ET 200SP),"ET 200SP, DI 8x 24V DC SRC BA",ET 200SP,8,,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6ES7131-6CF00-0AU0,数字量输入模块(ET 200SP),"ET 200SP, DI 8x 24VAC..48VUC BA, PU 1",ET 200SP,8,,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6ES7131-6FD01-0BB1,数字量输入模块(ET 200SP),"ET 200SP, DI 4x 120..230V AC ST",ET 200SP,4,,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6ES7131-6TF00-0CA0,数字量输入模块(ET 200SP),"ET 200SP, DI 8xNAMUR HF",ET 200SP,8,,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6ES7136-6BA00-0CA0,数字量输入模块(ET 200SP),"ET 200SP, El-Mod., F-DI 8x24VDC HF",ET 200SP,8,,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6ES7136-6BA01-0CA0,数字量输入模块(ET 200SP),"ET 200SP, F-DI 8x24V DC HF",ET 200SP,8,,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG1136-6BA01-2CA0,数字量输入模块(ET 200SP),SIPLUS ET 200SP F-DI 4/8x24VDC HF,ET 200SP,8,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG2136-6BA01-2CA0,数字量输入模块(ET 200SP),SIPLUS ET 200SP F-DI 4/8X24VDC RAIL,ET 200SP,8,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG1131-6BF00-7CA0,数字量输入模块(ET 200SP),SIPLUS ET 200SP DI 8x24VDC HF,ET 200SP,8,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG1131-6BF01-7BA0,数字量输入模块(ET 200SP),SIPLUS ET 200SP DI 8x24VDC ST,ET 200SP,8,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG1131-6BF61-7AA0,数字量输入模块(ET 200SP),SIPLUS ET 200SP DI 8x24VDC SOURCE BA,ET 200SP,8,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG1131-6BH01-7BA0,数字量输入模块(ET 200SP),SIPLUS ET 200SP DI 16x24VDC ST,ET 200SP,16,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG1131-6CF00-7AU0,数字量输入模块(ET 200SP),SIPLUS ET 200SP DI 8x48VUC BA,ET 200SP,8,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG1131-6FD01-7BB1,数字量输入模块(ET 200SP),SIPLUS ET 200SP DI 4X120..230VAC ST,ET 200SP,4,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG1131-6TF00-7CA0,数字量输入模块(ET 200SP),SIPLUS ET 200SP DI 8XNAMUR HF,ET 200SP,8,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG2131-6BH01-4BA0,数字量输入模块(ET 200SP),SIPLUS ET 200SP DI 16X24VDC ST TX RAIL,ET 200SP,16,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG2131-6CF00-4AU0,数字量输入模块(ET 200SP),SIPLUS ET 200SP DI 8x48VUC TX RAIL,ET 200SP,8,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG2131-6FD01-4BB1,数字量输入模块(ET 200SP),SIPLUS ET 200SP DI 4X120/230VAC TX RAIL,ET 200SP,4,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG2131-6TF00-4CA0,数字量输入模块(ET 200SP),SIPLUS ET 200SP DI 8xNAMUR HF TX RAIL,ET 200SP,8,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG2131-6BF01-4BA0,数字量输入模块(ET 200SP),SIPLUS ET 200SP DI 8x24VDC ST RAIL,ET 200SP,8,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_di,6AG2136-6BA00-1CA0,数字量输入模块(ET 200SP),SIPLUS ET 200SP F-DI 4/8X24VDC RAIL,ET 200SP,8,,,,,,,1,SIEMENS-ET200SP-TST,p7 I/O modules/Digital inputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6BD21-0BA0,数字量输出模块(ET 200SP),"ET 200SP, DQ 4X24VDC/2A ST, PU 1",ET 200SP,,4,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6BD21-0CA0,数字量输出模块(ET 200SP),"ET 200SP, DQ 4x24VDC/2A HF, PU 1",ET 200SP,,4,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6BD20-0DA0,数字量输出模块(ET 200SP),"ET 200SP, DQ 4x24VDC/2A High Speed, PU 1",ET 200SP,,4,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6BF01-0AA0,数字量输出模块(ET 200SP),"ET 200SP, DQ 8x 24V DC/0,5A Basic, PU 1",ET 200SP,,8,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6BF01-0BA0,数字量输出模块(ET 200SP),"ET 200SP, DQ 8x 24V DC/0,5A ST, PU 1",ET 200SP,,8,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6BF01-0CA0,数字量输出模块(ET 200SP),"ET 200SP, DQ 8x24VDC/0,5A HF, PU 1",ET 200SP,,8,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6BF61-0AA0,数字量输出模块(ET 200SP),"ET 200SP, DQ 8x 24VDC/0,5A SINK BA, PU 1",ET 200SP,,8,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6BH00-0AA0,数字量输出模块(ET 200SP),"ET 200SP, DQ 16X24VDC/0,5A BA, PU 1",ET 200SP,,16,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6BH01-0BA0,数字量输出模块(ET 200SP),"ET 200SP, DQ 16x 24V DC/0,5A ST, PU 1",ET 200SP,,16,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6BH00-0CA0,数字量输出模块(ET 200SP),"ET 200SP, DQ 16x24VDC/0,5A HF, PU 1",ET 200SP,,16,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6BH60-0AA0,数字量输出模块(ET 200SP),"ET 200SP, DQ 16x24VDC/0,5A SINK BA, PU 1",ET 200SP,,16,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6FD00-0BB1,数字量输出模块(ET 200SP),"ET 200SP, DQ 4x24..230VAC/2A ST",ET 200SP,,4,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6FD00-0CU0,数字量输出模块(ET 200SP),"ET 200SP, DQ 4x24..230VAC/2A HF, PU 1",ET 200SP,,4,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6GD51-0BA0,数字量输出模块(ET 200SP),"ET 200SP, RQ CO 4x 24V DC/2A ST, VPE 1",ET 200SP,,4,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6HC50-0BU0,数字量输出模块(ET 200SP),"ET 200SP, RQ CO 3x120VDC.230VAC/5A ST",ET 200SP,,3,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6HC70-0BU0,数字量输出模块(ET 200SP),"ET 200SP, RQ COni 3x120VDC.230VAC/5A ST",ET 200SP,,3,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6HD01-0BB1,数字量输出模块(ET 200SP),"ET 200SP, RQ NO 4x 120VDC..230VAC/5A,PU1",ET 200SP,,4,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7132-6MD00-0BB1,数字量输出模块(ET 200SP),"ET 200SP,RQ NO-mA 4x120VDC..230VAC/5A ST",ET 200SP,,4,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7136-6RA00-0BF0,数字量输出模块(ET 200SP),"ET 200SP, F-RQ 1x24VDC/24..230VAC/5A ST",ET 200SP,,1,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7136-6DB00-0CA0,数字量输出模块(ET 200SP),"ET 200SP, F-DQ 4x24VDC/2A PM HF",ET 200SP,,4,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7136-6DB01-0CA0,数字量输出模块(ET 200SP),"ET 200SP, F-DQ 4x24VDC/2A PM HF",ET 200SP,,4,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6ES7136-6DC00-0CA0,数字量输出模块(ET 200SP),"ET 200SP, F-DQ 8x24VDC/0.5A PP HF",ET 200SP,,8,,,,,,,SIEMENS-ET200SP-TST,p7 I/O modules/Digital outputs
+西门子,西门子(中国)有限公司,plc_dq,6AG1136-6DB00-2CA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP F-DQ 4x24VDC/2A PM HF,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1136-6DC00-2CA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP F-DQ 8x24VDC/0.5A PP HF,ET 200SP,,8,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1136-6RA00-2BF0,数字量输出模块(ET 200SP),SIPLUS ET 200SP F-RQ 24VDC/24-230VAC/5A,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2136-6DB00-1CA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP F-DQ 4X24VDC/2A PM RAIL,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2136-6DC00-1CA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP F-DQ 8x24VDC 0.5A RAIL,ET 200SP,,8,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2136-6RA00-1BF0,数字量输出模块(ET 200SP),SIPLUS ET 200SP F-RQ 24VDC230VAC/5A RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1132-6BF01-7BA0,数字量输出模块(ET 200SP),"SIPLUS ET 200SP DQ 8x24VDC/0,5A ST",ET 200SP,,8,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1132-6BF61-7AA0,数字量输出模块(ET 200SP),"SIPLUS ET 200SP DQ 8x24VDC/0,5A SNK BA",ET 200SP,,8,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1132-6BH01-7BA0,数字量输出模块(ET 200SP),"SIPLUS ET 200SP DQ 16x24VDC/0,5A ST",ET 200SP,,16,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1132-6FD00-7CU0,数字量输出模块(ET 200SP),SIPLUS ET 200SP DQ 4X24..230VAC/2A HF,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1132-6GD51-7BA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP RQ 4x24VDC/2A CO ST,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1132-6HD01-7BB1,数字量输出模块(ET 200SP),SIPLUS ET 200SP RQ 4x120VDC/230VAC/5A,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2132-6BH01-4BA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP DQ 16X24VDC/0.5A TX RAIL,ET 200SP,,16,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2132-6FD00-4CU0,数字量输出模块(ET 200SP),SIPLUS ET 200SP DQ 4X24..230VAC TX RAIL,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2132-6GD51-4BA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP RQ 4x24VUC/2A ST TX RAIL,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2132-6HD01-4BB1,数字量输出模块(ET 200SP),SIPLUS ET 200SP RQ 4x120VDC/230 TX RAIL,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2132-6MD00-4BB1,数字量输出模块(ET 200SP),SIPLUS ET 200SP RQ 4x120/230 MA TX RAIL,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1136-6DB01-2CA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP F-DQ 4x24VDC/2A PM HF,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1132-6BD21-7BA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP DQ 4x24VDC/2A ST,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1132-6BD21-7CA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP DQ 4x24VDC/2A HF,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG1132-6BF01-7CA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP DQ 8x24VDC/0.5A HF,ET 200SP,,8,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2132-6BD21-4BA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP DQ 4x24VDC/2A ST RAIL,ET 200SP,,4,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dq,6AG2132-6BF01-4CA0,数字量输出模块(ET 200SP),SIPLUS ET 200SP DQ 8x24VDC/0.5A HF RAIL,ET 200SP,,8,,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/
+西门子,西门子(中国)有限公司,plc_dio,6ES7133-6BH00-0BA0,数字量输入输出模块(ET 200SP),"ET 200SP, DI8x+DQ8x 24V DC/0,5A ST, PU1",ET 200SP,8,8,,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Digital inputs/outputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7134-6FB00-0BA1,模拟量输入模块(ET 200SP),"ET 200SP, AI 2xU Standard, PU 1",ET 200SP,,,2,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7134-6FF00-0AA1,模拟量输入模块(ET 200SP),"ET 200SP, AI 8xU Basic",ET 200SP,,,8,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7134-6GB00-0BA1,模拟量输入模块(ET 200SP),"ET 200SP, AI 2xI 2-/4-Wire ST, PU 1",ET 200SP,,,2,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7134-6GD01-0BA1,模拟量输入模块(ET 200SP),"ET 200SP, AI 4XI 2-/4-Wire ST, PU 1",ET 200SP,,,4,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7134-6GF00-0AA1,模拟量输入模块(ET 200SP),"ET 200SP, AI 8XI 2-/4-Wire Basic",ET 200SP,,,8,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7134-6HB00-0CA1,模拟量输入模块(ET 200SP),"ET 200SP AI 2 X U/I 2-, 4-Wire HF",ET 200SP,,,2,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7134-6HB00-0DA1,模拟量输入模块(ET 200SP),"ET 200SP AI 2 X U/I 2-, 4-Wire HS",ET 200SP,,,2,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7134-6HD01-0BA1,模拟量输入模块(ET 200SP),"ET 200SP, AI 4xU/I 2-Wire ST, PU 1",ET 200SP,,,4,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_tc,6ES7134-6JD00-0DA1,热电偶输入模块(ET 200SP),"ET 200SP, AI 4x TC HS",ET 200SP,,,4,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7134-6JD00-0CA1,模拟量输入模块(ET 200SP),"ET 200SP, AI 4xRTD/TC 2-/3-/4-Wire HF",ET 200SP,,,4,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7134-6JF00-0CA1,模拟量输入模块(ET 200SP),"ET 200SP, AI 8xRTD/TC 2-Wire HF",ET 200SP,,,8,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7134-6TD00-0CA1,模拟量输入模块(ET 200SP),"ET 200SP, AI 4XI 2-WIRE 4...20MA HART",ET 200SP,,,4,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,7MH4134-6LB00-0DA0,模拟量输入模块(ET 200SP),"ET 200SP, AI 2xSG 4-/6-wire HS",ET 200SP,,,2,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_em,6ES7134-6PA01-0BU0,电能计量模块(ET 200SP),ET 200SP AI Energy Meter CT ST,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_em,6ES7134-6PA01-0CU0,电能计量模块(ET 200SP),ET 200SP AI Energy Meter CT HF,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_em,6ES7134-6PA21-0BU0,电能计量模块(ET 200SP),ET 200SP AI Energy Meter RC ST,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_em,6ES7134-6PA21-0CU0,电能计量模块(ET 200SP),ET 200SP AI Energy Meter RC HF,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7136-6AA00-0CA1,模拟量输入模块(ET 200SP),"ET 200SP, F-AI 4XI 0(4)..20mA HF",ET 200SP,,,4,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6ES7136-6AB00-0CA1,模拟量输入模块(ET 200SP),"ET 200SP, F-AI 4xU 0..10V HF",ET 200SP,,,4,,,,,,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6AG1134-6FF00-2AA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 8xU BASIC,ET 200SP,,,8,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6AG1134-6HB00-2CA1,模拟量输入模块(ET 200SP),"SIPLUS ET 200SP AI 2 X U/I 2-, 4-WIRE HF",ET 200SP,,,2,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6AG1134-6HB00-2DA1,模拟量输入模块(ET 200SP),"SIPLUS ET 200SP AI 2 X U/I 2-, 4-WIRE HS",ET 200SP,,,2,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6AG1134-6JD00-2CA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 4xRTD/TC HF,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_tc,6AG1134-6JD00-2DA1,热电偶输入模块(ET 200SP),SIPLUS ET 200SP AI 4x TC HS,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p8 I/O modules/Analog inputs
+西门子,西门子(中国)有限公司,plc_ai,6AG1134-6JF00-2CA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 8XRTD/TC 2-WIRE HF,ET 200SP,,,8,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG1134-6TD00-2CA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 4XI 2-WIRE 4...20MA H,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG1136-6AA00-2CA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP F-AI 4xI 2-/4-wire HF,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG1136-6AB00-2CA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP F-AI 4xU 0..10V HF,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG2134-6GD01-1BA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 4XI 2-/4-WIRE T1 RAIL,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG2134-6HB00-1CA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 2XU/I 2/4W HF T1 RAIL,ET 200SP,,,2,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG2134-6HD01-1BA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 4XU/I 2-WIRE T1 RAIL,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG2134-6JD00-1CA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 4xRTD/TC HF RAIL,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG2134-6JF00-1CA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 8XRTD/TC T1 RAIL,ET 200SP,,,8,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG2136-6AA00-1CA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP F-AI 4xI 2/4-w HF RAIL,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG2136-6AB00-1CA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP F-AI 4xU 0..10V HF RAIL,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG1134-6GD01-7BA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 4xI 2-/4-w ST,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG1134-6GF00-7AA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 8XI 2-/4-WIRE BA,ET 200SP,,,8,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG1134-6HD01-7BA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 4xU/I 2-w ST,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG2134-6GD01-4BA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 4XI 2-/4-WIRE TX RAIL,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG2134-6GF00-4AA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 8xI 2-/4-W BA TX RAIL,ET 200SP,,,8,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG2134-6HD01-4BA1,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 4XU/I 2-WIRE TX RAIL,ET 200SP,,,4,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_ai,6AG1134-6LB00-2DA0,模拟量输入模块(ET 200SP),SIPLUS ET 200SP AI 2xSG 4/6 wire HS,ET 200SP,,,2,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_em,6AG1134-6PA01-7BU0,电能计量模块(ET 200SP),SIPLUS ET 200SP AI EM CT ST,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/
+西门子,西门子(中国)有限公司,plc_aq,6ES7135-6FB00-0BA1,模拟量输出模块(ET 200SP),"ET 200SP, AQ 2xU Standard, PU 1",ET 200SP,,,,2,,,,,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_aq,6ES7135-6GB00-0BA1,模拟量输出模块(ET 200SP),"ET 200SP, AQ 2xI Standard, PU 1",ET 200SP,,,,2,,,,,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_aq,6ES7135-6HB00-0CA1,模拟量输出模块(ET 200SP),"ET 200SP, AQ 2 X U/I High Feature",ET 200SP,,,,2,,,,,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_aq,6ES7135-6HB00-0DA1,模拟量输出模块(ET 200SP),"ET 200SP, AQ 2 X U/I High Speed",ET 200SP,,,,2,,,,,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_aq,6ES7135-6HD00-0BA1,模拟量输出模块(ET 200SP),"ET 200SP, AQ 4xU/I ST",ET 200SP,,,,4,,,,,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_aq,6ES7135-6TD00-0CA1,模拟量输出模块(ET 200SP),"ET 200SP, AQ 4xI HART HF",ET 200SP,,,,4,,,,,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_aq,6AG1135-6HB00-2DA1,模拟量输出模块(ET 200SP),SIPLUS ET 200SP AQ 2 X U/I HIGH SPEED,ET 200SP,,,,2,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_aq,6AG1135-6TD00-2CA1,模拟量输出模块(ET 200SP),SIPLUS ET 200SP AQ 4xI HART High Feature,ET 200SP,,,,4,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_aq,6AG2135-6HB00-1DA1,模拟量输出模块(ET 200SP),SIPLUS ET 200SP AQ 2x U/I HS RAIL,ET 200SP,,,,2,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_aq,6AG1135-6GB00-7BA1,模拟量输出模块(ET 200SP),SIPLUS ET 200SP AQ 2xI STANDARD,ET 200SP,,,,2,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_aq,6AG1135-6HB00-7CA1,模拟量输出模块(ET 200SP),SIPLUS ET 200SP AQ 2xU/I HF,ET 200SP,,,,2,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_aq,6AG1135-6HD00-7BA1,模拟量输出模块(ET 200SP),SIPLUS ET 200SP AQ 4xU/I ST,ET 200SP,,,,4,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_aq,6AG2135-6HD00-4BA1,模拟量输出模块(ET 200SP),SIPLUS ET 200SP AQ 4XU/I ST TX RAIL,ET 200SP,,,,4,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/Analog outputs
+西门子,西门子(中国)有限公司,plc_pm,6ES7136-6PA00-0BC0,电源模块(ET 200SP)(ET 200SP),"ET 200SP, F-PM-E PPM, 24V DC",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p9 I/O modules/Power modules
+西门子,西门子(中国)有限公司,plc_pm,6AG1136-6PA00-2BC0,电源模块(ET 200SP)(ET 200SP),SIPLUS ET 200SP F-PM-E 24VDC/8A PPM,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/Power modules
+西门子,西门子(中国)有限公司,plc_pm,6AG2136-6PA00-1BC0,电源模块(ET 200SP)(ET 200SP),SIPLUS ET 200SP F-PM-E 24VDC/8A PPM RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p9 I/O modules/Power modules
+西门子,西门子(中国)有限公司,plc_tm,6ES7136-6CB00-0CA0,工艺模块(ET 200SP),"ET 200SP, F-TM Count 1x1Vpp sin/cos HF",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6ES7138-6AA01-0BA0,工艺模块(ET 200SP),"ET 200SP, TM Count 1x24V",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6ES7138-6BA01-0BA0,工艺模块(ET 200SP),"ET 200SP, TM Posinput 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6ES7138-6CG00-0BA0,工艺模块(ET 200SP),"ET 200SP, TM Timer DIDQ 10x24V",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6ES7138-6CG01-0BA0,工艺模块(ET 200SP),"ET 200SP, TM Timer DIDQ 10x24V",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6AG1138-6AA01-2BA0,工艺模块(ET 200SP),SIPLUS ET 200SP TM COUNT 1X24V,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6AG1138-6BA01-2BA0,工艺模块(ET 200SP),SIPLUS ET 200SP TM POSINPUT 1,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6AG1138-6CG00-2BA0,工艺模块(ET 200SP),SIPLUS ET 200SP TM TIMER DIDQ 10x24V,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6AG2138-6AA01-1BA0,工艺模块(ET 200SP),SIPLUS ET 200SP TM COUNT 1X24V T1 RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6AG1136-6CB00-2CA0,工艺模块(ET 200SP),SIPLUS ET 200SP F-TM Count HF,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6AG2136-6CB00-1CA0,工艺模块(ET 200SP),SIPLUS ET 200SP F-TM Count HF RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6AG2138-6BA01-2BA0,工艺模块(ET 200SP),SIPLUS ET 200SP TM POSINPUT 1 RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6ES7138-6DB00-0BB1,工艺模块(ET 200SP),"ET 200SP, TM Pulse 2x24V",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6AG1138-6DB00-2BB1,工艺模块(ET 200SP),SIPLUS ET 200SP TM PULSE 2x24V,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6AG2138-6DB00-1BB1,工艺模块(ET 200SP),SIPLUS ET 200SP TM PULSE 2x24V T1 RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,7MH4138-6AA00-0BA0,称重模块(ET 200SP),"ET 200SP, TM SIWAREX WP321 ST",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,7MH4138-6CA00-0CU0,称重模块(ET 200SP),SIWAREX WP341 HF Weighing module,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,7MH4138-6BA00-0CU0,称重模块(ET 200SP),"ET 200SP, TM SIWAREX WP351 HF",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,7MH4138-6DA00-0CU0,称重模块(ET 200SP),"ET 200SP, TM SIWAREX WP361 HF",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6AG1138-6AA00-2BA8,称重模块(ET 200SP),SIPLUS ET 200SP WP321,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6ES7138-6EB00-0BA0,工艺模块(ET 200SP),"ET 200SP, TM PTO 2x24V",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_em,6AG1134-6PA20-7BD0,电能计量模块(ET 200SP),SIPLUS ET 200SP AI EMETER 480VAC ST,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_em,6AG2134-6PA20-4BD0,电能计量模块(ET 200SP),SIPLUS ET 200SP AI EMETER 480VAC TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_tm,6AG1242-6TM10-2BB1,工艺模块(ET 200SP),SIPLUS ET 200SP TM ECC 2xPWM ST,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p10 I/O modules/Technology modules
+西门子,西门子(中国)有限公司,plc_cm,6GK7542-6VX00-0XE0,通信模块(ET 200SP),Communication processor CP 1542SP-1 IRC,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6GK7542-6UX00-0XE0,通信模块(ET 200SP),Communication processor CP 1542SP-1,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6GK7543-6WX00-0XE0,通信模块(ET 200SP),Communication processor CP 1543SP-1,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6ES7545-5DA00-0AB0,通信模块(ET 200SP),"ET 200SP, cm DP for ET 200SP CPU",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6ES7137-6CA00-0BU0,通信模块(ET 200SP),"ET 200SP, CM 1x DALI",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6ES7137-6AA01-0BA0,通信模块(ET 200SP),"ET 200SP, CM PTP, PU 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6ES7137-6EA00-0BA0,通信模块(ET 200SP),ET 200SP CM CAN,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6ES7137-6BD00-0BA0,通信模块(ET 200SP),"ET 200SP, CM 4 X IO-Link ST",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6AG1137-6BD00-2BA0,通信模块(ET 200SP),SIPLUS ET 200SP CM 4XIO-LINK,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6AG1137-6EA00-2BA0,通信模块(ET 200SP),SIPLUS ET 200SP CM CAN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6AG2137-6BD00-1BA0,通信模块(ET 200SP),SIPLUS ET 200SP CM 4XIO-LINK ST T1 RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6AG2137-6EA00-2BA0,通信模块(ET 200SP),SIPLUS ET 200SP CM CAN RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6AG1137-6AA01-7BA0,通信模块(ET 200SP),SIPLUS ET 200SP CM PTP,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6AG1543-6WX00-7XE0,通信模块(ET 200SP),SIPLUS ET 200SP CP 1543SP-1 ISEC,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6AG1545-5DA00-2AB0,通信模块(ET 200SP),SIPLUS ET 200SP CM DP,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6AG2137-6AA01-4BA0,通信模块(ET 200SP),SIPLUS ET 200SP CM PTP RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6AG2542-6VX00-4XE0,通信模块(ET 200SP),SIPLUS ET 200SP CP 1542SP-1 IRC TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6AG2543-6WX00-4XE0,通信模块(ET 200SP),SIPLUS ET 200SP CP 1543SP-1 ISEC TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_cm,6AG1137-6CA00-7BU0,通信模块(ET 200SP),SIPLUS ET 200SP CM DALI,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p11 I/O modules/Communication modules
+西门子,西门子(中国)有限公司,plc_acc,6ES7133-6CV15-1AM0,附件(ET 200SP),"ET 200SP, 5 BU-Cover, 15mm",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/Cover modules
+西门子,西门子(中国)有限公司,plc_acc,6ES7133-6CV20-1AM0,附件(ET 200SP),"ET 200SP, 5 BU-Cover, 20mm",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/Cover modules
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6TP00-0TN0,附件(ET 200SP),"PotDis-TB-n.c.-G, PU 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/PotDis
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6TP00-0TP0,附件(ET 200SP),"PotDis-TB-BR-W, PU 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/PotDis
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6TP00-0TP1,附件(ET 200SP),"PotDis-TB-P1-R, PU 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/PotDis
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6TP00-0TP2,附件(ET 200SP),"PotDis-TB-P2-B, PU 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p11 I/O modules/PotDis
+西门子,西门子(中国)有限公司,psu,6EP7133-6AB00-0BN0,负载电源模块(ET 200SP),SIMATIC ET 200SP PS/1AC/24VDC/5A,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 Power supplies/
+西门子,西门子(中国)有限公司,psu,6EP7133-6AE00-0BN0,负载电源模块(ET 200SP),SIMATIC ET 200SP PS/1AC/24VDC/10A,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 Power supplies/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AS00-0AA0,附件(ET 200SP),"ET 200SP, Busadapter BA-Send BA1XFC",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 Station expansion/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP00-0BA0,附件(ET 200SP),"BaseUnit Type A0, BU15-P16+A0+2B",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP00-0DA0,附件(ET 200SP),"BaseUnit Type A0, BU15-P16+A0+2D",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP20-0BA0,附件(ET 200SP),"BaseUnit Type A0, BU15-P16+A10+2B",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP20-0DA0,附件(ET 200SP),"BaseUnit Type A0, BU15-P16+A10+2D",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP00-0BA1,附件(ET 200SP),"BaseUnit Type A1, BU15-P16+A0+2B/T",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP00-0DA1,附件(ET 200SP),"BaseUnit Type A1, BU15-P16+A0+2D/T",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP40-0BA1,附件(ET 200SP),"BaseUnit Type A1, BU15-P16+A0+12B/T",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP40-0DA1,附件(ET 200SP),"BaseUnit Type A1, BU15-P16+A0+12D/T",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP20-0BB0,附件(ET 200SP),"BaseUnit Type B0, BU20-P12+A4+0B",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP20-0BB1,附件(ET 200SP),"BaseUnit Type B1, BU20-P12+A0+4B, PU 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP20-0DC0,附件(ET 200SP),"BaseUnit Type C0, BU20-P6+A2+4D",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP20-0BC1,附件(ET 200SP),"BaseUnit Type C1, BU20-P6+A2+4B",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP00-0BD0,附件(ET 200SP),"BaseUnit Type D0, BU20-P12+A0+0B",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BP20-0BF0,附件(ET 200SP),"BaseUnit Type F0, BU20-P8+A4+0B",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6BN00-0NE0,附件(ET 200SP),"ET 200SP, BaseUnit BU-Send",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6UP00-0BP1,附件(ET 200SP),"PotDis-BU type P1,dark-colored, PU 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6UP00-0BP2,附件(ET 200SP),"PotDis-BU type P2,dark-colored, PU 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6UP00-0DP1,附件(ET 200SP),"PotDis-BU type P1,light-colored, PU 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6UP00-0DP2,附件(ET 200SP),"PotDis-BU type P2,light-colored, PU 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p12 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP20-2BF0,附件(ET 200SP),SIPLUS ET 200SP BU20-P8+A4+0B,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p12 BaseUnit/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP20-7DC0,附件(ET 200SP),SIPLUS ET 200SP BU20-P6+A2+4D,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p12 BaseUnit/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP00-7BA0,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A0+2B,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p12 BaseUnit/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP00-7BA1,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A0+2B/T,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p12 BaseUnit/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP00-7BD0,附件(ET 200SP),SIPLUS ET 200SP BU20-P12+A0+0B,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p12 BaseUnit/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP00-7DA0,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A0+2D,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p12 BaseUnit/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP00-7DA1,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A0+2D/T,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p12 BaseUnit/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP20-7BA0,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A10+2B,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p12 BaseUnit/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP20-7BB0,附件(ET 200SP),SIPLUS ET 200SP BU20-P12+A4+0B,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p12 BaseUnit/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP20-7BB1,附件(ET 200SP),SIPLUS ET 200SP BU20-P12+A0+4B TYP B1,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p12 BaseUnit/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP20-7DA0,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A10+2D,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p13 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP40-7BA1,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A0+12B/T,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p13 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6BP40-7DA1,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A0+12D/T,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p13 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6AG2193-6BP00-4BA0,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A0+2B TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p13 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6AG2193-6BP00-4BD0,附件(ET 200SP),SIPLUS ET 200SP BU20-P12+A0+0B TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p13 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6AG2193-6BP00-4DA0,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A0+2D TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p13 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6AG2193-6BP00-4DA1,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A0+2D/T TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p13 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6AG2193-6BP20-4BA0,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A10+2B TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p13 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6AG2193-6BP20-4BB1,附件(ET 200SP),SIPLUS ET 200SP BU20-P12+A0+4B TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p13 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6AG2193-6BP20-4BF0,附件(ET 200SP),SIPLUS ET 200SP BU20-P8+A4+0B TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p13 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6AG2193-6BP20-4DA0,附件(ET 200SP),SIPLUS ET 200SP BU15-P16+A10+2D TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p13 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6AG2193-6BP20-4DC0,附件(ET 200SP),SIPLUS ET 200SP BU20-P6+A2+4D TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p13 BaseUnit/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6MT15-2DA0,附件(ET 200SP),"BaseCarrier, Type A0,new pot.gr., PU 10",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 BaseCarrier/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6MT15-2BA0,附件(ET 200SP),"BaseCarrier, Type A0, bridged, PU 10",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 BaseCarrier/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6MT15-0SV0,附件(ET 200SP),"BaseCarrier for Servermodul, PU 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 BaseCarrier/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CM00-0AA0,附件(ET 200SP),"ET 200SP IO-Adapter, PU 1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 BaseCarrier/Accessories
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6PA20-0AA0,附件(ET 200SP),"ET200SP, Servermodul for BC, PU1",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 BaseCarrier/Accessories
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6MS15-5AA0,附件(ET 200SP),"ET200SP, IO-socket type A",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 BaseCarrier/Accessories
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6MG00-2AA0,附件(ET 200SP),"SIMATIC, BaseCarrier system rail 60mm",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 BaseCarrier/Accessories
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6MH00-2AA0,附件(ET 200SP),"SIMATIC, BaseCarrier system rail 120mm",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 BaseCarrier/Accessories
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6MK00-2AA0,附件(ET 200SP),"Mounting rail 7.5mm x 35 mm x 19"" for BaseCarrier (HW)",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 BaseCarrier/Accessories
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6FS00-3AA0,附件(ET 200SP),"ET200SP, Fitting Screw for DIN-Rail",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 BaseCarrier/Accessories
+西门子,西门子(中国)有限公司,plc_acc,6ES7954-8LC04-0AA0,附件(ET 200SP),"SIMATIC S7 memory card, 4 MB",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Memory card
+西门子,西门子(中国)有限公司,plc_acc,6ES7954-8LE04-0AA0,附件(ET 200SP),"SIMATIC S7 Memory Card, 12 MB",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Memory card
+西门子,西门子(中国)有限公司,plc_acc,6ES7954-8LF04-0AA0,附件(ET 200SP),"SIMATIC S7 Memory Card, 24 MB",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Memory card
+西门子,西门子(中国)有限公司,plc_acc,6ES7954-8LL04-0AA0,附件(ET 200SP),"SIMATIC S7 Memory Card, 256 MB",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Memory card
+西门子,西门子(中国)有限公司,plc_acc,6ES7954-8LP04-0AA0,附件(ET 200SP),"SIMATIC S7 Memory Card, 2 GB",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Memory card
+西门子,西门子(中国)有限公司,plc_acc,6ES7954-8LT04-0AA0,附件(ET 200SP),"SIMATIC S7 Memory Card, 32 GB",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Memory card
+西门子,西门子(中国)有限公司,plc_acc,6ES7954-8LP80-0AA0,附件(ET 200SP),Memory Card S7-1500T MC KinPlus 2 GB,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Memory card
+西门子,西门子(中国)有限公司,plc_acc,6ES7954-8LT80-0AA0,附件(ET 200SP),Memory Card S7-1500T MC KinPlus 32 GB,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Memory card
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6MR00-0AA0,附件(ET 200SP),"SIMATIC system rail, length 482,6mm",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/SIMATIC system rail
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6MR00-0BA0,附件(ET 200SP),"SIMATIC system rail, length 530mm",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/SIMATIC system rail
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6MR00-0CA0,附件(ET 200SP),"SIMATIC system rail, length 830mm",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/SIMATIC system rail
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6MR00-0DA0,附件(ET 200SP),"SIMATIC system rail, length 2000mm",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/SIMATIC system rail
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP00-2MA0,附件(ET 200SP),10 color-coded labels CC00,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Color-coding plates
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP01-2MA0,附件(ET 200SP),10 color-coded labels CC01,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Color-coding plates
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP02-2MA0,附件(ET 200SP),10 color-coded labels CC02,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Color-coding plates
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP03-2MA0,附件(ET 200SP),10 color-coded labels CC03,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Color-coding plates
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP04-2MA0,附件(ET 200SP),10 color-coded labels CC04,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Color-coding plates
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP05-2MA0,附件(ET 200SP),10 color-coded labels CC05,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Color-coding plates
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP10-2MT0,附件(ET 200SP),10 color-coded labels CC10,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p13 Accessories/Color-coding plates
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP11-2MT0,附件(ET 200SP),10 color-coded labels CC11,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP12-2MT0,附件(ET 200SP),10 color-coded labels CC12,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP13-2MT0,附件(ET 200SP),10 color-coded labels CC13,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP41-2MB0,附件(ET 200SP),10 color-coded labels CC41,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP42-2MB0,附件(ET 200SP),10 color-coded labels CC42,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP51-2MC0,附件(ET 200SP),10 color-coded labels CC51,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP52-2MC0,附件(ET 200SP),10 color-coded labels CC52,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP62-2MA0,附件(ET 200SP),10 color-coded labels CC62,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP63-2MA0,附件(ET 200SP),10 color-coded labels CC63,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP71-2AA0,附件(ET 200SP),10 color-coded labels CC71,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP72-2AA0,附件(ET 200SP),10 color-coded labels CC72,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP73-2AA0,附件(ET 200SP),10 color-coded labels CC73,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP74-2AA0,附件(ET 200SP),10 color-coded labels CC74,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP81-2AB0,附件(ET 200SP),10 color-coded labels CC81,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP82-2AB0,附件(ET 200SP),10 color-coded labels CC82,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP83-2AB0,附件(ET 200SP),10 color-coded labels CC83,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP84-2AC0,附件(ET 200SP),10 color-coded labels CC84,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP85-2AC0,附件(ET 200SP),10 color-coded labels CC85,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6CP86-2AC0,附件(ET 200SP),10 color-coded labels CC86,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6LR10-0AA0,附件(ET 200SP),"500 labeling Stripes, Light grey",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/Labeling strips
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6LR10-0AG0,附件(ET 200SP),"500 labeling Stripes, Light yellow",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/Labeling strips
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6LA10-0AG0,附件(ET 200SP),"1000 labeling Stripes A4, yellow",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/Labeling strips
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6LA10-0AA0,附件(ET 200SP),"1000 labeling Stripes A4, Light grey",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/Labeling strips
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AR00-0AA0,附件(ET 200SP),"ET 200SP, Busadapter BA 2xRJ45",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AF00-0AA0,附件(ET 200SP),"ET 200SP, Busadapter BA 2XFC",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AP00-0AA0,附件(ET 200SP),"ET 200SP, Busadapter BA 2xSCRJ",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AP20-0AA0,附件(ET 200SP),"ET 200SP, Busadapter BA SCRJ/RJ45",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AP40-0AA0,附件(ET 200SP),"ET 200SP, Bus adapter BA SCRJ/FC",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AM00-0AA0,附件(ET 200SP),SIMATIC Busadapter BA 2xM12,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AG00-0AA0,附件(ET 200SP),SIMATIC Busadapter BA 2XLC,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AG20-0AA0,附件(ET 200SP),SIMATIC Busadapter BA LC/RJ45,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AG40-0AA0,附件(ET 200SP),SIMATIC Bus adapter BA LC/FC,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AG50-0AA0,附件(ET 200SP),SIMATIC Busadapter BA 2xLC-LD,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AG60-0AA0,附件(ET 200SP),SIMATIC Busadapter BA LC-LD/RJ45,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6AG70-0AA0,附件(ET 200SP),SIMATIC Busadapter BA LC-LD/M12,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6AG00-2AA0,附件(ET 200SP),SIPLUS ET 200SP BA 2XLC,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6AG20-2AA0,附件(ET 200SP),SIPLUS ET 200SP BA LC/RJ45,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6AP00-2AA0,附件(ET 200SP),SIPLUS ET 200SP BA 2XSCRJ PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6AF00-7AA0,附件(ET 200SP),SIPLUS ET 200SP BA 2XFC PN,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6AM00-7AA0,附件(ET 200SP),SIPLUS ET 200SP BA 2xM12,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6AR00-7AA0,附件(ET 200SP),SIPLUS ET 200SP BA 2xRJ45,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6AG2193-6AF00-4AA0,附件(ET 200SP),SIPLUS ET 200SP BA 2XFC TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6AG2193-6AM00-4AA0,附件(ET 200SP),SIPLUS ET 200SP BA 2xM12 RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6AG2193-6AR00-4AA0,附件(ET 200SP),SIPLUS ET 200SP BA 2XRJ45 TX RAIL,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6AG50-2AA0,附件(ET 200SP),SIPLUS ET 200SP BA 2xLC-LD,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p14 Accessories/BusAdapter
+西门子,西门子(中国)有限公司,plc_acc,6GK1900-0ML00-0AA0,附件(ET 200SP),TERMINATION KIT SC RJ POF PLUG,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/Tools
+西门子,西门子(中国)有限公司,plc_acc,6GK1900-0NL00-0AA0,附件(ET 200SP),TERMINATION KIT SC RJ PCF PLUG,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p14 Accessories/Tools
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6LF30-0AW0,附件(ET 200SP),160 Equipment Identifier Plates,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p15 SIPLUS RIC memory cards/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6SC20-1AM0,附件(ET 200SP),5 shielding Connections,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p15 SIPLUS RIC memory cards/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6PA00-0AA0,附件(ET 200SP),"ET200SP, Servermodule",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p15 SIPLUS RIC memory cards/
+西门子,西门子(中国)有限公司,plc_acc,6ES7972-0BB70-0XA0,附件(ET 200SP),"PROFIBUS connector, FC with PG socket (9",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p15 SIPLUS RIC memory cards/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6EH00-1AA0,附件(ET 200SP),"ET 200SP, 5 E-coding Elements Type H",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p15 SIPLUS RIC memory cards/
+西门子,西门子(中国)有限公司,plc_acc,6ES7193-6EF00-1AA0,附件(ET 200SP),"ET 200SP, 5 E-coding Elements Type F",ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p15 SIPLUS RIC memory cards/
+西门子,西门子(中国)有限公司,plc_acc,6AG1193-6PA00-7AA0,附件(ET 200SP),SIPLUS ET 200SP Servermodul,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p15 SIPLUS RIC memory cards/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6AG1972-0BB70-7XA0,附件(ET 200SP),SIPLUS DP PB-Stecker PG-Buchse 90Grad,ET 200SP,,,,,,,,1,SIEMENS-ET200SP-TST,p15 SIPLUS RIC memory cards/SIPLUS
+西门子,西门子(中国)有限公司,plc_tm,7MH4138-6BA00-0AY0,称重模块(ET 200SP),SIWAREX WP351 Legal for trade set,ET 200SP,,,,,,,,,SIEMENS-ET200SP-TST,p15 SIPLUS RIC memory cards/Legal-for-trade verification kit
+西门子,西门子(中国)有限公司,hmi,6AV2124-1DC01-0AX0,触摸屏(HMI Comfort),SIMATIC HMI KP400 Comfort,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-2DC01-0AX0,触摸屏(HMI Comfort),SIMATIC HMI KTP400 Comfort,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-1GC01-0AX0,触摸屏(HMI Comfort),SIMATIC HMI KP700 Comfort,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-0GC01-0AX0,触摸屏(HMI Comfort),SIMATIC HMI TP700 Comfort,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-1JC01-0AX0,触摸屏(HMI Comfort),SIMATIC HMI KP900 Comfort,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-0JC01-0AX0,触摸屏(HMI Comfort),SIMATIC HMI TP900 Comfort,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-1MC01-0AX0,触摸屏(HMI Comfort),SIMATIC HMI KP1200 Comfort,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-0MC01-0AX0,触摸屏(HMI Comfort),SIMATIC HMI TP1200 Comfort,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-1QC02-0AX2,触摸屏(HMI Comfort),SIMATIC HMI KP1500 Comfort,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-0QC02-0AX2,触摸屏(HMI Comfort),SIMATIC HMI TP1500 Comfort,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-0UC02-0AX1,触摸屏(HMI Comfort),SIMATIC HMI TP1900 Comfort,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-0XC02-0AX1,触摸屏(HMI Comfort),SIMATIC HMI TP2200 Comfort,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-0GC13-0AX0,触摸屏(HMI Comfort),SIMATIC HMI TP700 Comfort Outdoor,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Outdoor Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-0QC13-0AX0,触摸屏(HMI Comfort),SIMATIC HMI TP1500 Comfort Outdoor,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p5 SIMATIC HMI Comfort Panels/SIMATIC HMI Comfort Outdoor Panels
+西门子,西门子(中国)有限公司,hmi,6AV2124-0MC24-0AX0,触摸屏(HMI Comfort),SIMATIC HMI TP1200 Comfort PRO,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0MC24-0AB0,触摸屏(HMI Comfort),SIMATIC HMI TP1200 Comfort PRO neutral,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0QC24-0AX0,触摸屏(HMI Comfort),SIMATIC HMI TP1500 Comfort PRO,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0QC24-0AB0,触摸屏(HMI Comfort),SIMATIC HMI TP1500 Comfort PRO neutral,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0UC24-0AX1,触摸屏(HMI Comfort),SIMATIC HMI TP1900 Comfort PRO,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0UC24-0AB1,触摸屏(HMI Comfort),SIMATIC HMI TP1900 Comfort PRO neutral,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0XC24-0AX1,触摸屏(HMI Comfort),SIMATIC HMI TP2200 Comfort PRO,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0XC24-0AB1,触摸屏(HMI Comfort),SIMATIC HMI TP2200 Comfort PRO neutral,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0MC24-0BX0,触摸屏(HMI Comfort),SIMATIC HMI TP1200 Comfort PRO,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0MC24-0BB0,触摸屏(HMI Comfort),SIMATIC HMI TP1200 Comfort PRO neutral,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0QC24-0BX0,触摸屏(HMI Comfort),SIMATIC HMI TP1500 Comfort PRO,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0QC24-0BB0,触摸屏(HMI Comfort),SIMATIC HMI TP1500 Comfort PRO neutral,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0UC24-0BX1,触摸屏(HMI Comfort),SIMATIC HMI TP1900 Comfort PRO,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0UC24-0BB1,触摸屏(HMI Comfort),SIMATIC HMI TP1900 Comfort PRO neutral,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0XC24-0BX1,触摸屏(HMI Comfort),SIMATIC HMI TP2200 Comfort PRO,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0XC24-0BB1,触摸屏(HMI Comfort),SIMATIC HMI TP2200 Comfort PRO neutral,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0MC24-1AX0,触摸屏(HMI Comfort),SIMATIC HMI TP1200 Comfort PRO,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0MC24-1AB0,触摸屏(HMI Comfort),SIMATIC HMI TP1200 Comfort PRO neutral,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0QC24-1AX0,触摸屏(HMI Comfort),SIMATIC HMI TP1500 Comfort PRO,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0QC24-1AB0,触摸屏(HMI Comfort),SIMATIC HMI TP1500 Comfort PRO neutral,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0UC24-1AX1,触摸屏(HMI Comfort),SIMATIC HMI TP1900 Comfort PRO,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0UC24-1AB1,触摸屏(HMI Comfort),SIMATIC HMI TP1900 Comfort PRO neutral,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0XC24-1AX1,触摸屏(HMI Comfort),SIMATIC HMI TP2200 Comfort PRO,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2124-0XC24-1AB1,触摸屏(HMI Comfort),SIMATIC HMI TP2200 Comfort PRO neutral,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AG1124-0GC01-4AX0,触摸屏(HMI Comfort),SIPLUS HMI TP700 COMFORT,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/SIPLUS"
+西门子,西门子(中国)有限公司,hmi,6AG1124-0GC13-2AX0,触摸屏(HMI Comfort),SIPLUS HMI TP700 COMFORT OUTDOOR,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/SIPLUS"
+西门子,西门子(中国)有限公司,hmi,6AG2124-0GC13-1AX0,触摸屏(HMI Comfort),SIPLUS HMI TP700 OUTDOOR T1 RAIL,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/SIPLUS"
+西门子,西门子(中国)有限公司,hmi,6AG1124-0JC01-4AX0,触摸屏(HMI Comfort),SIPLUS HMI TP900 COMFORT,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/SIPLUS"
+西门子,西门子(中国)有限公司,hmi,6AG1124-0MC01-4AX0,触摸屏(HMI Comfort),SIPLUS HMI TP1200 COMFORT,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/SIPLUS"
+西门子,西门子(中国)有限公司,hmi,6AG1124-0QC02-4AX1,触摸屏(HMI Comfort),SIPLUS HMI TP1500 Comfort,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,"p5 (extendable, flange at bottom)/SIPLUS"
+西门子,西门子(中国)有限公司,hmi,6AG1124-0QC13-2AX0,触摸屏(HMI Comfort),SIPLUS HMI TP1500 Comfort Outdoor,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/
+西门子,西门子(中国)有限公司,hmi,6AG2124-0QC13-1AX0,触摸屏(HMI Comfort),SIPLUS HMI TP1500 OUTDOOR T1 RAIL,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/
+西门子,西门子(中国)有限公司,hmi,6AG1124-0UC02-4AX1,触摸屏(HMI Comfort),SIPLUS HMI TP1900 Comfort,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/
+西门子,西门子(中国)有限公司,hmi,6AG1124-0XC02-4AX1,触摸屏(HMI Comfort),SIPLUS HMI TP2200 Comfort,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/
+西门子,西门子(中国)有限公司,hmi,6AG1124-1GC01-4AX0,触摸屏(HMI Comfort),SIPLUS HMI KP700 COMFORT,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/
+西门子,西门子(中国)有限公司,hmi,6AG1124-1JC01-4AX0,触摸屏(HMI Comfort),SIPLUS HMI KP900 COMFORT,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/
+西门子,西门子(中国)有限公司,hmi,6AG1124-1MC01-4AX0,触摸屏(HMI Comfort),SIPLUS HMI KP1200 COMFORT,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/
+西门子,西门子(中国)有限公司,hmi,6AG1124-1QC02-4AX1,触摸屏(HMI Comfort),SIPLUS HMI KP1500 Comfort,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/
+西门子,西门子(中国)有限公司,hmi,6AG1124-2DC01-4AX0,触摸屏(HMI Comfort),SIPLUS HMI KTP400 COMFORT,HMI Comfort,,,,,,,,1,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/
+西门子,西门子(中国)有限公司,hmi,6AV2144-8GC10-0AA0,触摸屏(HMI Comfort),SIMATIC HMI TP700 COMFORT INOX,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/SIMATIC HMI INOX Panels
+西门子,西门子(中国)有限公司,hmi,6AV2144-8GC20-0AA0,触摸屏(HMI Comfort),SIMATIC HMI TP700 Comfort INOX PCT,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/SIMATIC HMI INOX Panels
+西门子,西门子(中国)有限公司,hmi,6AV2144-8JC10-0AA0,触摸屏(HMI Comfort),SIMATIC HMI TP900 Comfort INOX,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/SIMATIC HMI INOX Panels
+西门子,西门子(中国)有限公司,hmi,6AV2144-8JC20-0AA0,触摸屏(HMI Comfort),SIMATIC HMI TP900 COMFORT INOX PCT,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/SIMATIC HMI INOX Panels
+西门子,西门子(中国)有限公司,hmi,6AV2144-8MC10-0AA0,触摸屏(HMI Comfort),SIMATIC HMI TP1200 COMFORT INOX,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/SIMATIC HMI INOX Panels
+西门子,西门子(中国)有限公司,hmi,6AV2144-8MC20-0AA0,触摸屏(HMI Comfort),SIMATIC HMI TP1200 COMFORT INOX PCT,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/SIMATIC HMI INOX Panels
+西门子,西门子(中国)有限公司,hmi,6AV2144-8QC10-0AA2,触摸屏(HMI Comfort),SIMATIC HMI TP1500 Comfort INOX,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/SIMATIC HMI INOX Panels
+西门子,西门子(中国)有限公司,hmi,6AV2144-8UC10-0AA1,触摸屏(HMI Comfort),SIMATIC HMI TP1900 Comfort INOX,HMI Comfort,,,,,,,,,SIEMENS-HMI-COMFORT-TST,p6 SIMATIC HMI Comfort Panels/SIMATIC HMI INOX Panels
+西门子,西门子(中国)有限公司,hmi,6AV2123-3DB32-0AW0,触摸屏(HMI Unified Basic),SIMATIC HMI MTP400 Unified Basic,HMI Unified Basic,,,,,,,,,SIEMENS-HMI-UBP-TST,p3 SIMATIC HMI Unified Basic Panels/
+西门子,西门子(中国)有限公司,hmi,6AV2123-3GB32-0AW0,触摸屏(HMI Unified Basic),SIMATIC HMI MTP700 Unified Basic,HMI Unified Basic,,,,,,,,,SIEMENS-HMI-UBP-TST,p3 SIMATIC HMI Unified Basic Panels/
+西门子,西门子(中国)有限公司,hmi,6AV2123-3KB32-0AW0,触摸屏(HMI Unified Basic),SIMATIC HMI MTP1000 Unified Basic,HMI Unified Basic,,,,,,,,,SIEMENS-HMI-UBP-TST,p3 SIMATIC HMI Unified Basic Panels/
+西门子,西门子(中国)有限公司,hmi,6AV2123-3MB32-0AW0,触摸屏(HMI Unified Basic),SIMATIC HMI MTP1200 Unified Basic,HMI Unified Basic,,,,,,,,,SIEMENS-HMI-UBP-TST,p3 SIMATIC HMI Unified Basic Panels/
+西门子,西门子(中国)有限公司,hmi,6AG1123-3DB32-2AW0,触摸屏(HMI Unified Basic),SIPLUS HMI MTP400 Unified Basic,HMI Unified Basic,,,,,,,,1,SIEMENS-HMI-UBP-TST,p3 SIMATIC HMI Unified Basic Panels/SIPLUS
+西门子,西门子(中国)有限公司,hmi,6AG1123-3GB32-2AW0,触摸屏(HMI Unified Basic),SIPLUS HMI MTP700 Unified Basic,HMI Unified Basic,,,,,,,,1,SIEMENS-HMI-UBP-TST,p3 SIMATIC HMI Unified Basic Panels/SIPLUS
+西门子,西门子(中国)有限公司,hmi,6AG1123-3KB32-2AW0,触摸屏(HMI Unified Basic),SIPLUS HMI MTP1000 Unified Basic,HMI Unified Basic,,,,,,,,1,SIEMENS-HMI-UBP-TST,p3 SIMATIC HMI Unified Basic Panels/SIPLUS
+西门子,西门子(中国)有限公司,hmi,6AG1123-3MB32-2AW0,触摸屏(HMI Unified Basic),SIPLUS HMI MTP1200 Unified Basic,HMI Unified Basic,,,,,,,,1,SIEMENS-HMI-UBP-TST,p3 SIMATIC HMI Unified Basic Panels/SIPLUS
+西门子,西门子(中国)有限公司,hmi,6AV2128-3GB06-0AX1,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP700 Unified Comfort,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2128-3GB36-0AX1,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP700 Unified Comfort Neutr,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2128-3KB06-0AX1,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1000 Unified Comfort,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2128-3KB36-0AX1,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1000 Unified Comfort Neut,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2128-3MB06-0AX1,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1200 Unified Comfort,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2128-3MB36-0AX1,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1200 Unified Comfort Neut,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2128-3QB06-0AX1,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1500 Unified Comfort,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2128-3QB36-0AX1,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1500 Unified Comfort Neut,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2128-3UB06-0AX1,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1900 Unified Comfort,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2128-3UB36-0AX1,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1900 Unified Comfort Neut,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2128-3XB06-0AX1,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP2200 Unified Comfort,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AV2128-3XB36-0AX1,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP2200 Unified Comfort Neut,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels
+西门子,西门子(中国)有限公司,hmi,6AG1128-3GB06-4AX1,触摸屏(HMI Unified Comfort),SIPLUS HMI MTP700 Unified Comfort,HMI Unified Comfort,,,,,,,,1,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIPLUS
+西门子,西门子(中国)有限公司,hmi,6AG1128-3KB06-4AX1,触摸屏(HMI Unified Comfort),SIPLUS HMI MTP1000 Unified Comfort,HMI Unified Comfort,,,,,,,,1,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIPLUS
+西门子,西门子(中国)有限公司,hmi,6AG1128-3MB06-4AX1,触摸屏(HMI Unified Comfort),SIPLUS HMI MTP1200 Unified Comfort,HMI Unified Comfort,,,,,,,,1,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIPLUS
+西门子,西门子(中国)有限公司,hmi,6AV2128-3GB40-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP700 Hygienic,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels Hygienic
+西门子,西门子(中国)有限公司,hmi,6AV2128-3GB70-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP700 Hygienic Neutral,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels Hygienic
+西门子,西门子(中国)有限公司,hmi,6AV2128-3KB40-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1000 Hygienic,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels Hygienic
+西门子,西门子(中国)有限公司,hmi,6AV2128-3KB70-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1000 Hygienic Neutral,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels Hygienic
+西门子,西门子(中国)有限公司,hmi,6AV2128-3MB40-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1200 Hygienic,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels Hygienic
+西门子,西门子(中国)有限公司,hmi,6AV2128-3MB70-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1200 Hygienic Neutral,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels Hygienic
+西门子,西门子(中国)有限公司,hmi,6AV2128-3QB40-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1500 Hygienic,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels Hygienic
+西门子,西门子(中国)有限公司,hmi,6AV2128-3QB70-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1500 Hygienic Neutral,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels Hygienic
+西门子,西门子(中国)有限公司,hmi,6AV2128-3UB40-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1900 Hygienic,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels Hygienic
+西门子,西门子(中国)有限公司,hmi,6AV2128-3UB70-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1900 Hygienic Neutral,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels Hygienic
+西门子,西门子(中国)有限公司,hmi,6AV2128-3XB40-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP2200 Hygienic,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels Hygienic
+西门子,西门子(中国)有限公司,hmi,6AV2128-3XB70-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP2200 Hygienic Neutral,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p3 SIMATIC HMI Unified Comfort Panels/SIMATIC HMI Unified Comfort Panels Hygienic
+西门子,西门子(中国)有限公司,hmi,6AV2128-3MB27-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1200 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (not extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3MB57-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1200 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (not extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3QB27-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1500 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (not extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3QB57-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1500 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (not extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3UB27-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1900 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (not extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3UB57-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1900 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (not extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3XB27-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP2200 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (not extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3XB57-0AX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP2200 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (not extendable, flange at top)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3MB27-0BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1200 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3MB57-0BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1200 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3QB27-0BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1500 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3QB57-0BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1500 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3UB27-0BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1900 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3UB57-0BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1900 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3XB27-0BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP2200 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p3 (extendable, round tube)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3XB57-0BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP2200 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,p4 SIMATIC HMI Unified Comfort Panels/
+西门子,西门子(中国)有限公司,hmi,6AV2128-3MB27-1BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1200 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p4 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3MB57-1BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1200 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p4 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3QB27-1BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1500 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p4 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3QB57-1BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1500 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p4 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3UB27-1BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1900 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p4 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3UB57-1BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP1900 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p4 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3XB27-1BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP2200 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p4 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,hmi,6AV2128-3XB57-1BX0,触摸屏(HMI Unified Comfort),SIMATIC HMI MTP2200 Unified Comfort PRO,HMI Unified Comfort,,,,,,,,,SIEMENS-HMI-UCP-TST,"p4 (extendable, flange at bottom)/"
+西门子,西门子(中国)有限公司,plc_cpu,6ES7211-1AE40-0XB0,PLC CPU(S7-1200),"CPU 1211C, DC/DC/DC, 6DI/4DO/2AI",S7-1200,6,4,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1211C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7211-1BE40-0XB0,PLC CPU(S7-1200),"CPU 1211C, AC/DC/Relay, 6DI/4DO/2AI",S7-1200,6,4,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1211C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7211-1HE40-0XB0,PLC CPU(S7-1200),"CPU 1211C, DC/DC/Relay, 6DI/4DO/2AI",S7-1200,6,4,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1211C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7212-1AE40-0XB0,PLC CPU(S7-1200),"CPU 1212C ,DC/DC/DC, 8DI/6DO/2AI",S7-1200,8,6,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1212C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7212-1BE40-0XB0,PLC CPU(S7-1200),"CPU 1212C, AC/DC/Relay, 8DI/6DO/2AI",S7-1200,8,6,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1212C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7212-1HE40-0XB0,PLC CPU(S7-1200),"CPU 1212C, DC/DC/Relay, 8DI/6DO/2AI",S7-1200,8,6,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1212C
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7212-1AF40-0XB0,PLC CPU(S7-1200),"CPU 1212FC ,DC/DC/DC, 8DI/6DO/2AI",S7-1200,8,6,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1212C
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7212-1HF40-0XB0,PLC CPU(S7-1200),"CPU 1212FC, DC/DC/Relay, 8DI/6DO/2AI",S7-1200,8,6,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1212C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1212-1AE40-4XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1212C DC/DC/DC,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1212C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1212-1BE40-4XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1212C AC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1212C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1212-1HE40-4XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1212C DC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1212C
+西门子,西门子(中国)有限公司,plc_cpu,6AG2212-1AE40-1XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1212C DC/DC/DC RAIL,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1212C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1212-1AE40-2XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1212C DC/DC/DC,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1212C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1212-1BE40-2XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1212C AC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1212C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1212-1HE40-2XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1212C DC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1212C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7214-1AG40-0XB0,PLC CPU(S7-1200),"CPU 1214C, DC/DC/DC, 14DI/10DO/2AI",S7-1200,14,10,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7214-1BG40-0XB0,PLC CPU(S7-1200),"CPU 1214C, AC/DC/Relay, 14DI/10DO/2AI",S7-1200,14,10,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7214-1HG40-0XB0,PLC CPU(S7-1200),"CPU 1214C, DC/DC/Relay, 14DI/10DO/2AI",S7-1200,14,10,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7214-1AF40-0XB0,PLC CPU(S7-1200),"CPU 1214 FC, DC/DC/DC, 14DI/10DO/2AI",S7-1200,14,10,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7214-1HF40-0XB0,PLC CPU(S7-1200),"CPU 1214 FC, DC/DC/Relay, 14DI/10DO/2AI",S7-1200,14,10,2,,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1214-1AF40-5XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1214FC DC/DC/DC,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1214-1HF40-5XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1214FC DC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1214-1AG40-4XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1214C DC/DC/DC,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1214-1AG40-5XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1214C DC/DC/DC,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1214-1BG40-4XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1214C AC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1214-1BG40-5XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1214C AC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1214-1HG40-4XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1214C DC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1214-1HG40-5XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1214C DC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6AG2214-1AG40-1XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1214C DC/DC/DC RAIL,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1214-1AG40-2XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1214C DC/DC/DC,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1214-1BG40-2XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1214C AC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1214-1HG40-2XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1214C DC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1214C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7215-1AG40-0XB0,PLC CPU(S7-1200),"CPU 1215C, DC/DC/DC, 14DI/10DO/2AI/2AO",S7-1200,14,10,2,2,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7215-1BG40-0XB0,PLC CPU(S7-1200),"CPU 1215C, AC/DC/RLY, 14DI/10DO/2AI/2AO",S7-1200,14,10,2,2,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7215-1HG40-0XB0,PLC CPU(S7-1200),"CPU 1215C, DC/DC/RLY, 14DI/10DO/2AI/2AO",S7-1200,14,10,2,2,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7215-1AF40-0XB0,PLC CPU(S7-1200),"CPU 1215 FC, DC/DC/DC, 14DI/10DO/2AI/2AO",S7-1200,14,10,2,2,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7215-1HF40-0XB0,PLC CPU(S7-1200),"CPU 1215 FC, DC/DC/RLY,14DI/10DO/2AI/2AO",S7-1200,14,10,2,2,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1215-1AF40-5XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1215FC DC/DC/DC,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1215-1AG40-4XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1215C DC/DC/DC,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1215-1AG40-5XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1215C DC/DC/DC,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1215-1BG40-4XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1215C AC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1215-1BG40-5XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1215C AC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1215-1HG40-4XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1215C DC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1215-1HG40-5XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1215C DC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1215-1AG40-2XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1215C DC/DC/DC,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1215-1BG40-2XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1215C AC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1215-1HG40-2XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1215C DC/DC/RLY,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1215C
+西门子,西门子(中国)有限公司,plc_cpu,6ES7217-1AG40-0XB0,PLC CPU(S7-1200),"CPU 1217C, DC/DC/DC, 14DI/10DQ/2AI/2AQ",S7-1200,14,10,2,2,,,,,SIEMENS-S71200-TST,p3 Central processing units/CPU 1217C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1217-1AG40-5XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1217C DC/DC/DC,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p3 Central processing units/CPU 1217C
+西门子,西门子(中国)有限公司,plc_cpu,6AG1217-1AG40-2XB0,PLC CPU(S7-1200),SIPLUS S7-1200 CPU 1217C DC/DC/DC,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p4 Central processing units/
+西门子,西门子(中国)有限公司,plc_sb,6ES7221-3BD30-0XB0,信号板(S7-1200),"Signal Board SB 1221, 4 DI 24VDC 200KHz",S7-1200,4,,,,,,,,SIEMENS-S71200-TST,p4 Signal boards/Digital inputs
+西门子,西门子(中国)有限公司,plc_sb,6ES7221-3AD30-0XB0,信号板(S7-1200),"Signal Board SB 1221, 4 DI 5VDC 200KHz",S7-1200,4,,,,,,,,SIEMENS-S71200-TST,p4 Signal boards/Digital inputs
+西门子,西门子(中国)有限公司,plc_sb,6AG1221-3AD30-5XB0,信号板(S7-1200),SIPLUS S7-1200 SB 1221 4DI 5VDC,S7-1200,4,,,,,,,1,SIEMENS-S71200-TST,p4 Signal boards/Digital inputs
+西门子,西门子(中国)有限公司,plc_sb,6AG1221-3BD30-5XB0,信号板(S7-1200),SIPLUS S7-1200 SB 1221 4DI 24VDC,S7-1200,4,,,,,,,1,SIEMENS-S71200-TST,p4 Signal boards/Digital inputs
+西门子,西门子(中国)有限公司,plc_sb,6ES7222-1BD30-0XB0,信号板(S7-1200),"Signal Board SB1222, 4 DQ 24VDC 200KHz",S7-1200,,4,,,,,,,SIEMENS-S71200-TST,p4 Signal boards/Digital outputs
+西门子,西门子(中国)有限公司,plc_sb,6ES7222-1AD30-0XB0,信号板(S7-1200),"Signal Board SB1222, 4 DQ 5VDC 200KHz",S7-1200,,4,,,,,,,SIEMENS-S71200-TST,p4 Signal boards/Digital outputs
+西门子,西门子(中国)有限公司,plc_sb,6AG1222-1AD30-5XB0,信号板(S7-1200),SIPLUS S7-1200 SB 1222 4DQ 5VDC,S7-1200,,4,,,,,,1,SIEMENS-S71200-TST,p4 Signal boards/Digital outputs
+西门子,西门子(中国)有限公司,plc_sb,6AG1222-1BD30-5XB0,信号板(S7-1200),SIPLUS S7-1200 SB 1222 4DQ 24VDC,S7-1200,,4,,,,,,1,SIEMENS-S71200-TST,p4 Signal boards/Digital outputs
+西门子,西门子(中国)有限公司,plc_sb,6ES7223-0BD30-0XB0,信号板(S7-1200),"Signal Board SB1223, 2 DI/2 DO",S7-1200,2,2,,,,,,,SIEMENS-S71200-TST,p4 Signal boards/Digital inputs/outputs
+西门子,西门子(中国)有限公司,plc_sb,6ES7223-3BD30-0XB0,信号板(S7-1200),"Signal Board SB 1223, 2DI/2DQ 24V 200KHz",S7-1200,2,2,,,,,,,SIEMENS-S71200-TST,p4 Signal boards/Digital inputs/outputs
+西门子,西门子(中国)有限公司,plc_sb,6ES7223-3AD30-0XB0,信号板(S7-1200),"Signal Board SB 1223, 2DI/2DQ 5V 200KHz",S7-1200,2,2,,,,,,,SIEMENS-S71200-TST,p4 Signal boards/Digital inputs/outputs
+西门子,西门子(中国)有限公司,plc_sb,6AG2223-0BD30-1XB0,信号板(S7-1200),SIPLUS S7-1200 SB 1223 2DI/2DQ RAIL,S7-1200,2,2,,,,,,1,SIEMENS-S71200-TST,p4 Signal boards/Digital inputs/outputs
+西门子,西门子(中国)有限公司,plc_sb,6AG1223-0BD30-4XB0,信号板(S7-1200),SIPLUS S7-1200 SB 1223 2DI/2DQ 24VDC,S7-1200,2,2,,,,,,1,SIEMENS-S71200-TST,p4 Signal boards/Digital inputs/outputs
+西门子,西门子(中国)有限公司,plc_sb,6AG1223-0BD30-5XB0,信号板(S7-1200),SIPLUS S7-1200 SB 1223 2DI/2DQ 24VDC,S7-1200,2,2,,,,,,1,SIEMENS-S71200-TST,p4 Signal boards/Digital inputs/outputs
+西门子,西门子(中国)有限公司,plc_sb,6AG1223-3AD30-5XB0,信号板(S7-1200),SIPLUS S7-1200 SB 1223 2DI/2DQ 5VDC,S7-1200,2,2,,,,,,1,SIEMENS-S71200-TST,p4 Signal boards/Digital inputs/outputs
+西门子,西门子(中国)有限公司,plc_sb,6AG1223-3BD30-5XB0,信号板(S7-1200),"SIPLUS S7-1200 SB 1223 2DI/2DQ, 24VDC",S7-1200,2,2,,,,,,1,SIEMENS-S71200-TST,p4 Signal boards/Digital inputs/outputs
+西门子,西门子(中国)有限公司,plc_sb,6ES7231-4HA30-0XB0,信号板(S7-1200),"Signal Board SB 1231, 1 AI",S7-1200,,,1,,,,,,SIEMENS-S71200-TST,p4 Signal boards/Analog inputs
+西门子,西门子(中国)有限公司,plc_sb,6ES7231-5PA30-0XB0,信号板(S7-1200),Signal Board SB 1231 RTD,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p4 Signal boards/Analog inputs
+西门子,西门子(中国)有限公司,plc_sb,6ES7231-5QA30-0XB0,信号板(S7-1200),"Signal Board SB 1231 TC, 1 AI",S7-1200,,,1,,,,,,SIEMENS-S71200-TST,p4 Signal boards/Analog inputs
+西门子,西门子(中国)有限公司,plc_sb,6AG1231-5PA30-5XB0,信号板(S7-1200),SIPLUS S7-1200 SB 1231 1AI RTD,S7-1200,,,1,,,,,1,SIEMENS-S71200-TST,p4 Signal boards/Analog inputs
+西门子,西门子(中国)有限公司,plc_sb,6ES7232-4HA30-0XB0,信号板(S7-1200),"Signal Board SB 1232, 1 AO",S7-1200,,,,1,,,,,SIEMENS-S71200-TST,p4 Signal boards/Analog outputs
+西门子,西门子(中国)有限公司,plc_sb,6AG1232-4HA30-4XB0,信号板(S7-1200),SIPLUS S7-1200 SB 1232 1AQ,S7-1200,,,,1,,,,1,SIEMENS-S71200-TST,p4 Signal boards/Analog outputs
+西门子,西门子(中国)有限公司,plc_sb,6AG1232-4HA30-5XB0,信号板(S7-1200),SIPLUS S7-1200 SB 1232 1AQ,S7-1200,,,,1,,,,1,SIEMENS-S71200-TST,p4 Signal boards/Analog outputs
+西门子,西门子(中国)有限公司,plc_cm,6ES7241-1CH30-1XB0,通信模块(S7-1200),"Communication Board CB 1241, RS485",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p4 Communication boards/Point-to-point
+西门子,西门子(中国)有限公司,plc_cm,6AG2241-1CH30-1XB0,通信模块(S7-1200),SIPLUS S7-1200 CB 1241 RS485 T1 RAIL,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p4 Communication boards/Point-to-point
+西门子,西门子(中国)有限公司,plc_cm,6AG1241-1CH30-5XB1,通信模块(S7-1200),SIPLUS S7-1200 CB 1241 RS485,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p4 Communication boards/Point-to-point
+西门子,西门子(中国)有限公司,plc_bb,6ES7297-0AX30-0XA0,电池板(S7-1200),Battery Board BB 1297 f. CPU 12xx,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p5 Battery boards/
+西门子,西门子(中国)有限公司,plc_di,6ES7221-1BF32-0XB0,数字量输入模块(S7-1200),"Digital Input SM 1221, 8DI, 24V DC",S7-1200,8,,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital input SM 1221
+西门子,西门子(中国)有限公司,plc_di,6ES7221-1BH32-0XB0,数字量输入模块(S7-1200),"Digital Input SM 1221, 16DI, 24V DC",S7-1200,16,,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital input SM 1221
+西门子,西门子(中国)有限公司,plc_di,6AG1221-1BF32-4XB0,数字量输入模块(S7-1200),SIPLUS S7-1200 SM 1221 8DI,S7-1200,8,,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital input SM 1221
+西门子,西门子(中国)有限公司,plc_di,6AG1221-1BH32-4XB0,数字量输入模块(S7-1200),SIPLUS S7-1200 SM 1221 16DI,S7-1200,16,,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital input SM 1221
+西门子,西门子(中国)有限公司,plc_di,6AG2221-1BF32-1XB0,数字量输入模块(S7-1200),SIPLUS S7-1200 SM 1221 8DI RAIL,S7-1200,8,,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital input SM 1221
+西门子,西门子(中国)有限公司,plc_di,6AG1221-1BF32-2XB0,数字量输入模块(S7-1200),SIPLUS S7-1200 SM 1221 8DI,S7-1200,8,,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital input SM 1221
+西门子,西门子(中国)有限公司,plc_di,6AG1221-1BH32-2XB0,数字量输入模块(S7-1200),SIPLUS S7-1200 SM 1221 16DI,S7-1200,16,,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital input SM 1221
+西门子,西门子(中国)有限公司,plc_dq,6ES7222-1HF32-0XB0,数字量输出模块(S7-1200),"Digital Output SM 1222, 8 DO, Relay",S7-1200,,8,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6ES7222-1XF32-0XB0,数字量输出模块(S7-1200),"Digital Output SM 1222, 8 DO, Changeover",S7-1200,,8,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6ES7222-1HH32-0XB0,数字量输出模块(S7-1200),"Digital Output SM1222, 16 DO, Relay",S7-1200,,16,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6ES7222-1BF32-0XB0,数字量输出模块(S7-1200),"Digital Output SM1222, 8 DO, 24V DC",S7-1200,,8,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6ES7222-1BH32-0XB0,数字量输出模块(S7-1200),"Digital Output SM1222, 16 DO, 24V DC",S7-1200,,16,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6ES7222-1BH32-1XB0,数字量输出模块(S7-1200),"Digital Output SM1222, 16DO, 24V DC sink",S7-1200,,16,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6AG1222-1BF32-4XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1222 8DQ,S7-1200,,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6AG1222-1BH32-4XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1222 16DQ,S7-1200,,16,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6AG1222-1HF32-4XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1222 8DQ RLY,S7-1200,,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6AG1222-1HH32-4XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1222 16DQ RLY,S7-1200,,16,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6AG1222-1XF32-4XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1222 8DQ RLY,S7-1200,,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6AG2222-1HF32-1XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1222 8DQ RLY RAIL,S7-1200,,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6AG1222-1BF32-2XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1222 8DQ,S7-1200,,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6AG1222-1BH32-2XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1222 16DQ,S7-1200,,16,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6AG1222-1HF32-2XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1222 8DQ RLY,S7-1200,,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6AG1222-1HH32-2XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1222 16DQ RLY,S7-1200,,16,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6AG1222-1XF32-2XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1222 8DQ RLY,S7-1200,,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dq,6AG2222-1BF32-1XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1222 8DQ RAIL,S7-1200,,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital output SM 1222
+西门子,西门子(中国)有限公司,plc_dio,6ES7223-1BH32-0XB0,数字量输入输出模块(S7-1200),"Digital I/O SM 1223, 8 DI / 8 DO",S7-1200,8,8,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6ES7223-1BL32-0XB0,数字量输入输出模块(S7-1200),"Digital I/O SM 1223, 16DI/16DO",S7-1200,16,16,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6ES7223-1PH32-0XB0,数字量输入输出模块(S7-1200),"Digital I/O SM 1223, 8DI/8DO",S7-1200,8,8,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6ES7223-1PL32-0XB0,数字量输入输出模块(S7-1200),"Digital I/O SM 1223, 16DI/16DO",S7-1200,16,16,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6ES7223-1QH32-0XB0,数字量输入输出模块(S7-1200),"Digital I/O SM 1223, 8DI AC/ 8DO Rly",S7-1200,8,8,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6ES7223-1BL32-1XB0,数字量输入输出模块(S7-1200),"Digital I/O SM 1223, 16DI/16DO sink",S7-1200,16,16,,,,,,,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6AG2223-1BH32-1XB0,数字量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1223 8DI/8DQ RAIL,S7-1200,8,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6AG1223-1BH32-4XB0,数字量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1223 8DI/8DQ,S7-1200,8,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6AG1223-1BL32-4XB0,数字量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1223 16DI/16DQ,S7-1200,16,16,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6AG1223-1PH32-4XB0,数字量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1223 8DI/8DQ RLY,S7-1200,8,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6AG1223-1PL32-4XB0,数字量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1223 16DI/16DQ RLY,S7-1200,16,16,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6AG1223-1QH32-4XB0,数字量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1223 8DI AC/8DQ RLY,S7-1200,8,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6AG2223-1PL32-1XB0,数字量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1223 16DI/16DQ RAIL,S7-1200,16,16,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6AG1223-1BH32-2XB0,数字量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1223 8DI/8DQ,S7-1200,8,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6AG1223-1BL32-2XB0,数字量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1223 16DI/16DQ,S7-1200,16,16,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6AG1223-1PH32-2XB0,数字量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1223 8DI/8DQ RLY,S7-1200,8,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6AG1223-1PL32-2XB0,数字量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1223 16DI/16DQ RLY,S7-1200,16,16,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_dio,6AG1223-1QH32-2XB0,数字量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1223 8DI AC/8DQ RLY,S7-1200,8,8,,,,,,1,SIEMENS-S71200-TST,p5 Digital modules/Digital I/O SM 1223
+西门子,西门子(中国)有限公司,plc_di,6ES7226-6BA32-0XB0,数字量输入模块(S7-1200),"Digital Input SM 1226, F-DI 16x 24VDC",S7-1200,16,,,,,,,,SIEMENS-S71200-TST,p6 Digital modules/Fail-safe digital modules SM 1226
+西门子,西门子(中国)有限公司,plc_dq,6ES7226-6DA32-0XB0,数字量输出模块(S7-1200),"Digital Output SM 1226, F-DQ 4x 24VDC",S7-1200,,4,,,,,,,SIEMENS-S71200-TST,p6 Digital modules/Fail-safe digital modules SM 1226
+西门子,西门子(中国)有限公司,plc_dq,6ES7226-6RA32-0XB0,数字量输出模块(S7-1200),"Digital Output SM 1226, F-DQ 2x Relay",S7-1200,,2,,,,,,,SIEMENS-S71200-TST,p6 Digital modules/Fail-safe digital modules SM 1226
+西门子,西门子(中国)有限公司,plc_dq,6AG1226-6DA32-5XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1226 F-DQ 4x24VDC,S7-1200,,4,,,,,,1,SIEMENS-S71200-TST,p6 Digital modules/Fail-safe digital modules SM 1226
+西门子,西门子(中国)有限公司,plc_dq,6AG1226-6RA32-5XB0,数字量输出模块(S7-1200),SIPLUS S7-1200 SM 1226 F-DQ 2xRelay,S7-1200,,2,,,,,,1,SIEMENS-S71200-TST,p6 Digital modules/Fail-safe digital modules SM 1226
+西门子,西门子(中国)有限公司,plc_di,6AG1226-6BA32-5XB0,数字量输入模块(S7-1200),SIPLUS S7-1200 SM 1226 F-DI 16x24VDC,S7-1200,16,,,,,,,1,SIEMENS-S71200-TST,p6 Digital modules/Fail-safe digital modules SM 1226
+西门子,西门子(中国)有限公司,plc_ai,6ES7231-4HD32-0XB0,模拟量输入模块(S7-1200),"Analog Input SM 1231, 4AI",S7-1200,,,4,,,,,,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_ai,6ES7231-4HF32-0XB0,模拟量输入模块(S7-1200),"Analog Input SM 1231, 8AI",S7-1200,,,8,,,,,,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_ai,6ES7231-5ND32-0XB0,模拟量输入模块(S7-1200),"Analog Input SM 1231, 4AI 16bit",S7-1200,,,4,,,,,,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_rtd,6ES7231-5PD32-0XB0,热电阻输入模块(S7-1200),"S7-1200, analog Input SM 1231 RTD, 4 AI",S7-1200,,,4,,,,,,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_rtd,6ES7231-5PF32-0XB0,热电阻输入模块(S7-1200),"S7-1200, analog Input SM 1231 RTD, 8 AI",S7-1200,,,8,,,,,,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_tc,6ES7231-5QD32-0XB0,热电偶输入模块(S7-1200),"S7-1200, analog Input SM 1231 TC, 4 AI",S7-1200,,,4,,,,,,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_tc,6ES7231-5QF32-0XB0,热电偶输入模块(S7-1200),"S7-1200, analog Input SM 1231 TC, 8 AI",S7-1200,,,8,,,,,,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_em,6ES7238-5XA32-0XB0,电能计量模块(S7-1200),SM 1238 Energy Meter 480V AC,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_ai,6AG1231-4HD32-4XB0,模拟量输入模块(S7-1200),SIPLUS S7-1200 SM 1231 4AI 13Bit,S7-1200,,,4,,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_ai,6AG1231-4HF32-4XB0,模拟量输入模块(S7-1200),SIPLUS S7-1200 SM 1231 8AI 13Bit,S7-1200,,,8,,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_ai,6AG1231-5ND32-4XB0,模拟量输入模块(S7-1200),SIPLUS S7-1200 SM 1231 4AI 16Bit,S7-1200,,,4,,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_rtd,6AG1231-5PD32-4XB0,热电阻输入模块(S7-1200),SIPLUS S7-1200 SM 1231 4AI RTD 16Bit,S7-1200,,,4,,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_rtd,6AG1231-5PF32-4XB0,热电阻输入模块(S7-1200),SIPLUS S7-1200 SM 1231 8AI RTD 16Bit,S7-1200,,,8,,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_tc,6AG1231-5QD32-4XB0,热电偶输入模块(S7-1200),SIPLUS S7-1200 SM 1231 4AI TC 16Bit,S7-1200,,,4,,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_tc,6AG1231-5QF32-4XB0,热电偶输入模块(S7-1200),SIPLUS S7-1200 SM 1231 8AI TC 16Bit,S7-1200,,,8,,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_rtd,6AG2231-5PD32-1XB0,热电阻输入模块(S7-1200),SIPLUS S7-1200 SM 1231 RTD RAIL,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_rtd,6AG1231-5PD32-2XB0,热电阻输入模块(S7-1200),SIPLUS S7-1200 SM 1231 4AI RTD 16Bit,S7-1200,,,4,,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_rtd,6AG1231-5PF32-2XB0,热电阻输入模块(S7-1200),SIPLUS S7-1200 SM 1231 8AI RTD 16Bit,S7-1200,,,8,,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1231 analog input module
+西门子,西门子(中国)有限公司,plc_aq,6ES7232-4HD32-0XB0,模拟量输出模块(S7-1200),"Analog Output SM 1232, 4AO",S7-1200,,,,4,,,,,SIEMENS-S71200-TST,p6 Analog modules/SM 1232 analog output module
+西门子,西门子(中国)有限公司,plc_aq,6ES7232-4HB32-0XB0,模拟量输出模块(S7-1200),"Analog Output SM 1232, 2AO",S7-1200,,,,2,,,,,SIEMENS-S71200-TST,p6 Analog modules/SM 1232 analog output module
+西门子,西门子(中国)有限公司,plc_aq,6AG1232-4HB32-4XB0,模拟量输出模块(S7-1200),SIPLUS S7-1200 SM 1232 2AQ 13Bit,S7-1200,,,,2,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1232 analog output module
+西门子,西门子(中国)有限公司,plc_aq,6AG1232-4HD32-4XB0,模拟量输出模块(S7-1200),SIPLUS S7-1200 SM 1232 4AQ 14Bit,S7-1200,,,,4,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1232 analog output module
+西门子,西门子(中国)有限公司,plc_aq,6AG2232-4HD32-1XB0,模拟量输出模块(S7-1200),SIPLUS S7-1200 SM 1232 4AQ RAIL,S7-1200,,,,4,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1232 analog output module
+西门子,西门子(中国)有限公司,plc_aq,6AG1232-4HD32-2XB0,模拟量输出模块(S7-1200),SIPLUS S7-1200 SM 1232 4AQ 14Bit,S7-1200,,,,4,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1232 analog output module
+西门子,西门子(中国)有限公司,plc_aio,6ES7234-4HE32-0XB0,模拟量输入输出模块(S7-1200),"Analog I/O SM 1234, 4AI/2AO",S7-1200,,,4,2,,,,,SIEMENS-S71200-TST,p6 Analog modules/SM 1234 analog input/output module
+西门子,西门子(中国)有限公司,plc_aio,6AG1234-4HE32-4XB0,模拟量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1234 4AI/2AQ 13Bit,S7-1200,,,4,2,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1234 analog input/output module
+西门子,西门子(中国)有限公司,plc_aio,6AG2234-4HE32-1XB1,模拟量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1234 4AI/2AQ RAIL,S7-1200,,,4,2,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1234 analog input/output module
+西门子,西门子(中国)有限公司,plc_aio,6AG1234-4HE32-2XB0,模拟量输入输出模块(S7-1200),SIPLUS S7-1200 SM 1234 4AI/2AQ 13Bit,S7-1200,,,4,2,,,,1,SIEMENS-S71200-TST,p6 Analog modules/SM 1234 analog input/output module
+西门子,西门子(中国)有限公司,plc_acc,6ES7274-1XF30-0XA0,附件(S7-1200),"S7-1200 Simulator Module SIM1274, 8 Inp",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Simulation modules/
+西门子,西门子(中国)有限公司,plc_acc,6ES7274-1XH30-0XA0,附件(S7-1200),"S7-1200 Simulator Module SIM1274, 14 Inp",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Simulation modules/
+西门子,西门子(中国)有限公司,plc_acc,6ES7274-1XK30-0XA0,附件(S7-1200),"S7-1200 Simulator S7-1217, 14 inputs",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Simulation modules/
+西门子,西门子(中国)有限公司,plc_acc,6ES7274-1XA30-0XA0,附件(S7-1200),"S7-1200 Potentiometer Module,2 Pot Input",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Simulation modules/
+西门子,西门子(中国)有限公司,plc_cm,6ES7278-4BD32-0XB0,通信模块(S7-1200),"S7-1200, SM1278, 4 X IO-Link Master",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6ES7241-1AH32-0XB0,通信模块(S7-1200),"Communication Module cm 1241, RS232",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6ES7241-1CH32-0XB0,通信模块(S7-1200),"Communication Module cm 1241, RS422/485",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7242-5DX30-0XE0,通信模块(S7-1200),Communication module CM 1242-5,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7243-5DX30-0XE0,通信模块(S7-1200),Communication module CM 1243-5,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7242-7KX31-0XE0,通信模块(S7-1200),Communication processor CP 1242-7,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7243-1BX30-0XE0,通信模块(S7-1200),Communication processor CP 1243-1,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7243-7KX30-0XE0,通信模块(S7-1200),Communication processor CP 1243-7 LTE EU,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7243-7SX30-0XE0,通信模块(S7-1200),Communication processor CP 1243-7 LTE US,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7243-8RX30-0XE0,通信模块(S7-1200),Communication processor CP 1243-8 IRC,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7277-1AA10-0AA0,通信模块(S7-1200),Compact Switch Module CSM 1277,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p7 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6AG1242-5DX30-2XE0,通信模块(S7-1200),SIPLUS S7-1200 CM 1242-5,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1243-5DX30-2XE0,通信模块(S7-1200),SIPLUS S7-1200 CM 1243-5,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG2242-5DX30-1XE0,通信模块(S7-1200),SIPLUS S7-1200 CM 1242-5 RAIL,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG2243-5DX30-1XE0,通信模块(S7-1200),SIPLUS S7-1200 CM 1243-5 RAIL,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1241-1AH32-4XB0,通信模块(S7-1200),SIPLUS S7-1200 CM 1241 RS232,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1241-1CH32-4XB0,通信模块(S7-1200),SIPLUS S7-1200 CM 1241 RS422/485,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1277-1AA10-4AA0,通信模块(S7-1200),SIPLUS NET CSM 1277,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1278-4BD32-4XB0,通信模块(S7-1200),SIPLUS S7-1200 SM 1278 IO-Link Master,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG2241-1AH32-1XB0,通信模块(S7-1200),SIPLUS S7-1200 CM1241 RS232 RAIL,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG2241-1CH32-1XB0,通信模块(S7-1200),SIPLUS S7-1200 CM1241 RS422/485 RAIL,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1243-2AA30-7XB0,通信模块(S7-1200),SIPLUS S7-1200 CM 1243-2,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1241-1AH32-2XB0,通信模块(S7-1200),SIPLUS S7-1200 CM1241 RS232,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1241-1CH32-2XB0,通信模块(S7-1200),SIPLUS S7-1200 CM 1241 RS422/485,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1243-1BX30-2AX0,通信模块(S7-1200),SIPLUS S7-1200 CP 1243-1,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1277-1AA10-2AA0,通信模块(S7-1200),SIPLUS NET CSM 1277,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1278-4BD32-2XB0,通信模块(S7-1200),SIPLUS S7-1200 SM 1278 IO-Link Master,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG2243-1BX30-1XE0,通信模块(S7-1200),SIPLUS S7-1200 CP 1243-1 T1 RAIL,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p7 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,psu,6AG1332-1SH71-4AA0,负载电源模块(S7-1200),SIPLUS POWER MODUL PM1207,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p8 Power supplies/SIPLUS
+西门子,西门子(中国)有限公司,psu,6AG1332-1SH71-7AA0,负载电源模块(S7-1200),SIPLUS POWER MODUL PM1207,S7-1200,,,,,,,,1,SIEMENS-S71200-TST,p8 Power supplies/SIPLUS
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AG30-0XA0,附件(S7-1200),"Connector Block, 7 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AG40-0XA0,附件(S7-1200),"Connector keyed, 7 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AG40-0XA1,附件(S7-1200),"Connector keyed, 7 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AG40-0XA2,附件(S7-1200),"Connector keyed, 7 Poles, Tin (4/Pk)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AH30-0XA0,附件(S7-1200),"Connector Block, 8 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AH40-0XA0,附件(S7-1200),"Connector Block, 8 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AK30-0XA0,附件(S7-1200),"Connector Block, 10 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AL30-0XA0,附件(S7-1200),"Connector Block, 11 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AL40-0XA0,附件(S7-1200),"Connector Block, 11 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AM30-0XA0,附件(S7-1200),"Connector Block, 12 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AM40-0XA0,附件(S7-1200),"Connector Block, 12-pole, tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AP30-0XA0,附件(S7-1200),"Connector Block, 14 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AP40-0XA0,附件(S7-1200),"Connector Block, 14 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AR30-0XA0,附件(S7-1200),"Connector Block, 16 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AT30-0XA0,附件(S7-1200),"Connector Block, 18 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AV30-0XA0,附件(S7-1200),"Connector Block, 20 Poles, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2AV40-0XA0,附件(S7-1200),"Connector Block, 20-pole, tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2BC30-0XA0,附件(S7-1200),"Connector Block, 3-pole, gold (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2BF30-0XB0,附件(S7-1200),"Terminal block, 6 Poles, gold (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2BG30-0XA0,附件(S7-1200),"Connector Block, 7 Poles, Gold (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-2BL30-0XA0,附件(S7-1200),"Connector Block, 11 Poles, Gold (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AG30-0XA0,附件(S7-1200),"Connector Block, 7 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AG40-0XA0,附件(S7-1200),"Connector keyed, 7 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AG40-0XA1,附件(S7-1200),"Connector keyed, 7 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p8 Manuals/Terminal block
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AG40-0XA2,附件(S7-1200),"Connector keyed, 7 pins, Tin (4/Pk)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AH30-0XA0,附件(S7-1200),"Connector Block, 8 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AH40-0XA0,附件(S7-1200),"Connector Block, 8 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AK30-0XA0,附件(S7-1200),"Connector Block, 10 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AL30-0XA0,附件(S7-1200),"Connector Block, 11 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AL40-0XA0,附件(S7-1200),"Connector Block, 11 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AM30-0XA0,附件(S7-1200),"Connector Block, 12 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AM40-0XA0,附件(S7-1200),"Connector Block, 12 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AP30-0XA0,附件(S7-1200),"Connector Block, 14 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AP40-0XA0,附件(S7-1200),"Connector Block, 14 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AR30-0XA0,附件(S7-1200),"Connector Block, 16 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AT30-0XA0,附件(S7-1200),"Connector Block, 18 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AV30-0XA0,附件(S7-1200),"Connector Block, 20 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1AV40-0XA0,附件(S7-1200),"Connector Block, 20 Terminal, Tin (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1BC30-0XA0,附件(S7-1200),"Connector Block, 3 Terminal, Gold (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1BF30-0XA0,附件(S7-1200),"terminal block, 6 Terminal, gold (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1BF30-0XB0,附件(S7-1200),"Terminal block, 6 Terminal, gold (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1BG30-0XA0,附件(S7-1200),"Connector Block, 7 Terminal, Gold (4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7292-1BL30-0XA0,附件(S7-1200),"Connector Block, 11 Terminal, Gold(4/PK)",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/
+西门子,西门子(中国)有限公司,plc_acc,6ES7972-0MM00-0XA0,附件(S7-1200),TS Module Modem SIMATIC Teleservice,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/TeleService
+西门子,西门子(中国)有限公司,plc_acc,6ES7972-0MS00-0XA0,附件(S7-1200),TS MODULE RS232 SIMATIC TELESERVICE,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/TeleService
+西门子,西门子(中国)有限公司,plc_acc,6ES7290-3AA30-0XA0,附件(S7-1200),S7-1200 Single Port RJ45 Strain Relief,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/Strain relief
+西门子,西门子(中国)有限公司,plc_acc,6ES7290-3AB30-0XA0,附件(S7-1200),S7-1200 Dual Port RJ45 Strain Relief,S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/Strain relief
+西门子,西门子(中国)有限公司,plc_acc,6ES7290-6AA30-0XA0,附件(S7-1200),"SIMATIC S7-1200, Expansion Cable 2.0M",S7-1200,,,,,,,,,SIEMENS-S71200-TST,p9 Accessories/Strain relief
+西门子,西门子(中国)有限公司,plc_cpu,6AG1214-1AH50-7XB0,PLC CPU(S7-1200 G2),SIPLUS S7-1200 CPU 1214C DC/DC/DC,S7-1200 G2,,,,,,,,1,SIEMENS-S71200G2-TST,p3 CPU 1214C/
+西门子,西门子(中国)有限公司,plc_cpu,6AG1214-1BH50-7XB0,PLC CPU(S7-1200 G2),SIPLUS S7-1200 CPU 1214C AC/DC/RLY,S7-1200 G2,,,,,,,,1,SIEMENS-S71200G2-TST,p3 CPU 1214C/
+西门子,西门子(中国)有限公司,plc_cpu,6AG1214-1HH50-7XB0,PLC CPU(S7-1200 G2),SIPLUS S7-1200 CPU 1214C DC/DC/RLY,S7-1200 G2,,,,,,,,1,SIEMENS-S71200G2-TST,p3 CPU 1214C/
+西门子,西门子(中国)有限公司,plc_cpu,6AG2214-1AH50-4XB0,PLC CPU(S7-1200 G2),SIPLUS S7-1200 CPU 1214C DC/DC/DC RAIL,S7-1200 G2,,,,,,,,1,SIEMENS-S71200G2-TST,p3 CPU 1214C/
+西门子,西门子(中国)有限公司,plc_cpu,6AG2214-1HH50-4XB0,PLC CPU(S7-1200 G2),SIPLUS S7-1200 CPU 1214C DC/DC/RLY RAIL,S7-1200 G2,,,,,,,,1,SIEMENS-S71200G2-TST,p3 CPU 1214C/
+西门子,西门子(中国)有限公司,plc_di,6AG1221-1BH50-7XB0,数字量输入模块(S7-1200 G2),SIPLUS S7-1200 SM1221 16DI,S7-1200 G2,16,,,,,,,1,SIEMENS-S71200G2-TST,p4 Digital input SM 1221/
+西门子,西门子(中国)有限公司,plc_di,6AG2221-1BH50-4XB0,数字量输入模块(S7-1200 G2),SIPLUS S7-1200 SM1221 16DI RAIL,S7-1200 G2,16,,,,,,,1,SIEMENS-S71200G2-TST,p4 Digital input SM 1221/
+西门子,西门子(中国)有限公司,plc_dq,6AG1222-5BH50-7XB0,数字量输出模块(S7-1200 G2),SIPLUS S7-1200 SM1222 16DQ,S7-1200 G2,,16,,,,,,1,SIEMENS-S71200G2-TST,p4 Digital output SM 1222/
+西门子,西门子(中国)有限公司,plc_dq,6AG1222-5HH50-7XB0,数字量输出模块(S7-1200 G2),SIPLUS S7-1200 SM1222 16DQ RLY,S7-1200 G2,,16,,,,,,1,SIEMENS-S71200G2-TST,p4 Digital output SM 1222/
+西门子,西门子(中国)有限公司,plc_dq,6AG2222-5BH50-4XB0,数字量输出模块(S7-1200 G2),SIPLUS S7-1200 SM1222 16DQ RAIL,S7-1200 G2,,16,,,,,,1,SIEMENS-S71200G2-TST,p4 Digital output SM 1222/
+西门子,西门子(中国)有限公司,plc_dq,6AG2222-5HH50-4XB0,数字量输出模块(S7-1200 G2),SIPLUS S7-1200 SM1222 16DQ RLY RAIL,S7-1200 G2,,16,,,,,,1,SIEMENS-S71200G2-TST,p4 Digital output SM 1222/
+西门子,西门子(中国)有限公司,plc_dio,6AG1223-5BH50-7XB0,数字量输入输出模块(S7-1200 G2),SIPLUS S7-1200 SM1223 8DI / 8DQ,S7-1200 G2,8,8,,,,,,1,SIEMENS-S71200G2-TST,p4 Digital I/O SM 1223/
+西门子,西门子(中国)有限公司,plc_dio,6AG1223-5PH50-7XB0,数字量输入输出模块(S7-1200 G2),SIPLUS S7-1200 SM1223 8DI / 8DQ RLY,S7-1200 G2,8,8,,,,,,1,SIEMENS-S71200G2-TST,p4 Digital I/O SM 1223/
+西门子,西门子(中国)有限公司,plc_dio,6AG2223-5BH50-4XB0,数字量输入输出模块(S7-1200 G2),SIPLUS S7-1200 SM1223 8DI / 8DQ RAIL,S7-1200 G2,8,8,,,,,,1,SIEMENS-S71200G2-TST,p4 Digital I/O SM 1223/
+西门子,西门子(中国)有限公司,plc_dio,6AG2223-5PH50-4XB0,数字量输入输出模块(S7-1200 G2),SIPLUS S7-1200 SM1223 8DI / 8DQ RLY RAIL,S7-1200 G2,8,8,,,,,,1,SIEMENS-S71200G2-TST,p4 Digital I/O SM 1223/
+西门子,西门子(中国)有限公司,plc_dio,6ES7226-6ME50-0XB0,数字量输入输出模块(S7-1200 G2),"Digital I/O SM1226, F-DI 4/F-DQ 2/DI 2",S7-1200 G2,6,2,,,,,,,SIEMENS-S71200G2-TST,p4 SM 1226 digital inputs/outputs/
+西门子,西门子(中国)有限公司,plc_rtd,6AG1231-5PD50-7XB0,热电阻输入模块(S7-1200 G2),SIPLUS S7-1200 SM1231 4AI RTD,S7-1200 G2,,,4,,,,,1,SIEMENS-S71200G2-TST,p4 SM 1231 analog input module/
+西门子,西门子(中国)有限公司,plc_ai,6AG1231-4HF50-7XB0,模拟量输入模块(S7-1200 G2),SIPLUS S7-1200 SM1231 8AI,S7-1200 G2,,,8,,,,,1,SIEMENS-S71200G2-TST,p4 SM 1231 analog input module/
+西门子,西门子(中国)有限公司,plc_tc,6AG1231-5QF50-7XB0,热电偶输入模块(S7-1200 G2),SIPLUS S7-1200 SM1231 8AI TC,S7-1200 G2,,,8,,,,,1,SIEMENS-S71200G2-TST,p4 SM 1231 analog input module/
+西门子,西门子(中国)有限公司,plc_ai,6AG2231-4HF50-4XB0,模拟量输入模块(S7-1200 G2),SIPLUS S7-1200 SM1231 8AI RAIL,S7-1200 G2,,,8,,,,,1,SIEMENS-S71200G2-TST,p4 SM 1231 analog input module/
+西门子,西门子(中国)有限公司,plc_rtd,6AG2231-5PD50-4XB0,热电阻输入模块(S7-1200 G2),SIPLUS S7-1200 SM1231 4AI RTD RAIL,S7-1200 G2,,,4,,,,,1,SIEMENS-S71200G2-TST,p4 SM 1231 analog input module/
+西门子,西门子(中国)有限公司,plc_aq,6AG1232-4HF50-7XB0,模拟量输出模块(S7-1200 G2),SIPLUS S7-1200 SM1232 8AQ,S7-1200 G2,,,,8,,,,1,SIEMENS-S71200G2-TST,p4 SM 1232 analog output module/
+西门子,西门子(中国)有限公司,plc_aq,6AG2232-4HF50-4XB0,模拟量输出模块(S7-1200 G2),SIPLUS S7-1200 SM1232 8AQ RAIL,S7-1200 G2,,,,8,,,,1,SIEMENS-S71200G2-TST,p4 SM 1232 analog output module/
+西门子,西门子(中国)有限公司,plc_aio,6AG1233-4HF50-7XB0,模拟量输入输出模块(S7-1200 G2),SIPLUS S7-1200 SM1233 4AI / 4AQ,S7-1200 G2,,,4,4,,,,1,SIEMENS-S71200G2-TST,p4 Analog inputs/outputs SM 1233/
+西门子,西门子(中国)有限公司,plc_acc,6ES7274-1XF50-0XA0,附件(S7-1200 G2),"S7-1200 G2 Simulator SIM1274, 8 DI",S7-1200 G2,,,,,,,,,SIEMENS-S71200G2-TST,p5 Simulation modules/
+西门子,西门子(中国)有限公司,plc_acc,6ES7274-1XH50-0XA0,附件(S7-1200 G2),"S7-1200 G2 Simulator SIM1274, 14 DI",S7-1200 G2,,,,,,,,,SIEMENS-S71200G2-TST,p5 Simulation modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7277-1AA50-0AA0,通信模块(S7-1200 G2),Compact Switch Module CSM 1277 G2,S7-1200 G2,,,,,,,,,SIEMENS-S71200G2-TST,p5 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6AG1241-1EA50-7XB0,通信模块(S7-1200 G2),SIPLUS S7-1200 CM RS232/422/485,S7-1200 G2,,,,,,,,1,SIEMENS-S71200G2-TST,p5 SIPLUS/
+西门子,西门子(中国)有限公司,plc_cm,6AG2241-1EA50-4XB0,通信模块(S7-1200 G2),SIPLUS S7-1200 CM RS232/422/485 RAIL,S7-1200 G2,,,,,,,,1,SIEMENS-S71200G2-TST,p5 SIPLUS/
+西门子,西门子(中国)有限公司,plc_cpu,6ES7291-1AA50-0XA0,PLC CPU(S7-1200 G2),Door kit CPU 1212 (2/package),S7-1200 G2,,,,,,,,,SIEMENS-S71200G2-TST,p5 Replacement cover caps/
+西门子,西门子(中国)有限公司,plc_cpu,6ES7291-1AB50-0XA0,PLC CPU(S7-1200 G2),Door Kit CPU 1214 (2/Pack),S7-1200 G2,,,,,,,,,SIEMENS-S71200G2-TST,p5 Replacement cover caps/
+西门子,西门子(中国)有限公司,plc_acc,6ES7291-1BA50-0XA0,附件(S7-1200 G2),"Door Kit Signal Module, 30 mm (2/Pack)",S7-1200 G2,,,,,,,,,SIEMENS-S71200G2-TST,p5 Replacement cover caps/
+西门子,西门子(中国)有限公司,plc_cpu,6ES7511-1AL03-0AB0,PLC CPU(S7-1500),"CPU 1511-1PN, 300KB Prog., 1,5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7511-1FL03-0AB0,PLC CPU(S7-1500),"CPU 1511F-1PN, 450KB prog, 1,5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7513-1AM03-0AB0,PLC CPU(S7-1500),"CPU 1513-1 PN, 600KB Prog., 2,5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7513-1FM03-0AB0,PLC CPU(S7-1500),"CPU 1513F-1 PN, 900KB Prog., 2,5MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7515-2AN03-0AB0,PLC CPU(S7-1500),"CPU 1515-2 PN, 1MB Prog., 4,5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7515-2FN03-0AB0,PLC CPU(S7-1500),"CPU 1515F-2 PN, 1,5MB Prog.,4,5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7516-3AP03-0AB0,PLC CPU(S7-1500),"CPU 1516-3 PN/DP, 2MB Prog., 7,5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7516-3FP03-0AB0,PLC CPU(S7-1500),"CPU 1516F-3 PN/DP, 3MB Prog, 7,5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7517-3AQ10-0AB0,PLC CPU(S7-1500),"CPU 1517-3 PN, 4MB prog., 50MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7517-3AP00-0AB0,PLC CPU(S7-1500),"CPU 1517-3 PN/DP, 2MB Prog./8MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7517-3FQ10-0AB0,PLC CPU(S7-1500),"CPU 1517F-3 PN, 6MB prog., 50MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7517-3FP01-0AB0,PLC CPU(S7-1500),"CPU 1517F-3 PN/DP, 3MB Prog., 8MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7518-3AT10-0AB0,PLC CPU(S7-1500),"CPU 1518-3 PN, 12MB prog., 150MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7518-4AP00-0AB0,PLC CPU(S7-1500),"CPU 1518-4 PN/DP, 6 MB Prog., 60MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7518-3FT10-0AB0,PLC CPU(S7-1500),"CPU 1518F-3 PN, 18MB prog ., 150MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7518-4FP00-0AB0,PLC CPU(S7-1500),"CPU 1518F-4 PN/DP, 9 MB Prog, 60MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7518-4AX00-1AC0,PLC CPU(S7-1500),CPU 1518-4 PN/DP MFP + C/C++ RT + OPC UA,S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7518-4FX00-1AC0,PLC CPU(S7-1500),CPU 1518F-4 PN/DP MFP + C/C++ RT +OPC UA,S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7511-1AK02-0AB0,PLC CPU(S7-1500),"CPU 1511-1PN, 150KB Program, 1MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7511-1FK02-0AB0,PLC CPU(S7-1500),"CPU 1511F-1PN, 225KB prog, 1MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7513-1AL02-0AB0,PLC CPU(S7-1500),"CPU 1513-1 PN, 300KB Prog., 1,5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7513-1FL02-0AB0,PLC CPU(S7-1500),"CPU 1513F-1 PN, 450KB Prog., 1,5MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7515-2AM02-0AB0,PLC CPU(S7-1500),"CPU 1515-2 PN, 500KB Prog., 3MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7515-2FM02-0AB0,PLC CPU(S7-1500),"CPU 1515F-2 PN, 750KB Prog.,3MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7516-3AN02-0AB0,PLC CPU(S7-1500),"CPU 1516-3 PN/DP, 1MB Prog., 5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7516-3FN02-0AB0,PLC CPU(S7-1500),"CPU 1516F-3 PN/DP, 1,5MB Prog, 5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7517-3FP00-0AB0,PLC CPU(S7-1500),"CPU 1517F-3 PN/DP, 3MB Prog., 8MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1511-1AK02-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1511-1 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1513-1AL02-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1513-1 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1511-1FK02-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1511F-1 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1513-1FL02-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1513F-1 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1515-2FM02-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1515F-2 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1516-3AN02-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1516-3 PN/DP,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1516-3FN02-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1516F-3 PN/DP,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG2511-1AK02-1AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1511-1 PN T1 RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG2516-3FN02-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1516F-3 PN/DP RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1511-1AK02-7AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1511-1 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1513-1AL02-7AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1513-1 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1516-3AN02-7AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1516-3 PN/DP,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG2515-2FM02-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1515F-2 PN RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG2516-3AN02-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1516-3 PN/DP RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG2516-3FN02-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1516F-3 PN/DP RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG2511-1AK02-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1511-1 PN TX RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1511-1AL03-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1511-1 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1511-1FL03-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1511F-1 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1513-1AM03-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1513-1 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1513-1FM03-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1513F-1 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1515-2FN03-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1515F-2 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1516-3AP03-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1516-3 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1516-3FP03-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1516F-3 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1518-4AP00-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1518-4 PN/DP,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1518-4AX00-4AC0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1518-4 PN/DP MFP,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1518-4FP00-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1518F-4 PN/DP,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p5 Central processing units/Standard CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG2511-1AL03-1AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1511-1 PN RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG2516-3FP03-2AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1516F-3 PN RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG1511-1AL03-7AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1511-1 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG1513-1AM03-7AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1513-1 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG2515-2FN03-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1515F-2 PN RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG2516-3AP03-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1516-3 PN RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG2516-3FP03-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1516F-3 PN RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG1516-3AP03-7AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1516-3 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6AG1518-3AT10-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1518-3 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1518-3FT10-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1518F-3 PN/DP,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/
+西门子,西门子(中国)有限公司,plc_cpu,6ES7511-1CL03-0AB0,PLC CPU(S7-1500),"CPU 1511C-1 PN, 300KB Prog., 1,5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Compact CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7512-1CM03-0AB0,PLC CPU(S7-1500),"CPU 1512C-1 PN, 400 KB Prog., 2 MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Compact CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7511-1CK01-0AB0,PLC CPU(S7-1500),"CPU 1511C-1 PN, 175 KB Prog, 1 MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Compact CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7512-1CK01-0AB0,PLC CPU(S7-1500),"CPU 1512C-1 PN, 250 KB Prog, 1 MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Compact CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7511-1TL03-0AB0,PLC CPU(S7-1500),"CPU 1511T-1PN, 450KB Prog., 1.5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7511-1UL03-0AB0,PLC CPU(S7-1500),"CPU 1511TF-1PN, 450KB Prg., 1.5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7515-2TN03-0AB0,PLC CPU(S7-1500),"CPU 1515T-2 PN, 1.5MB Progr, 4.5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7515-2UN03-0AB0,PLC CPU(S7-1500),"CPU 1515TF-2 PN, 1.5MB Progr, 4.5MB Data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7516-3TP10-0AB0,PLC CPU(S7-1500),"CPU 1516T-3 PN, 3MB prog., 25MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7516-3TN00-0AB0,PLC CPU(S7-1500),"CPU 1516T-3 PN/DP, 3MB prog./7.5MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7516-3UP10-0AB0,PLC CPU(S7-1500),"CPU 1516TF-3 PN, 3MB prog., 25MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7516-3UN00-0AB0,PLC CPU(S7-1500),"CPU 1516TF-3 PN/DP, 3MB prog./7.5MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7517-3TQ10-0AB0,PLC CPU(S7-1500),"CPU 1517T-3 PN, 6MB prog., 50MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7517-3TP00-0AB0,PLC CPU(S7-1500),"CPU 1517T-3 PN/DP, 3MB prog./8MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7517-3UQ10-0AB0,PLC CPU(S7-1500),"CPU 1517TF-3 PN, 6MB prog., 50MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7517-3UP00-0AB0,PLC CPU(S7-1500),"CPU 1517TF-3 PN/DP, 3MB prog., 8MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7518-3TT10-0AB0,PLC CPU(S7-1500),"CPU 1518T-3 PN, 18MB prog., 150MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7518-4TP00-0AB0,PLC CPU(S7-1500),"CPU 1518T-4 PN/DP, 9MB Prog., 60MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7518-3UT10-0AB0,PLC CPU(S7-1500),"CPU 1518TF-3 PN, 18MB prog. , 150MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7518-4UP00-0AB0,PLC CPU(S7-1500),"CPU 1518TF-4 PN/DP, 9MB Prog, 60MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7511-1TK01-0AB0,PLC CPU(S7-1500),"CPU 1511T-1PN, 225KB progr., 1MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7511-1UK01-0AB0,PLC CPU(S7-1500),"CPU 1511TF-1PN, 225KB progr., 1MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7515-2TM01-0AB0,PLC CPU(S7-1500),"CPU 1515T-2 PN, 750KB progr, 3MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7515-2UM01-0AB0,PLC CPU(S7-1500),"CPU 1515TF-2 PN, 750 KB progr, 3MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Technology CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7513-1RM03-0AB0,PLC CPU(S7-1500),"CPU 1513R-1 PN, 600KB program/2,5MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7515-2RN03-0AB0,PLC CPU(S7-1500),"CPU 1515R-2 PN, 1MB program/ 4,5MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7517-3HP00-0AB0,PLC CPU(S7-1500),"CPU 1517H-3 PN, 2MB program/8MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7517-4HQ10-0AB0,PLC CPU(S7-1500),"CPU 1517H-4 PN, 4MB prog., 50MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7518-4JP00-0AB0,PLC CPU(S7-1500),"CPU 1518HF-4 PN, 9MB program/60MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6ES7518-4JT10-0AB0,PLC CPU(S7-1500),"CPU 1518HF-4 PN, 18MB prog ., 150MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1517-3HP00-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1517H-3 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1518-4JP00-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1518HF- 4 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1515-2RN03-7AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1515R-2 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1517-4HQ10-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1517H-4 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu_f,6AG1518-4JT10-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1518HF- 4 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG2515-2RN03-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1515R-2 PN RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7513-1RL00-0AB0,PLC CPU(S7-1500),"CPU 1513R-1 PN, 300KB program/1,5MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6ES7515-2RM00-0AB0,PLC CPU(S7-1500),"CPU 1515R-2 PN, 500KB program/ 3MB data",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG1515-2RM00-7AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1515R-2 PN,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p6 Central processing units/Fault-tolerant and redundant CPUs
+西门子,西门子(中国)有限公司,plc_cpu,6AG2515-2RM00-4AB0,PLC CPU(S7-1500),SIPLUS S7-1500 CPU 1515R-2 PN TX RAIL,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p7 Central processing units/
+西门子,西门子(中国)有限公司,plc_cm,6GK7542-5DX10-0XE0,通信模块(S7-1500),"S7-1500, CM 1542-5",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p8 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7542-1AX10-0XE0,通信模块(S7-1500),"S7-1500, CM 1542-1",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p8 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7543-1AX00-0XE0,通信模块(S7-1500),"S7-1500, CP 1543-1",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p8 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7543-1AX10-0XE0,通信模块(S7-1500),Communication processor CP 1543-1,S7-1500,,,,,,,,,SIEMENS-S71500-TST,p8 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7542-5FX10-0XE0,通信模块(S7-1500),"S7-1500, CP 1542-5",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p9 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7545-1GX00-0XE0,通信模块(S7-1500),"S7-1500, CP 1545-1",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p9 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6GK7545-1GX10-0XE0,通信模块(S7-1500),Communication processor CP 1545-1,S7-1500,,,,,,,,,SIEMENS-S71500-TST,p9 Communication modules/
+西门子,西门子(中国)有限公司,plc_cm,6AG1542-5DX10-7XE0,通信模块(S7-1500),SIPLUS S7-1500 CM 1542-5,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p9 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1543-1AX00-2XE0,通信模块(S7-1500),SIPLUS NET CP 1543-1,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p9 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1541-1AB01-7AB0,通信模块(S7-1500),SIPLUS S7-1500 CM PTP RS422/485 HF,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p9 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1541-1AD01-7AB0,通信模块(S7-1500),SIPLUS S7-1500 CM PTP RS232 HF,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p9 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1543-1AX10-7XE0,通信模块(S7-1500),SIPLUS S7-1500 CP 1543-1,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p9 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cm,6AG1542-5FX10-7XE0,通信模块(S7-1500),SIPLUS S7-1500 CP 1542-5,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p9 Communication modules/SIPLUS
+西门子,西门子(中国)有限公司,plc_cpu,6ES7591-1AA01-0AA0,PLC CPU(S7-1500),Display for CPU 1511/1512C/1513,S7-1500,,,,,,,,,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/CPU display as spare part
+西门子,西门子(中国)有限公司,plc_cpu,6ES7591-1AB10-0AA0,PLC CPU(S7-1500),"Display module for S7-1500 CPUs ≥V3, 35m",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/CPU display as spare part
+西门子,西门子(中国)有限公司,plc_cpu,6ES7591-1AB00-0AA0,PLC CPU(S7-1500),"Display module for S7-1500 CPUs, 35 mm",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/CPU display as spare part
+西门子,西门子(中国)有限公司,plc_cpu,6ES7591-1BA02-0AA0,PLC CPU(S7-1500),Display for CPU 1515/1516/1517/1518,S7-1500,,,,,,,,,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/CPU display as spare part
+西门子,西门子(中国)有限公司,plc_cpu,6ES7591-1BB00-0AA0,PLC CPU(S7-1500),"Display module for S7-1500 CPUs, 70 mm",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/CPU display as spare part
+西门子,西门子(中国)有限公司,plc_cpu,6AG1591-1AA01-2AA0,PLC CPU(S7-1500),SIPLUS S7-1500 FRONTKLAPPE V2 CPU 35MM,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/CPU display as spare part
+西门子,西门子(中国)有限公司,plc_cpu,6AG1591-1AB00-2AA0,PLC CPU(S7-1500),SIPLUS S7-1500 Displaymodul CPUs 35mm,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/CPU display as spare part
+西门子,西门子(中国)有限公司,plc_cpu,6AG1591-1BA02-2AA0,PLC CPU(S7-1500),SIPLUS S7-1500 FRONTKLAPPE CPU 70MM,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/CPU display as spare part
+西门子,西门子(中国)有限公司,plc_cpu,6AG1591-1AB10-2AA0,PLC CPU(S7-1500),SIPLUS S7-1500 Display CPU 35mm V3.0,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/CPU display as spare part
+西门子,西门子(中国)有限公司,plc_cpu,6AG1591-1BB00-2AA0,PLC CPU(S7-1500),SIPLUS S7-1500 Displaymodul CPUs 70mm,S7-1500,,,,,,,,1,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/CPU display as spare part
+西门子,西门子(中国)有限公司,plc_acc,6ES7528-0AA60-7AA0,附件(S7-1500),"S7-1500/ ET 200MP, Front door PS (70mm),",S7-1500,,,,,70,,,,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/Front door
+西门子,西门子(中国)有限公司,plc_cm,6ES7528-0AA80-7AA0,通信模块(S7-1500),"S7-1500/ ET 200MP, Front door PS/CP/CM (3",S7-1500,,,,,,,,,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/Front door
+西门子,西门子(中国)有限公司,plc_acc,6ES7528-0AA10-7AA0,附件(S7-1500),Universal Front Door S7-1500 F-IO,S7-1500,,,,,,,,,SIEMENS-S71500-TST,p10 SIPLUS RIC memory cards/Front door

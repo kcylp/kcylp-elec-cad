@@ -1,0 +1,254 @@
+=== p1
+File Name:EDR-150-24-SPEC   2026-11-30
+■ 
+■ 
+
+
+≦
+
+
+℃℃
+
+
+
+
+‧
+‧
+
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+‧
+■  ■ 
+150W Single Output Industrial DIN RAIL EDR-150-24
+
+
+
+
+Bauar
+Sicherheit
+egel gema
+t gepruft
+od
+be
+www.
+ID 2000000000
+tuv.com
+wac g
+o s
+
+
+ TPTC004 BS EN/EN62368-1 IEC62368-1
+https://www.meanwell.com/serviceGTIN.aspx
+■ 
+User’s Manual
+Scan or Click
+=== p2
+File Name:EDR-150-24-SPEC   2026-11-30
+SPECIFICATION 
+150W Single Output Industrial DIN RAIL EDR-150-24
+MODEL
+DC VOLTAGE
+RATED CURRENT
+CURRENT RANGE
+RATED POWER
+OUTPUT VOLTAGE ADJ. RANGE
+LINE REGULATION
+LOAD REGULATION
+SETUP, RISE TIME
+HOLD UP TIME (Typ.)
+VOLTAGE RANGE           Note.6
+FREQUENCY RANGE
+EFFICIENCY (Typ.)         INPUT
+INRUSH CURRENT (Typ.)
+LEAKAGE CURRENT
+OVER TEMPERATURE
+SAFETY STANDARDS
+WORKING TEMP.          
+WORKING HUMIDITY
+STORAGE TEMP., HUMIDITY
+TEMP. COEFFICIENT
+VIBRATION
+MTBF
+DIMENSIONOTHERS
+NOTE
+PACKING
+OVERLOAD                       Note.7
+OVER VOLTAGE
+AC CURRENT (Typ.)
+1500ms, 60ms/230VAC          3000ms, 60ms/115VAC at full load
+16ms/230VAC          10ms/115VAC at full load
+90 ~ 264VAC          127 ~ 370VDC     [DC input operation possible by connecting AC/L(+), AC/N(-)]
+47 ~ 63Hz
+87%
+2.6A/115VAC          1.7A/230VAC
+20A/115VAC          35A/230VAC
+<1mA / 240VAC
+29 ~ 33V
+Protection type : Shut down o/p voltage, re-power on to recover 
+Shut down o/p voltage, re-power on to recover 
+Ul508, TUV BS EN/EN62368-1, , BSMI CNS15598-1 approved;(meet  BS EN/EN60204-1)EAC TP TC 004
+20 ~ 95% RH non-condensing
+-40 ~ +85℃, 10 ~ 95% RH
+±0.03%/℃ (0 ~ 50℃)
+Component:10 ~ 500Hz, 2G 10min./1cycle, 60min. each along X, Y, Z axes; Mounting: Compliance to IEC60068-2-6
+40*125.2*113.5mm (W*H*D)
+0.6Kg; 20pcs/13Kg/1.02CUFT
+EDR-150-24
+24V
+6.5A / 230VAC          5.2A / 115VAC
+0 ~ 6.5A / 230VAC          0 ~ 5.2A / 115VAC
+156W / 230VAC          125W / 115VAC
+150mVp-p
+24 ~ 28V
+±1.0%
+±0.5%
+±1.0%
+WITHSTAND VOLTAGE
+ISOLATION RESISTANCE
+I/P-O/P:3KVAC     I/P-FG:2KVAC     O/P-FG:0.5KVAC     
+I/P-O/P, I/P-FG, O/P-FG:>100M Ohms / 500VDC / 25℃/ 70% RH
+ENVIRONMENT
+SAFETY &
+EMC
+(Note 4)
+PROTECTION
+RIPPLE & NOISE (max.)  Note.2
+VOLTAGE TOLERANCE  Note.3
+1. All parameters NOT specially mentioned are measured at 230VAC input, rated load and 25℃ of ambient temperature.
+2. Ripple & noise are measured at 20MHz of bandwidth by using a 12" twisted pair-wire terminated with a 0.1  & 47  parallel capacitor.μF μF
+3. Tolerance : includes set up tolerance, line regulation and load regulation.
+4. The power supply is considered a component which will be installed into a final equipment. The final equipment must be re-confirmed that it still meets
+    EMC directives. (as available on https://www.meanwell.com//Upload/PDF/EMI_statement_en.pdf )
+5. Installation clearances : 40mm on top, 20mm on the bottom, 5mm on the left and right side are recommended when loaded permanently with full power.
+    In case the adjacent device is a heat source, 15mm clearance is recommended.
+6. Derating may be needed under low input voltage. Please check the derating curve for more details.
+7. Hiccup mode at 90~100VAC, recovers automatically after fault condition is removed.
+8. The ambient temperature derating of 3.5℃/1000m with fanless models and of 5℃/1000m with fan models for operating altitude higher than 2000m(6500ft). 
+ https://www.meanwell.com/serviceDisclaimer.aspx※ Product Liability Disclaimer：For detailed information, please refer to
+EMC IMMUNITY
+EMC EMISSION
+105 ~ 130% rated output power
+105 ~ 150% rated output power
+Protection type : Constant current limiting, recovers automatically after fault condition is removed / 115VAC
+Compliance to BS EN/EN55032 (CISPR32) Class A, BS EN/EN61000-3-2, Class A (≦80% Load), BS EN/EN61000-3-3, 
+EAC TP TC 020,     CNS15936 Class A
+Compliance to EN61000-4-2,3,4,5,6,8,11, EN55035, EN61000-6-2 ( EN50082-2), BS EN/ BS EN/ BS EN/ BS EN/
+heavy industry level, EAC TP TC 020   
+-20 ~ +60℃ (Refer to "Derating Curve")
+Protection type : Constant current limiting, recovers automatically after fault condition is removed / 230VAC
+2717.1K hrs min.      Telcordia SR-332 (Bellcore) ; 472.5K hrs min.      MIL-HDBK-217F (25℃)
+=== p3
+File Name:EDR-150-24-SPEC   2026-11-30
+INPUT VOLTAGE (V) 60Hz
+90 100 125 135 145 155 165 175 180 200 230 264
+(156W)100
+90
+(125W)80
+70
+60
+50
+40
+LOAD (%)
+175
+LOAD (%)
+fosc : 70KHz
+DETECTION
+PWM CIRCUIT
+O.L.P.
+O.T.P.
+EMI FILTER
+RECTIFIERS
+POWER
+SWITCHING
+FILTER
+&
+RECTIFIERS +V
+-VI/P
+FG
+CONTROL
+O.V.P.
+&
+O.C.P.
+AMBIENT TEMPERATURE (℃)
+LOAD (%)
+-20 -10 0 10 20 30 40 50 60 70
+20
+40
+50
+60
+80
+100 230VAC
+(VERTICAL)
+115VAC 
+115VAC
+230VAC
+150W Single Output Industrial DIN RAIL EDR-150-24
+Derating Curve Static Characteristics
+Block Diagram
+=== p4
+File Name:EDR-150-24-SPEC   2026-11-30
+Mechanical SpecificationMechanical Specification
+Installation Instruction
+Case No.992D 
+ADMISSIBLE DIN-RAIL:TS35/7.5 OR TS35/15
+(For reference only. Not included with unit.)
+35
+Back View
+Terminal Pin No.  Assignment (TB1)
+Terminal Pin No.  Assignment (TB2)
+Pin No.
+Pin No.
+1
+2
+1,2
+3,4
+3
+Assignment
+Assignment
+FG
+AC/L or DC +
+AC/N or DC -
+DC OUTPUT -V
+DC OUTPUT+V
+Side ViewSide View Front View
+Top View
+Bottom View
+1 2 3
+125.2
+113.5
+40
+TB1
+2 3 41
+TB2
+150W Single Output Industrial DIN RAIL EDR-150-24
+This series fits DIN rail TS35/7.5 or TS35/15. 
+For installation details, please refer to the Instruction manual. 
+35
+( )Unit: mm , tolerance ± 1mm
+DC OK
++
++V ADJ
+=== p5
+File Name:EDR-150-24-SPEC   2026-11-30
+150W Single Output Industrial DIN RAIL EDR-150-24
+Packing
+Q’TY/Box
+(PCS)
+1 0.6Kg 20 13Kg
+Total Q’TY/
+Carton(PCS)
+One Carton
+G.W. Standard  Packing One Box
+G.W.
+Unit : mm
+CARTON
+L  x W3  x H310305 00
+Installation Manual
+Please refer to : http://www.meanwell.com/manual.html

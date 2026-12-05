@@ -1,0 +1,205 @@
+﻿brand,maker,type,order_no,name,spec,di,dq,ai,aq,ports,fo_ports,w,h,d,source_id,page
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2GA00-8AA0,工业以太网交换机 SCALANCE MM992-2CUC,2 × RJ45 | 100 m,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2GA00-8FA0,工业以太网交换机 SCALANCE MM992-2CUC3),2 × RJ45 | 100 m,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2SA00-8AA0,工业以太网交换机 SCALANCE MM992-2CU2),2 × RJ45 | 100 m,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2VA00-8AA0,工业以太网交换机 SCALANCE MM992-2VD5),2 × RJ45 | 7),,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2HA00-0AA0,工业以太网交换机 SCALANCE MM992-2M123),2 × M12 (X-coded) | 1000 m7),,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5991-2AB00-8AA0,工业以太网交换机 SCALANCE MM991-2,2 × ST/BFOC 5 km,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5991-2AC00-8AA0,工业以太网交换机 SCALANCE MM991-2LD,2 × ST/BFOC 26 km,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5991-2AB01-8AA0,工业以太网交换机 SCALANCE MM991-2FM,2 × ST/BFOC 5 km,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5991-2AD00-8AA0,工业以太网交换机 SCALANCE MM991-2,2 × SC 5 km,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5991-2AF00-8AA0,工业以太网交换机 SCALANCE MM991-2LD,2 × SC 26 km,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5991-2AE00-8AA0,工业以太网交换机 SCALANCE MM991-2LH+,2 × SC 70 km,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5991-2AH00-8AA0,工业以太网交换机 SCALANCE MM991-2P,2 × SC RJ 50/100 m,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2AL00-8AA0,工业以太网交换机 SCALANCE MM992-2,2 × SC | 750 m,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2AL00-8FA0,工业以太网交换机 SCALANCE MM992-23),2 × SC | 750 m,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2AM00-8AA0,工业以太网交换机 SCALANCE MM992-2LD,2 × SC | 10 km,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2AN00-8AA0,工业以太网交换机 SCALANCE MM992-2LH,2 × SC | 40 km,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2AP00-8AA0,工业以太网交换机 SCALANCE MM992-2LH+,2 × SC | 70 km,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2AQ00-8AA0,工业以太网交换机 SCALANCE MM992-2ELH,2 × SC | 120 km,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2AS00-8AA0,工业以太网交换机 SCALANCE MM992-2SFP5),2 × LC 2 × LC | 2 × LC 2 × LC 6),,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-2AS00-8FA0,工业以太网交换机 SCALANCE MM992-2SFP4),2 × LC 2 × LC | 2 × LC 2 × LC 6),,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,switch,6GK5408-0GA00-8AP2,工业以太网交换机 SCALANCE PE408,8 × RJ45,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,switch,6GK5400-8AS00-8AP2,工业以太网交换机 SCALANCE PE400-8SFP7),8 × LC 8 × LC | 8 × LC 8 × LC 6),,,,,,8,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,switch,6GK5408-0PA00-8AP2,工业以太网交换机 SCALANCE PE408PoE,8 × RJ45 (PoE),,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,switch,6GK5991-1AB00-8AA0,工业以太网交换机 SCALANCE STP991-18),1 × ST/BFOC 5 km,,,,,,1,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,switch,6GK5991-1AC00-8AA0,工业以太网交换机 SCALANCE STP991-1LD8),1 × ST/BFOC 26 km,,,,,,1,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,switch,6GK5992-1AJ00-8AA0,工业以太网交换机 SCALANCE SCP992-13),1 × SC | 750 m,,,,,,1,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,switch,6GK5992-1AK00-8AA0,工业以太网交换机 SCALANCE SCP992-1LD8),1 × SC | 10 km,,,,,,1,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-4GA00-8AA0,工业以太网交换机 SCALANCE MM992-4CUC,4 × RJ45 | 100 m,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-4SA00-8AA0,工业以太网交换机 SCALANCE MM992-4CU2),4 × RJ45 | 100 m,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5991-4AB00-8AA0,工业以太网交换机 SCALANCE MM991-4,4 × ST/BFOC 5 km,,,,,,4,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5991-4AC00-8AA0,工业以太网交换机 SCALANCE MM991-4LD,4 × ST/BFOC 26 km,,,,,,4,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-4AL00-8AA0,工业以太网交换机 SCALANCE MM992-4,4 × SC | 750 m,,,,,,4,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-4AM00-8AA0,工业以太网交换机 SCALANCE MM992-4LD,4 × SC | 10 km,,,,,,4,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5992-4AS00-8AA0,工业以太网交换机 SCALANCE MM992-4SFP9),4 × LC 4 × LC | 4 × LC 4 × LC 6),,,,,,4,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,sfp,6GK5991-1AD00-8AA0,工业以太网交换机 SCALANCE SFP991-1 4) 7) 8) 9),1 × LC | 5 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5991-1AD00-8GA0,工业以太网交换机 SCALANCE SFP991-1A10),1 × LC 5 km,,,,,,1,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,sfp,6GK5991-1AF00-8AA0,工业以太网交换机 SCALANCE SFP991-1LD 4) 7) 8) 9),1 × LC | 26 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5991-1AF00-8GA0,工业以太网交换机 SCALANCE SFP991-1LD A10),1 × LC 26 km,,,,,,1,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,sfp,6GK5991-1AE00-8AA0,工业以太网交换机 SCALANCE SFP991-1LH+ 8),1 × LC | 70 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5991-1AE30-8AA0,工业以太网交换机 SCALANCE SFP991-1ELH200 8),1 × LC | 200 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5992-1AL00-8AA0,工业以太网交换机 SCALANCE SFP992-1 3) 4) 7) 9),1 × LC | 750 m,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5992-1AG00-8AA0,工业以太网交换机 SCALANCE SFP992-1+ 3) 9),1 × LC | 2 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5992-1AM00-8AA0,工业以太网交换机 SCALANCE SFP992-1LD 3) 4) 7) 9),1 × LC | 10 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5992-1AM30-8AA0,工业以太网交换机 SCALANCE SFP992-1LD+ 3),1 × LC | 30 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5992-1AL00-8TA0,工业以太网交换机 SCALANCE SFP992-1BXMT 6),1 × LC | 500 m,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5992-1AL00-8RA0,工业以太网交换机 SCALANCE SFP992-1BXMR 6),1 × LC | 500 m,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5992-1AM00-8RA0,工业以太网交换机 SCALANCE SFP992-1BX10R 6),1 × LC | 10 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5992-1AM00-8TA0,工业以太网交换机 SCALANCE SFP992-1BX10T 6),1 × LC | 10 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5992-1AN00-8AA0,工业以太网交换机 SCALANCE SFP992-1LH 3),1 × LC | 40 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5992-1AP00-8AA0,工业以太网交换机 SCALANCE SFP992-1LH+ 3),1 × LC | 70 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5992-1AQ00-8AA0,工业以太网交换机 SCALANCE SFP992-1ELH 3),1 × LC | 120 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5993-1AT00-8AA0,工业以太网交换机 SCALANCE SFP993-1,1 × LC | 550 m,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5993-1AU00-8AA0,工业以太网交换机 SCALANCE SFP993-1LD 9),1 × LC | 10 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,sfp,6GK5993-1AV00-8AA0,工业以太网交换机 SCALANCE SFP993-1LH,1 × LC | 40 km,,,,,,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,net_acc,6GK5980-3CB00-0AA1,工业以太网交换机 SCALANCE IE Connecting Cable SFP+/SFP+,2 × pre-assembled with 2 × SFP+ plug | 1 m,,,,,,2,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,net_acc,6GK5980-3CB00-0AA2,工业以太网交换机 SCALANCE IE Connecting Cable SFP+/SFP+,2 m,,,,,,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,net_acc,6GK5980-3CB00-0AA7,工业以太网交换机 SCALANCE IE Connecting Cable SFP+/SFP+,7 m,,,,,,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5991-2VA00-8AA2,工业以太网交换机 SCALANCE BA 2×RJ45VD HA5),,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5923-0PS00-3AA2,工业以太网交换机 SCALANCE Power Supplies,PS9230PoE (100 – 240 V AC) for SCALANCE XM-400,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5924-0PS00-1AA2,工业以太网交换机 SCALANCE Power Supplies,PS924PoE (24 V DC) for SCALANCE XM-400,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5923-0PS00-2RA3,工业以太网交换机 SCALANCE Power Supplies,PSR9230PoE (100 – 240 V AC) for SCALANCE XR-300PoE WG,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,net_acc,6GK5598-1AA00-3AA0,工业以太网交换机 SCALANCE Power Supplies,"PS598-1 (100 – 240 V AC) for SCALANCE XR-100, XR-300, XR-500",,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p1
+西门子,西门子(中国)有限公司,switch,6GK5206-2BB00-2AC2,工业以太网交换机 SCALANCE XC206-2,"Multimode, max. 5 km | 6 | 2 × ST/BFOC",,,,,6,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5206-2BD00-2AC2,工业以太网交换机 SCALANCE XC206-2,2 × SC,,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,net_acc,6GK5206-2BS00-2AC2,工业以太网交换机 SCALANCE XC206-2SFP,SFPs with 100 Mbps or 1 Gbps pluggable | 6 | 2 × LC,,,,,6,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,net_acc,6GK5206-2GS00-2AC2,工业以太网交换机 SCALANCE XC206-2SFP G,"PROFINET | Full Gigabit, 1 Gbps-SFPs and active SFPs (100 Mbps) pluggable | 6 | 2 × LC",,,,,6,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5206-2GS00-2TC2,工业以太网交换机 SCALANCE XC206-2SFP G,EtherNet/IP,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5206-2RS00-2AC2,工业以太网交换机 SCALANCE XC206-2G PoE,24 V DC | 6 × PoE-Ports | 6 | 2 × LC,,,,,6,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5206-2RS00-5AC2,工业以太网交换机 SCALANCE XC206-2G PoE,54 V DC,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,net_acc,6GK5206-2BS00-2FC2,工业以太网交换机 SCALANCE XC206-2SFP EEC,"Conformal Coating, SFPs with 100 Mbps or 1 Gbps pluggable | 6 | 2 × LC",,,,,6,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,net_acc,6GK5206-2GS00-2FC2,工业以太网交换机 SCALANCE XC206-2SFP G EEC,"Conformal Coating, Full Gigabit, 1 Gbps-SFPs and active SFPs (100 Mbps) pluggable | 6 | 2 × LC",,,,,6,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5206-2RS00-5FC2,工业以太网交换机 SCALANCE XC206-2G PoE EEC,54 V DC | 6 × PoE-Ports | 6 | 2 × LC,,,,,6,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0BA00-2AC2,工业以太网交换机 SCALANCE XC208,8,,,,,8,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0GA00-2AC2,工业以太网交换机 SCALANCE XC208G,PROFINET | Full Gigabit | 8,,,,,8,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0GA00-2TC2,工业以太网交换机 SCALANCE XC208G,EtherNet/IP,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0RA00-2AC2,工业以太网交换机 SCALANCE XC208G PoE,24 V DC | 6 × PoE-Ports | 8,,,,,8,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0RA00-5AC2,工业以太网交换机 SCALANCE XC208G PoE,54 V DC,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0BA00-2FC2,工业以太网交换机 SCALANCE XC208EEC,Conformal Coating | 8,,,,,8,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0GA00-2FC2,工业以太网交换机 SCALANCE XC208G EEC,"Full Gigabit, Conformal Coating | 8",,,,,8,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5216-0BA00-2AC2,工业以太网交换机 SCALANCE XC216,16,,,,,16,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5216-0BA00-2FC2,工业以太网交换机 SCALANCE XC216EEC,Conformal Coating | 16,,,,,16,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,net_acc,6GK5216-4BS00-2AC2,工业以太网交换机 SCALANCE XC216-4C,1 Gbps-SFPs and active SFPs (100 Mbps) pluggable | 16 | 4 × LC,,,,,16,4,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,net_acc,6GK5216-4GS00-2AC2,工业以太网交换机 SCALANCE XC216-4C G,"PROFINET | Full Gigabit, Combo-Ports, 1 Gbps-SFPs and active SFPs (100 Mbps) pluggable | 16 | 4 × LC",,,,,16,4,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5216-4GS00-2TC2,工业以太网交换机 SCALANCE XC216-4C G,EtherNet/IP | 16 | 4 × LC,,,,,16,4,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5216-3RS00-2AC2,工业以太网交换机 SCALANCE XC216-3G PoE,24 V DC | 14 × PoE-Ports | 16 | 4 × LC,,,,,16,4,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5216-3RS00-5AC2,工业以太网交换机 SCALANCE XC216-3G PoE,54 V DC | 16 | 4 × LC,,,,,16,4,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,net_acc,6GK5216-4GS00-2FC2,工业以太网交换机 SCALANCE XC216-4C G EEC,"Conformal Coating, Full Gigabit, Combo-Ports, 1 Gbps-SFPs and active SFPs (100 Mbps) pluggable | 16 | 4 × LC",,,,,16,4,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5224-4GS00-2FC2,工业以太网交换机 SCALANCE XC224-4C G EEC,24 | 4 × LC,,,,,24,4,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,net_acc,6GK5224-4GS00-2AC2,工业以太网交换机 SCALANCE XC224-4C G,"PROFINET | Full Gigabit, Combo-Ports, 1 Gbps-SFPs and active SFPs (100 Mbps) pluggable | 24 | 4 × LC",,,,,24,4,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5224-4GS00-2TC2,工业以太网交换机 SCALANCE XC224-4C G,EtherNet/IP | 24 | 4 × LC,,,,,24,4,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5224-0BA00-2AC2,工业以太网交换机 SCALANCE XC224,24,,,,,24,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5204-2AA00-2GF2,工业以太网交换机 SCALANCE XF204-2BA19),For configuration with 2 × Bus adapter (4 ports in total) | Conformal Coating | 421) | 421),,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5204-0BA00-2GF2,工业以太网交换机 SCALANCE XF204BA,For configuration with 2 × Bus adapter | 4,,,,,4,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5204-2AA00-2YF2,工业以太网交换机 SCALANCE XF204-2BA DNA,"For configuration with 2 × Bus adapter (4 ports in total), “Y-switch” functionality | 421) | 421)",,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5204-0BA00-2YF2,工业以太网交换机 SCALANCE XF204BA DNA,"For configuration with 2 × Bus adapter, “Y-switch” functionality | 4",,,,,4,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5204-0BA00-2AF2,工业以太网交换机 SCALANCE XF204,4,,,,,4,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5204-2BC00-2AF2,工业以太网交换机 SCALANCE XF204-2,"Multimode, max. 5 km | 4 | 2 × ST/BFOC",,,,,4,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5206-1BC00-2AF2,工业以太网交换机 SCALANCE XF206-1,"Multimode, max. 5 km | 6 | 1 × ST/BFOC",,,,,6,1,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0BA00-2AF2,工业以太网交换机 SCALANCE XF208,8,,,,,8,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0HA00-2AS6,工业以太网交换机 SCALANCE XP208,"PROFINET | IP65, M12 | 8",,,,,8,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0HA00-2TS6,工业以太网交换机 SCALANCE XP208,EtherNet/IP,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5216-0HA00-2AS6,工业以太网交换机 SCALANCE XP216,PROFINET | 4 × 1 Gbps | 16,,,,,16,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5216-0HA00-2TS6,工业以太网交换机 SCALANCE XP216,EtherNet/IP,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0HA00-2ES6,工业以太网交换机 SCALANCE XP208EEC,"PROFINET | IP65, M12, Conformal Coating | 8",,,,,8,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0UA00-5ES6,工业以太网交换机 SCALANCE XP208PoE EEC,PROFINET | Power-over-Ethernet | 8,,,,,8,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5216-0HA00-2ES6,工业以太网交换机 SCALANCE XP216EEC,PROFINET | 4 × 1 Gbps | 16,,,,,16,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5216-0UA00-5ES6,工业以太网交换机 SCALANCE XP216PoE EEC,"PROFINET | Power-over-Ethernet, 4 × 1 Gbps | 16",,,,,16,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5205-3BD00-2AB2,工业以太网交换机 SCALANCE XB205-3,"PROFINET | Multimode, max. 5 km | 5 | 3 × SC",,,,,5,3,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5205-3BD00-2TB2,工业以太网交换机 SCALANCE XB205-3,EtherNet/IP | 5,,,,,5,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5205-3BB00-2AB2,工业以太网交换机 SCALANCE XB205-3,PROFINET | 5 | 3 × ST/BFOC,,,,,5,3,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5205-3BB00-2TB2,工业以太网交换机 SCALANCE XB205-3,EtherNet/IP | 5,,,,,5,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5205-3BF00-2AB2,工业以太网交换机 SCALANCE XB205-3LD,"PROFINET | Long Distance, Singlemode, max. 26 km | 5 | 3 × SC",,,,,5,3,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5205-3BF00-2TB2,工业以太网交换机 SCALANCE XB205-3LD,EtherNet/IP | 5,,,,,5,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0BA00-2AB2,工业以太网交换机 SCALANCE XB208,PROFINET | 8,,,,,8,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5208-0BA00-2TB2,工业以太网交换机 SCALANCE XB208,EtherNet/IP | 8,,,,,8,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5216-0BA00-2AB2,工业以太网交换机 SCALANCE XB216,PROFINET | 16,,,,,16,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5216-0BA00-2TB2,工业以太网交换机 SCALANCE XB216,EtherNet/IP | 16,,,,,16,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5213-3BD00-2AB2,工业以太网交换机 SCALANCE XB213-3,"PROFINET | Multimode, max. 5 km | 13 | 3 × SC",,,,,13,3,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5213-3BD00-2TB2,工业以太网交换机 SCALANCE XB213-3,EtherNet/IP | 13,,,,,13,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5213-3BB00-2AB2,工业以太网交换机 SCALANCE XB213-3,PROFINET | 13 | 3 × ST/BFOC,,,,,13,3,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5213-3BB00-2TB2,工业以太网交换机 SCALANCE XB213-3,EtherNet/IP | 13,,,,,13,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5213-3BF00-2AB2,工业以太网交换机 SCALANCE XB213-3LD,"PROFINET | Long Distance, Singlemode, max. 26 km | 13 | 3 × SC",,,,,13,3,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5213-3BF00-2TB2,工业以太网交换机 SCALANCE XB213-3LD,EtherNet/IP | 13,,,,,13,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5200-4AH00-2BA3,工业以太网交换机 SCALANCE X200-4P IRT,POF/PCF | PROFINET with IRT real-time property | 4 × SC RJ,,,,,,4,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5201-3BH00-2BA3,工业以太网交换机 SCALANCE X201-3P IRT,POF/PCF | 1 | 3 × SC RJ,,,,,1,3,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5202-2BB00-2BA3,工业以太网交换机 SCALANCE X202-2IRT,2 | 2 × ST/BFOC,,,,,2,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5202-2BH00-2BA3,工业以太网交换机 SCALANCE X202-2P IRT,POF/PCF | 2 | 2 × SC RJ,,,,,2,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5202-2JR00-2BA6,工业以太网交换机 SCALANCE X202-2P IRT PRO,"POF/PCF, IP65, Push Pull | 2 | 2 × SC RJ",,,,,2,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5201-3JR00-2BA6,工业以太网交换机 SCALANCE X201-3P IRT PRO,"POF/PCF, IP65, Push Pull | 1 | 3 × SC RJ",,,,,1,3,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5204-0BA00-2BA3,工业以太网交换机 SCALANCE X204IRT,4,,,,,4,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5204-0JA00-2BA6,工业以太网交换机 SCALANCE X204IRT PRO,"IP65, Push Pull | 4",,,,,4,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5204-0BA00-2BF2,工业以太网交换机 SCALANCE XF204IRT,4,,,,,4,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5204-2AA00-2BD2,工业以太网交换机 SCALANCE XF204-2BA IRT,For configuration with 2 × Bus adapter (4 ports in total),,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5201-3BH00-2BD2,工业以太网交换机 SCALANCE XF201-3P IRT,Delivered with 2 × Bus adapter | 1 | 3 × SC RJ,,,,,1,3,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5202-2BH00-2BD2,工业以太网交换机 SCALANCE XF202-2P IRT,Delivered with 2 × Bus adapter | 2 | 2 × SC RJ,,,,,2,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5324-0BA00-2AR3,工业以太网交换机 SCALANCE XR324WG,24 V DC | 24,,,,,24,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5324-0BA00-3AR3,工业以太网交换机 SCALANCE XR324WG,100 – 240 V AC,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5326-2QS00-3AR3,工业以太网交换机 SCALANCE XR326-2C PoE WG,"100 – 240 V AC, 24 × PoE-Ports | Combo-Ports, Full Gigabit, PoE, 2 × 10 Gbps | 26 | 216)",,,,,26,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5326-2QS00-3RR3,工业以太网交换机 SCALANCE XR326-2C PoE WG,"Combo-Ports, Full Gigabit, PoE, 2 × 10 Gbps, w/o cULus",,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5328-4FS00-2AR3,工业以太网交换机 SCALANCE XR328-4C WG21),"24 V DC Industrial Wireless LA | NC-oAmntbeon-nPeonrt –s ,P roduktübersicht 4 × 1 Gbps | 28 | 416)",,,,,28,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5328-4FS00-3AR3,工业以太网交换机 SCALANCE XR328-4C WG21),100 – 240 V AC | 28 | 416),,,,,28,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5328-4FS00-2RR3,工业以太网交换机 SCALANCE XR328-4C WG21),"24 V DC | Combo-Ports, 4 × 1 Gbps, AN-Antennen – Produktübe w/o cULus | 28 | 416)",,,,,28,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5328-4FS00-3RR3,工业以太网交换机 SCALANCE XR328-4C WG21),Industrial Wireless L 100 – 240 V AC | rsicht 28 | 416),,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5328-4SS00-2AR3,工业以太网交换机 SCALANCE XR328-4C WG21),"24 V DC | Full Gigabit, Combo-Ports | 28 | 416)",,,,,28,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5328-4SS00-3AR3,工业以太网交换机 SCALANCE XR328-4C WG21),100 – 240 V AC | 28 | 416),,,,,28,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5408-4GP00-2AM2,工业以太网交换机 SCALANCE XM408-4C,"Layer 2 | Modular, Full Gigabit | 2417)18) | 4 × ST/BFOC oder SC16)17) 16 × LC16)17)",,,,,,4,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5408-4GQ00-2AM2,工业以太网交换机 SCALANCE XM408-4C,Layer 3 integrated,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5408-8GS00-2AM2,工业以太网交换机 SCALANCE XM408-8C,Layer 2 | 24 × LC16)17),,,,,,4,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5408-8GR00-2AM2,工业以太网交换机 SCALANCE XM408-8C,Layer 3 integrated,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5416-4GS00-2AM2,工业以太网交换机 SCALANCE XM416-4C,Layer 2 | 12 × LC16)17),,,,,,2,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5416-4GR00-2AM2,工业以太网交换机 SCALANCE XM416-4C,Layer 3 integrated,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5524-8GS00-2AR2,工业以太网交换机 SCALANCE XR524-8C,"Layer 2 | 24 V DC | 1 height unit (HU), Full Gigabit | 2416) | 816)",,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5524-8GS00-3AR2,工业以太网交换机 SCALANCE XR524-8C,110 – 240 V AC,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5524-8GS00-4AR2,工业以太网交换机 SCALANCE XR524-8C,2 × 110 – 240 V AC,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5524-8GR00-2AR2,工业以太网交换机 SCALANCE XR524-8C,Layer 3 integrated | 24 V DC,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5524-8GR00-3AR2,工业以太网交换机 SCALANCE XR524-8C,110 – 240 V AC,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5524-8GR00-4AR2,工业以太网交换机 SCALANCE XR524-8C,2 × 110 – 240 V AC,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5526-8GS00-2AR2,工业以太网交换机 SCALANCE XR526-8C,"Layer 2 | 24 V DC, redundant | 1 HU, Full Gigabit 2 × 10 Gbps | 2416) | 1016)",,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5526-8GS00-3AR2,工业以太网交换机 SCALANCE XR526-8C,230 V AC,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5526-8GS00-4AR2,工业以太网交换机 SCALANCE XR526-8C,"230 V AC, redundant",,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5526-8GR00-2AR2,工业以太网交换机 SCALANCE XR526-8C,"Layer 3 integrated | 24 V DC, redundant",,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5526-8GR00-3AR2,工业以太网交换机 SCALANCE XR526-8C,230 V AC,,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5526-8GR00-4AR2,工业以太网交换机 SCALANCE XR526-8C,"230 V AC, redundant",,,,,,,,,,SIEMENS-SCALANCE-MANAGED,p2
+西门子,西门子(中国)有限公司,net_acc,6GK5102-1GS00-2AC2,工业以太网交换机 SCALANCE XCM102,"All-in-one media converter by means of SFPs, redundant power supply | 1 | 1 × SFP",,,,,1,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5005-0BA10-1AA3,工业以太网交换机 SCALANCE X005,Extended temperature range | 5,,,,,5,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5005-0BA10-1CA3,工业以太网交换机 SCALANCE X005EEC,Extended temperature range; EN 50155 | 5,,,,,5,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5005-0BA00-1AB2,工业以太网交换机 SCALANCE XB005,24 V AC/DC | 5,,,,,5,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5008-0BA10-1AB2,工业以太网交换机 SCALANCE XB008,8,,,,,8,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5004-1BD00-1AB2,工业以太网交换机 SCALANCE XB004-1,"Multimode, max. 5 km | 4 | 1 × SC",,,,,4,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5004-1BF00-1AB2,工业以太网交换机 SCALANCE XB004-1LD,"Long distance, singlemode, max. 26 km | 4 | 1 × SC",,,,,4,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5004-2BF00-1AB2,工业以太网交换机 SCALANCE XB004-2LD,"Long distance, singlemode, max. 26 km | 4 | 2 × SC",,,,,4,2,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5004-2BD00-1AB2,工业以太网交换机 SCALANCE XB004-2,"Multimode, max. 5 km | 4 | 2 × SC",,,,,4,2,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5005-0GA10-1AB2,工业以太网交换机 SCALANCE XB005G,Gigabit-capable | 5,,,,,5,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5008-0GA10-1AB2,工业以太网交换机 SCALANCE XB008G,8,,,,,8,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5004-1GL10-1AB2,工业以太网交换机 SCALANCE XB004-1G,"Multimode, max. 750 m | 4 | 1 × SC",,,,,4,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5004-1GM10-1AB2,工业以太网交换机 SCALANCE XB004-1LDG,"Long distance, singlemode, max. 10 km | 4 | 1 × SC",,,,,4,1,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5005-0BA00-1AL1,工业以太网交换机 SCALANCE SCALANCE XCB005,5,,,,,5,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5008-0BA00-1AL1,工业以太网交换机 SCALANCE SCALANCE XCB008,8,,,,,8,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5005-0SA00-1AL1,工业以太网交换机 SCALANCE SCALANCE XCB005G,Gigabit-capable | 5,,,,,5,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5008-0SA00-1AL1,工业以太网交换机 SCALANCE SCALANCE XCB008G,8,,,,,8,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5005-0BA00-1AL2,工业以太网交换机 SCALANCE SCALANCE XCM005,Extended temperature range | 5,,,,,5,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5008-0BA00-1AL2,工业以太网交换机 SCALANCE SCALANCE XCM008,8,,,,,8,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5005-0SA00-1AL2,工业以太网交换机 SCALANCE SCALANCE XCM005G,Gigabit-capable | 5,,,,,5,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5008-0SA00-1AL2,工业以太网交换机 SCALANCE SCALANCE XCM008G,8,,,,,8,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5016-0BA00-1AL1,工业以太网交换机 SCALANCE SCALANCE XCB016,16,,,,,16,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5108-2BB00-2AB2,工业以太网交换机 SCALANCE XB108-2,"Multimode, max. 5 km | 24 V AC/DC | 8 | 2 × ST/BFOC",,,,,8,2,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5108-2BD00-2AB2,工业以太网交换机 SCALANCE XB108-2,8 | 2 × SC,,,,,8,2,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5112-0BA00-2AB2,工业以太网交换机 SCALANCE XB112,12,,,,,12,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5116-0BA00-2AB2,工业以太网交换机 SCALANCE XB116,16,,,,,16,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5124-0BA00-2AB2,工业以太网交换机 SCALANCE XB124,24,,,,,24,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5106-2BB00-2AC2,工业以太网交换机 SCALANCE XC106-2,"Multimode, max. 5 km | extended temperature range, with retaining collar | 6 | 2 × ST/BFOC",,,,,6,2,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5106-2BD00-2AC2,工业以太网交换机 SCALANCE XC106-2,6 | 2 × SC,,,,,6,2,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5108-0GA00-2AC2,工业以太网交换机 SCALANCE XCM108,8 | 8 × RJ45,,,,,8,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5108-2GS00-2AC2,工业以太网交换机 SCALANCE XCM108,8 | 6 × RJ45/ 2 × SFP,,,,,8,2,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5108-0BA00-2AC2,工业以太网交换机 SCALANCE XC108,8,,,,,8,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5116-0BA00-2AC2,工业以太网交换机 SCALANCE XC116,16,,,,,16,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5124-0BA00-2AC2,工业以太网交换机 SCALANCE XC124,24,,,,,24,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5108-0PA00-2AC2,工业以太网交换机 SCALANCE XCM108PoE,"Power over Ethernet, up to 10/100 Mbps | 24 V DC/54 V DC | 8",,,,,8,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5108-0RA00-2AC2,工业以太网交换机 SCALANCE XCM108PoE,"Power over Ethernet, up to 10/100/1000 Mbps | 8",,,,,8,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5108-2RS00-2AC2,工业以太网交换机 SCALANCE XCM108PoE,"Power over Ethernet, up to 10/100/1000 Mbps | 6 | 2 × SFP",,,,,6,2,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5108-2RS00-2FC2,工业以太网交换机 SCALANCE XCH108PoE,"Conformal coating, Power over Ethernet, up to 100/1000 Mbps | 6 | 2 × SFP",,,,,6,2,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5108-2QS00-3AR3,工业以太网交换机 SCALANCE XR108-2PoE WG,Power over Ethernet | 100 ... 240 V AC | 8 | 2 × LC,,,,,8,2,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5124-0BA00-2AR3,工业以太网交换机 SCALANCE XR124WG,24 V DC | 24,,,,,24,,,,,SIEMENS-SCALANCE-UNMANAGED,p2
+西门子,西门子(中国)有限公司,switch,6GK5124-0BA00-3AR3,工业以太网交换机 SCALANCE XR124WG,100 ... 240 V AC | 24,,,,,24,,,,,SIEMENS-SCALANCE-UNMANAGED,p2

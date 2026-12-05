@@ -1,0 +1,832 @@
+=== p1
+412
+C.3 Switch Disconnector Switch DisconnectorP-
+2. Type designation 
+2.1 Ordering information 
+N H 40 - □ / □ □   □□□   □ F K  
+K means terminals is wiring 
+buckle type(only for 16A~100A)
+F means terminal protection 
+type (only for 125A~250A)
+Thermal current Ith (A)
+Design Code
+Indicating Disconnector
+Company code
+S means double-cast switch 
+Without S means double single-cast switch
+Ⅱ means miniature 
+(only for central operation 
+under 63A and side operation
+under 100A)
+W means the handle is operated outside 
+the cabinet.
+Without W means the handle is operated 
+inside the cabinet.
+3 means Three-pole, 31 means Three-pole
+contact with auxiliary contact opening and closing
+4 means Four-pole, 41 means Four-pole contact 
+with auxiliary contact opening and closing
+T means the frame is transparent 
+(only for single-cast switch under 
+630A)
+C means front and side operation
+Without C means front and central 
+operation
+1.1 Application
+      NH40 series Switch-disconnector is applicable
+      for AC 50Hz, rated voltage AC 690V and below,
+      rated current up to 3150A.
+      In the industrial enterprise power distribution 
+      equipment，it can be used to connect and disconnect 
+      the circuit and isolate the power supply frequently, 
+      especially the 125A~630A can be used as frequent 
+      connected and broken.
+1.2 Standard: IEC/EN60947-3.
+NH40 Switch Disconnector 
+1. General
+1. Datasheet
+=== p2
+413
+C.3 Switch DisconnectorSwitch Disconnector P-
+2.2 Technical data  
+Thermal current lth(A) 16 32 40 63 80 100 125 160 200 250 315 400 630
+Associated fuse rating(A) 16 32 40 63 80 100 125 160 200 250 315 400 630
+Rated insulation voltage(V)Ui 1000
+Rated current(A)
+400VAC21B 16 32 40 63 80 100 125 160 200 250 315 400 630
+400VAC22B - - - - - - 125 125 200 250 315 400 630
+400V AC23A - - - - - - 125 160 200 250 315 400 630
+690V AC21B 16 32 40 63 63 63 125 160 200 250 315 400 500
+690VAC22B - - - - - - 100 100 160 160 200 250 315
+690V AC23A - - - - - - 50 63 70 80 125 160 200
+Operation force(N) 30~50 40~60 65~100
+Thermal current lth(A) 1000 1250 1600 2000 2500 3150
+Associated fuse rating(A) 1000 1250 2×800 2×1000 2×1250
+Rated insulation voltage(V)Ui 800
+Rated current(A)
+400V AC23A 1000 1250 1600 2000 2500 3150
+690V AC21B 1000 1250 1600 2000 2500 3150
+690V AC22B 800 800 1000 1600 1600 2000
+690V AC23A 800 800 800 1000 1000 1250
+Operation force(N) 200~300
+
+=== p3
+414
+C.3 Switch Disconnector Switch DisconnectorP-
+7. 5
+27
+35
+25
+50
+30×Φ4.5
+Φ30
+41
+49
+21
+6
+250~405
+22.5
+70
+58
+16~63A Ⅱ =70
+16~100A=123
+16~63A Ⅱ =50
+16~100A=92
+27 27 27
+105
+105
+54
+55
+106.5
+B
+U
+K
+V
+installhole 4×Φ
+P P P
+R J
+A
+F1
+Switchgear panel
+Outside operated
+Z
+E
+H
+Mounting dimension of
+extended rotary handle
+50
+3×Φ4.5
+Φ30
+25
+C
+F
+s
+Direct rotary handle
+Y
+M
+Mounting dimension of externally mounted handle
+=== p4
+415
+C.3 Switch DisconnectorSwitch Disconnector P-
+Specification NH40- □  NH40- □□ /W Overall and mounting dimensions (mm)
+Current 
+125A/3
+160A/3
+125A/4
+160A/4
+200A/3
+250A/3
+200A/4
+250A/4
+315A/3
+400A/3
+630A/3
+315A/4
+400A/4
+630A/4
+A 
+140
+140
+170
+170
+180
+180
+230
+230
+230
+230
+230
+290
+290
+290
+B 
+135
+135
+135
+135
+170
+170
+170
+170
+240
+240
+260
+240
+240
+260
+C
+130
+130
+130
+130
+145
+145
+145
+145
+195
+195
+195
+195
+195
+195 
+D 
+27
+27
+27
+27
+35
+35
+35
+35
+50
+50
+50
+50
+50
+50
+E
+93
+93
+93
+93
+103
+103
+103
+103
+135
+135
+135
+135
+135
+135
+F
+105
+105
+105
+105
+135
+135
+135
+135
+160
+160
+160
+160
+160
+160
+Φ
+5.5
+5.5
+5.5
+5.5
+6.5
+6.5
+6.5
+6.5
+7
+7
+7
+7
+7
+7
+J 
+120
+120
+150
+150
+160
+160
+210
+210
+210
+210
+210
+270
+270
+270
+H
+85
+85
+85
+85
+85
+85
+85
+85
+105
+105
+105
+105
+105
+105
+K 
+65
+65
+65
+65
+90
+90
+90
+90
+140
+140
+140
+140
+140
+140
+G
+55
+55
+85
+85
+60
+60
+110
+110
+84
+84
+84
+144
+144
+144
+P 
+36
+36
+36
+36
+50
+50
+50
+50
+65
+65
+65
+65
+65
+65
+R 
+18
+20
+18
+20
+25
+25
+25
+25
+32
+35
+40
+32
+35
+40
+S
+85
+85
+85
+85
+110
+110
+110
+110
+160
+160
+160
+160
+160
+160
+U
+115
+115
+115
+115
+142
+142
+142
+142
+205
+205
+220
+205
+205
+220 
+M
+8
+8
+8
+8
+10
+10
+10
+10
+12
+12
+12
+12
+12
+12
+V
+37
+38
+31
+32
+43
+43
+43
+43
+52
+53
+52
+47
+48
+47
+Y
+24
+24
+24
+24 
+25
+25
+25
+25
+37
+37
+37
+37
+37
+37
+Z
+355~460
+355~460
+355~460
+355~460
+365~470
+365~470
+365~470
+365~470
+440~555
+440~555
+440~555
+440~555
+440~555
+440~555
+2.3.3 Overall and mounting dimensions(1000A-1600A)
+                                                                                                                                                           1000A~1600A  with direct rotary handle
+Mounting dimension of NH40 switch disconnector  
+N  
+B 
+U 
+175  
+N  
+I  
+190  
+G  
+120  
+O 
+分  
+450~660  
+J 
+A  
+120  
+Ⅰ合  
+25  
+Switchgear  panel  
+O  
+O  
+R  
+80  
+200  
+Y  M12  
+70  
+C  
+               O 
+               R 
+connection  board1250A/1600A  
+U  N  
+330  
+50  
+330  
+50  
+4×  Φ4.5  
+Φ30  
+Mounting dimension of 
+externally mounted handle  
+=== p5
+416
+C.3 Switch Disconnector Switch DisconnectorP-
+Mounting dimension of NH40 switch disconnector  
+N  
+B 
+U 
+220  
+N  
+Y  
+66  
+Y1  
+O  
+120  
+340  
+分  O  
+J 
+A  
+120  
+Ⅰ  合  
+680~795  
+L  
+R  
+82  
+25  
+Switchgear  panel  
+3150A  B ploe 
+N  pole  
+80  
+Y  
+50  
+M12  
+C  
+2000 ,  2500A  
+50  
+4×  Φ4.5  
+Φ30  
+380  
+NH40- □ NH40- □□ /W Overall and mounting dimensions (mm)Specification
+Current
+1000A/3
+1250A/3
+1600A/3
+1000A/4
+1250A/4
+1600A/4
+A
+378
+378
+378
+492
+492
+492
+B
+316
+356
+356
+316
+356
+356
+C
+240
+240
+240
+240
+240
+240
+G
+129.5
+129.5
+129.5
+252.5
+252.5
+252.5
+I
+66
+66
+66
+61
+61
+61
+J
+353
+353
+353
+468
+468
+468
+N
+22
+35
+35
+22
+35
+35
+R
+60
+70
+80
+60
+70
+80
+O
+32
+34
+40
+32
+34
+40
+U
+236
+246
+246
+236
+246
+246
+Y
+48
+48
+48
+48
+48
+48
+2.3.4 Overall and mounting dimensions(2000A-3150A)
+Operation outside the switchgear Remark: 
+C is the longest one among outside operation dimensions.
+NH40- □ NH40- □□ /W Overall and mounting dimensions (mm)Specification
+Current
+2000A/3
+2500A/3
+3150A/3
+2000A/4
+2500A/4
+3150A/4
+  A
+378
+378
+378
+492
+492
+492
+  B
+430
+430
+510
+430
+430
+510
+  C
+374
+374
+374
+374
+374
+374
+  J
+353
+353
+353
+473
+473
+473
+ L
+172.5
+172.5
+172.5
+236.5
+236.5
+236.5
+ N
+40
+40
+50
+40
+40
+50
+ O
+40
+40
+50
+40
+40
+50
+R
+80
+80
+120
+80
+80
+120
+U
+310
+310
+360
+310
+310
+360
+Y
+105
+105
+105
+105
+105
+105
+Y1
+—
+—
+210
+—
+—
+210
+Mounting dimension of NH40 inside operation and NH40 switch disconnector
+=== p6
+417
+C.3 Switch DisconnectorSwitch Disconnector P-
+Rated current PolesDisconector
+NH40 16-3150A 3:3P
+4:4P
+Frame In  Description Code Price QTY
+3P
+3P 16A NH40-16/3 393524
+3P 32A NH40-32/3 393525
+3P 40A NH40-40/3 393526
+3P 63A NH40-63/3 393527
+3P 80A NH40-80/3 393528
+3P 100A NH40-100/3 393529
+3P 125A NH40-125/3 393261
+3P 160A NH40-160/3 393262
+3P 200A NH40-200/3 393263
+3P 250A NH40-250/3 393264
+3P 315A NH40-315/3 393265
+3P 400A NH40-400/3 393266
+3P 630A NH40-630/3 393267
+3P 1000A NH40-1000/3 393268
+3P 1250A NH40-1250/3 393269
+3P 1600A NH40-1600/3 393270
+3P 2000A NH40-2000/3 393271
+3P 2500A NH40-2500/3 393272
+3P 3150A NH40-3150/3 393273
+4P
+4P 16A NH40-16/4 393530
+4P 32A NH40-32/4 393531
+4P 40A NH40-40/4 393532
+4P 63A NH40-63/4 393533
+4P 80A NH40-80/4 393534
+4P 100A NH40-100/4 393535
+4P 125A NH40-125/4 393358
+4P 160A NH40-160/4 393359
+4P 200A NH40-200/4 393360
+4P 250A NH40-250/4 393361
+4P 315A NH40-315/4 393362
+4P 400A NH40-400/4 393363
+4P 630A NH40-630/4 393364
+4P 1000A NH40-1000/4 393365
+4P 1250A NH40-1250/4 393366
+4P 1600A NH40-1600/4 393367
+4P 2000A NH40-2000/4 393368
+4P 2500A NH40-2500/4 393369
+4P 3150A NH40-3150/4 393370
+=== p7
+418
+C.3 Switch Disconnector Switch DisconnectorP-
+Disconector Handle  position
+Blank:Central handel
+ C:Side handel
+Rated current Contact type
+Blank:Single
+ S:double 
+Poles
+3:3P
+4:4P
+16-3150ANH40
+Cabinet 
+Blank:Inside Operation 
+ W:Outside Operation  
+Poles In  Description Code Price QTY
+3P
+3P 16A NH40-16/3CS                                     393540
+3P 32A NH40-32/3CS     393541
+3P 40A NH40-40/3CS 393542
+3P 63A NH40-63/3CS  393543
+3P 80A NH40-80/3CS 393544
+3P 100A NH40-100/3CS 393545
+3P 125A NH40-125/3CS 393351
+3P 160A NH40-160/3CS 393371
+3P 200A NH40-200/3CS 393372
+3P 250A NH40-250/3CS 393373
+3P 315A NH40-315/3CS 393374
+3P 400A NH40-400/3CS 393375
+3P 630A NH40-630/3CS 393376
+3P 1000A NH40-1000/3CS 393377
+3P 1250A NH40-1250/3CS 393378
+3P 1600A NH40-1600/3CS 393379
+3P 2000A NH40-2000/3CS 393380
+3P 2500A NH40-2500/3CS 393381
+3P 3150A NH40-3150/3CS 393382
+4P
+4P 16A NH40-16/4CS  393546
+4P 32A NH40-32/4CS 393547
+4P 40A NH40-40/4CS  393548
+4P 63A NH40-63/4CS 393549
+4P 80A NH40-80/4CS 393550
+4P 100A NH40-100/4CS  393551
+4P 125A NH40-125/4CS 393352
+4P 160A NH40-160/4CS 393383
+4P 200A NH40-200/4CS  393384
+4P 250A NH40-250/4CS 393353
+4P 315A NH40-315/4CS 393414
+4P 400A NH40-400/4CS 393354
+4P 630A NH40-630/4CS 393355
+4P 1000A NH40-1000/4CS 393356
+4P 1250A NH40-1250/4CS 393415
+4P 1600A NH40-1600/4CS 393357
+4P 2000A NH40-2000/4CS           393385
+4P 2500A NH40-2500/4CS 393386
+4P 3150A NH40-3150/4CS 393387
+=== p8
+419
+C.3 Switch DisconnectorSwitch Disconnector P-
+Poles In  Description Code Price QTY
+3P
+3P 16A NH40-16/3CSW 393552
+3P 32A NH40-32/3CSW 393553
+3P 40A NH40-40/3CSW 393554
+3P 63A NH40-63/3CSW 393555
+3P 80A NH40-80/3CSW 393556
+3P 100A NH40-100/3CSW 393557
+3P 125A NH40-125/3CSW 393388
+3P 160A NH40-160/3CSW 393389
+3P 200A NH40-200/3CSW 393390
+3P 250A NH40-250/3CSW 393391
+3P 315A NH40-315/3CSW 393392
+3P 400A NH40-400/3CSW 393393
+3P 630A NH40-630/3CSW 393394
+3P 1000A NH40-1000/3CSW 393395
+3P 1250A NH40-1250/3CSW 393396
+3P 1600A NH40-1600/3CSW 393397
+3P 2000A NH40-2000/3CSW 393398
+3P 2500A NH40-2500/3CSW 393399
+3P 3150A NH40-3150/3CSW 393400
+4P
+4P 16A NH40-16/4CSW 393558
+4P 32A NH40-32/4CSW 393559
+4P 40A NH40-40/4CSW 393560
+4P 63A NH40-63/4CSW 393561
+4P 80A NH40-80/4CSW 393562
+4P 100A NH40-100/4CSW 393563
+4P 125A NH40-125/4CSW 393401
+4P 160A NH40-160/4CSW 393402
+4P 200A NH40-200/4CSW 393403
+4P 250A NH40-250/4CSW 393404
+4P 315A NH40-315/4CSW 393405
+4P 400A NH40-400/4CSW 393406
+4P 630A NH40-630/4CSW 393407
+4P 1000A NH40-1000/4CSW 393408
+4P 1250A NH40-1250/4CSW 393409
+4P 1600A NH40-1600/4CSW 393410
+4P 2000A NH40-2000/4CSW 393411
+4P 2500A NH40-2500/4CSW 393412
+4P 3150A NH40-3150/4CSW 393413

@@ -1,0 +1,529 @@
+=== p1
+Managed Industrial 
+ Ethernet Switches
+SCALANCE X  
+Ordering overview – Edition 07/2022  
+siemens.com/switches
+CSM (Compact
+Switch Module)Network components (SCALANCE X)
+X-100 
+Media converter
+XF-200XC-200 / G / POE
+X-200RNA
+XB-200 XP-200/
+XP-200PoE EEC
+X-200IRT 
+PRO
+XR-100WG / 
+XR-100PoE WG
+XF-200BA
+XF-200IRT X-200P IRTX-200IRT
+XB-000X-000
+X-300 XR-300WG/
+XR-300PoE WG
+XR-300/XR-300EEC
+XR-500
+XM-400 PE-400
+LOGO! 
+CSM
+CSM 
+1277
+CSM 
+377
+Backbone LayerAggregation LayerCell Layer
+X-000 
+unmanaged
+X-100 
+unmanaged
+X-200IRT 
+managed
+X-200 
+managed
+X-300 
+managed
+X-500 
+managed
+X-400 
+managed
+XC-100XB-100
+G_IK10_XX_10255
+Industrial Ethernet  Switches for 
+networks with a future
+ 
+Switches are active network compo­
+nents that support the structuring  
+of an industrial communication net ­
+work into electrical or optical line,  
+star and ring structures. They specifi­
+cally distribute data to the defined 
+addressees thus structuring the data 
+traffic. Data throughput and network 
+performance are increased consider ­
+ably. The graded SCALANCE X portfolio 
+from Siemens has the right Switch for 
+every  demand placed on an industrial 
+communications network.
+The ordering overview „Unmanaged  
+Industrial Ethernet Switches“ can be 
+found under:  
+siemens.com/unmanaged-switches  
+The TIA Selection Tool can be found under:
+siemens.com/tst
+More information on the SIMATIC NET  
+cabling technology can be found under:
+siemens.com/fastconnect
+Article No. 6ZB5530­1AX02­0BB3 
+BR 0722 PoD 16 En 
+Produced in Germany 
+© Siemens 2022
+Subject to changes and errors. The information given in this document only  contains general 
+descriptions and/or performance features which may not  always specifically reflect those 
+described, or which may undergo modification in the course of further development of the 
+products. The requested performance features are binding only when they are expressly agreed 
+upon in the concluded contract.
+All product designations may be trademarks or product names of Siemens AG  
+or supplier companies whose use by third parties for their own purposes could violate the 
+rights of the owners.
+Published by 
+Siemens AG 
+Digital Industries 
+Process Automation 
+Östliche Rheinbrückenstr. 50 
+76187 Karlsruhe, Germany
+Security information
+Siemens provides products and solutions with industrial security functions that support the 
+secure operation of plants, systems, machines and networks.
+In order to protect plants, systems, machines and networks against cyber  threats, it is necessary 
+to implement – and continuously maintain – a holistic, state­of­the­art industrial security 
+concept. Siemens’ products and solutions constitute one element of such a concept. Customers 
+are responsible for pre venting unauthorized access to their plants, systems, machines and 
+networks. Such systems, machines and components should only be connected to an enterprise 
+network or the internet if and to the extent such a connection is necessary and only when 
+appropriate security measures (e.g. firewalls and/or network segmenta tion) are in place. For 
+additional information on industrial security measures that may be implemented, please visit
+https://www.siemens.com/industrialsecurity
+Siemens’ products and solutions undergo continuous development to make them more secure. 
+Siemens strongly recommends that product updates are  applied as soon as they are available 
+and that the latest product versions are used. Use of product versions that are no longer 
+supported, and failure to apply the latest updates may increase customer’s exposure to cyber 
+threats. To stay informed about product updates, subscribe to the Siemens Industrial  Security 
+RSS Feed under https://www.siemens.com/industrialsecurity
+Ordering overview for “Managed Industrial Ethernet Switches”
+Product Type and number of ports
+10 Gigabit Ethernet Gigabit Ethernet Fast Ethernet
+10 Gbps 10/100/1000 Mbps 1000 Mbps 100 Mbps
+Optical Electrical Optical Optical Max. 
+distance Article no.1)
+Module type Multimode Singlemode Twisted Pair Multimode Singlemode Multimode Singlemode
+Media modules for SCALANCE X-300
+MM992­2CUC 2 × RJ45 100 m 6GK5992­2GA00­8AA0
+MM992­2CUC3) 2 × RJ45 100 m 6GK5992­2GA00­8FA0
+MM992­2CU2) 2 × RJ45 100 m 6GK5992­2SA00­8AA0
+MM992­2VD5) 2 × RJ45 7) 6GK5992­2VA00­8AA0
+MM992­2M123) 2 × M12 (X­coded) 1000 m7) 6GK5992­2HA00­0AA0
+MM991­2 2 × ST/BFOC 5 km 6GK5991­2AB00­8AA0
+MM991­2LD 2 × ST/BFOC 26 km 6GK5991­2AC00­8AA0
+MM991­2FM 2 × ST/BFOC 5 km 6GK5991­2AB01­8AA0
+MM991­2 2 × SC 5 km 6GK5991­2AD00­8AA0
+MM991­2LD 2 × SC 26 km 6GK5991­2AF00­8AA0
+MM991­2LH+ 2 × SC 70 km 6GK5991­2AE00­8AA0
+MM991­2P 2 × SC RJ 50/100 m 6GK5991­2AH00­8AA0
+MM992­2 2 × SC 750 m 6GK5992­2AL00­8AA0
+MM992­23) 2 × SC 750 m 6GK5992­2AL00­8FA0
+MM992­2LD 2 × SC 10 km 6GK5992­2AM00­8AA0
+MM992­2LH 2 × SC 40 km 6GK5992­2AN00­8AA0
+MM992­2LH+ 2 × SC 70 km 6GK5992­2AP00­8AA0
+MM992­2ELH 2 × SC 120 km 6GK5992­2AQ00­8AA0
+MM992­2SFP5) 2 × LC 2 × LC 2 × LC 2 × LC 6) 6GK5992­2AS00­8AA0
+MM992­2SFP4) 2 × LC 2 × LC 2 × LC 2 × LC 6) 6GK5992­2AS00­8FA0
+Port Extender and media modules for SCALANCE XM-400
+PE408 8 × RJ45 6GK5408­0GA00­8AP2
+PE400­8SFP7) 8 × LC 8 × LC 8 × LC 8 × LC 6) 6GK5400­8AS00­8AP2
+PE408PoE 8 × RJ45 (PoE) 6GK5408­0PA00­8AP2
+STP991­18) 1 × ST/BFOC 5 km 6GK5991­1AB00­8AA0
+STP991­1LD8) 1 × ST/BFOC 26 km 6GK5991­1AC00­8AA0
+SCP992­13) 1 × SC 750 m 6GK5992­1AJ00­8AA0
+SCP992­1LD8) 1 × SC 10 km 6GK5992­1AK00­8AA0
+Media modules for SCALANCE XR-500
+MM992­4CUC 4 × RJ45 100 m 6GK5992­4GA00­8AA0
+MM992­4CU2) 4 × RJ45 100 m 6GK5992­4SA00­8AA0
+MM991­4 4 × ST/BFOC 5 km 6GK5991­4AB00­8AA0
+MM991­4LD 4 × ST/BFOC 26 km 6GK5991­4AC00­8AA0
+MM992­4 4 × SC 750 m 6GK5992­4AL00­8AA0
+MM992­4LD 4 × SC 10 km 6GK5992­4AM00­8AA0
+MM992­4SFP9) 4 × LC 4 × LC 4 × LC 4 × LC 6) 6GK5992­4AS00­8AA0
+SFP modules for SCALANCE X-200, X-300, XM-400 and XR-500
+SFP991­13) 10) 14) 1 × LC 5 km 6GK5991­1AD00­8AA0
+SFP991­1A10) 1 × LC 5 km 6GK5991­1AD00­8GA0
+SFP991­1LD3) 10) 14) 1 × LC 26 km 6GK5991­1AF00­8AA0
+SFP991­1LD A10) 1 × LC 26 km 6GK5991­1AF00­8GA0
+SFP991­1LH+10) 1 × LC 70 km 6GK5991­1AE00­8AA0
+SFP991­1ELH20010) 1 × LC 200 km 6GK5991­1AE30­8AA0
+SFP992­13) 14) 1 × LC 750 m 6GK5992­1AL00­8AA0
+SFP992­1+ 1 × LC 2 km 6GK5992­1AG00­8AA0
+SFP992­1LD3) 14) 1 × LC 10 km 6GK5992­1AM00­8AA0
+SFP992­1LD+11) 1 × LC 10 km 6GK5992­1AM30­8AA0
+SFP992­1BXMT13) 1 × LC 500 m 6GK5992­1AL00­8TA0
+SFP992­1BXMR13) 1 × LC 500 m 6GK5992­1AL00­8RA0
+SFP992­1BX10R13) 1 × LC 10 km 6GK5992­1AM00­8RA0
+SFP992­1BX10T13) 1 × LC 10 km 6GK5992­1AM00­8TA0
+SFP992­1LH 1 × LC 40 km 6GK5992­1AN00­8AA0
+SFP992­1LH+ 1 × LC 70 km 6GK5992­1AP00­8AA0
+SFP992­1ELH 1 × LC 120 km 6GK5992­1AQ00­8AA0
+SFP+­Module12)
+SFP993­1 1 × LC 300 m 6GK5993­1AT00­8AA0
+SFP993­1LD 1 × LC 10 km 6GK5993­1AU00­8AA0
+SFP993­1LH 1 × LC 40 km 6GK5993­1AV00­8AA0
+IE Cable SFP+/SFP+ 2 × LC pre­assembled  
+with 2 × SFP+ plug
+1 m 6GK5980­3CB00­0AA1
+2 m 6GK5980­3CB00­0AA2
+7 m 6GK5980­3CB00­0AA7
+Product Comments Electrical Ports Optical Ports Article no.1)
+Bus adapter for SCALANCE XF204-2BA (Process industry)
+BA 2×RJ45 HA
+Extended temperature range, Conformal Coating
+2 × RJ45 6DL1193­6AR00­0AA0
+BA 2×FC HA 2 × FastConnect 6DL1193­6AF00­0AA0
+BA 2×RJ45VD HA5) 2 × RJ45 6GK5991­2VA00­8AA2
+BA 2×LC HA 2 × LC 6DL1193­6AG00­0AA0
+BA LC/RJ45 HA 1 × RJ45 1 × LC 6DL1193­6AG20­0AA0
+BA LC/FC HA 1 × FastConnect 1 × LC 6DL1193­6AG40­0AA0
+Bus adapter for SCALANCE XF204-2BA (Discrete industry)
+BA 2×RJ45 2 × RJ45 6ES7193­6AR00­0AA0
+BA 2×FC 2 × FastConnect 6ES7193­6AF00­0AA0
+BA 2×SCRJ 2 × SCRJ 6ES7193­6AP00­0AA0
+BA SCRJ/RJ45 1 × RJ45 1 × SCRJ 6ES7193­6AP20­0AA0
+BA SCRJ/FC 1 × FastConnect 1 × SCRJ 6ES7193­6AP40­0AA0
+BA 2×LC 2 × LC 6ES7193­6AG00­0AA0
+BA LC/RJ45 1 × RJ45 1 × LC 6ES7193­6AG20­0AA0
+BA LC/FC 1 × FastConnect 1 × LC 6ES7193­6AG40­0AA0
+BA 2×M12 2 × M12 6ES7193­6AM00­0AA0
+Power Supplies for SCALANCE X
+Power Supplies
+PS9230PoE (100 – 240 V AC) for SCALANCE XM­400 6GK5923­0PS00­3AA2
+PS924PoE (24 V DC) for SCALANCE XM­400 6GK5924­0PS00­1AA2
+PSR9230PoE (100 – 240 V AC) for SCALANCE XR­300PoE WG 6GK5923­0PS00­2RA3
+PS598­1 (100 – 240 V AC) for SCALANCE XR­100, XR­300, XR­500 6GK5598­1AA00­3AA0
+Optional storage medium for SCALANCE X
+C­PLUG
+6GK1900­0AB00
+Depending on FW compatibility 6GK1900­0AB10
+Conformal Coating 6GK1900­0AQ00
+1)  Current ordering data can be found on the  
+Internet at: www.siemens.com/industrymall
+2) Without retaining collar
+3)  Versions with coated PCBs (Conformal Coating) 
+available
+4) For max. 2 × SFP modules
+5) Communication via 2­, 4­ or 8­wire­cables
+6)  Depending on the kind of cable and cable quality,  
+transmission speed varies with distance
+7) For max. 8 × SFP modules
+8) Can only be inserted in SCALANCE XM408­4C 
+9) For max. 4 × SFP modules
+10) Can only be inserted in SFP slot
+11) Can only be inserted in SFP/SFP+ slot
+12) Can only be inserted in SFP+ slot
+13) Bidirectional
+14) Delivery unit with 10 pieces available
+Conditions of sale and delivery  
+can be found at:  
+https://mall.industry.siemens.com/
+legal/ww/en/terms_of_trade_en.pdf
+© Siemens 2022
+=== p2
+Industrial Wireless LAN-Antennen – Produktübersicht
+Industrial Wireless LAN-Antennen – Produktübersicht
+siemens.de/iwlan
+Ordering overview for “Managed Industrial Ethernet Switches”
+Product Comments Electr. Ports Optical Ports Article no.1)
+Managed/Layer 2
+SCALANCE XC-200 – User-friendly all-rounders19)
+XC206­2 Multimode, max. 5 km 6
+2 × ST/BFOC 6GK5206­2BB00­2AC2
+2 × SC 6GK5206­2BD00­2AC2
+XC206­2SFP SFPs with 100 Mbps or 1 Gbps pluggable 6 2 × LC 6GK5206­2BS00­2AC2
+XC206­2SFP G
+PROFINET Full Gigabit, 1 Gbps­SFPs and active  
+SFPs (100 Mbps) pluggable 6 2 × LC
+6GK5206­2GS00­2AC2
+EtherNet/IP 6GK5206­2GS00­2TC2
+XC206­2G PoE
+24 V DC
+6 × PoE­Ports 6 2 × LC
+6GK5206­2RS00­2AC2
+54 V DC 6GK5206­2RS00­5AC2
+XC206­2SFP EEC Conformal Coating, SFPs with 100 Mbps or 1 Gbps pluggable 6 2 × LC 6GK5206­2BS00­2FC2
+XC206­2SFP G EEC Conformal Coating, Full Gigabit, 1 Gbps­SFPs and active  
+SFPs (100 Mbps) pluggable 6 2 × LC 6GK5206­2GS00­2FC2
+XC206­2G PoE EEC 54 V DC 6 × PoE­Ports 6 2 × LC 6GK5206­2RS00­5FC2
+XC208 8 6GK5208­0BA00­2AC2
+XC208G
+PROFINET
+Full Gigabit 8
+6GK5208­0GA00­2AC2
+EtherNet/IP 6GK5208­0GA00­2TC2
+XC208G PoE
+24 V DC
+6 × PoE­Ports 8
+6GK5208­0RA00­2AC2
+54 V DC 6GK5208­0RA00­5AC2
+XC208EEC Conformal Coating 8 6GK5208­0BA00­2FC2
+XC208G EEC Full Gigabit, Conformal Coating 8 6GK5208­0GA00­2FC2
+XC216 16 6GK5216­0BA00­2AC2
+XC216EEC Conformal Coating 16 6GK5216­0BA00­2FC2
+XC216­4C 1 Gbps­SFPs and active SFPs (100 Mbps) pluggable 16 4 × LC 6GK5216­4BS00­2AC2
+XC216­4C G
+PROFINET Full Gigabit, Combo­Ports, 1 Gbps­SFPs and active SFPs 
+(100 Mbps) pluggable
+16 4 × LC 6GK5216­4GS00­2AC2
+EtherNet/IP 16 4 × LC 6GK5216­4GS00­2TC2
+XC216­3G PoE 
+24 V DC
+14 × PoE­Ports
+16 4 × LC 6GK5216­3RS00­2AC2
+54 V DC 16 4 × LC 6GK5216­3RS00­5AC2
+XC216­4C G EEC Conformal Coating, Full Gigabit, Combo­Ports,  
+1 Gbps­SFPs and active SFPs (100 Mbps) pluggable
+16 4 × LC 6GK5216­4GS00­2FC2
+XC224­4C G EEC 24 4 × LC 6GK5224­4GS00­2FC2
+XC224­4C G 
+PROFINET Full Gigabit, Combo­Ports, 1 Gbps­SFPs and active SFPs 
+(100 Mbps) pluggable
+24 4 × LC 6GK5224­4GS00­2AC2
+EtherNet/IP 24 4 × LC 6GK5224­4GS00­2TC2
+XC224 24 6GK5224­0BA00­2AC2
+SCALANCE XF-200 – Powerful and flat
+XF204­2BA19) For configuration with 2 × Bus adapter 
+(4 ports in total)
+Conformal Coating
+421) 421) 6GK5204­2AA00­2GF2
+XF204BA For configuration with 2 × Bus adapter 4 6GK5204­0BA00­2GF2
+XF204­2BA DNA For configuration with 2 × Bus adapter 
+(4 ports in total), “Y­switch” functionality 421) 421) 6GK5204­2AA00­2YF2
+XF204BA DNA For configuration with 2 × Bus adapter, 
+“Y­switch” functionality 4 6GK5204­0BA00­2YF2
+XF204 4 6GK5204­0BA00­2AF2
+XF204­2 Multimode, max. 5 km 4 2 × ST/BFOC 6GK5204­2BC00­2AF2
+XF206­1 Multimode, max. 5 km 6 1 × ST/BFOC 6GK5206­1BC00­2AF2
+XF208 8 6GK5208­0BA00­2AF2
+SCALANCE XP-200 – For use outside of control cabinets19)
+XP208
+PROFINET
+IP65, M12
+8
+6GK5208­0HA00­2AS6
+EtherNet/IP 6GK5208­0HA00­2TS6
+XP216
+PROFINET
+4 × 1 Gbps 16
+6GK5216­0HA00­2AS6
+EtherNet/IP 6GK5216­0HA00­2TS6
+XP208EEC PROFINET
+IP65, M12, 
+Conformal Coating
+8 6GK5208­0HA00­2ES6
+XP208PoE EEC PROFINET Power­over­Ethernet 8 6GK5208­0UA00­5ES6
+XP216EEC PROFINET 4 × 1 Gbps 16 6GK5216­0HA00­2ES6
+XP216PoE EEC PROFINET Power­over­Ethernet, 
+4 × 1 Gbps 16 6GK5216­0UA00­5ES6
+SCALANCE XB-200 – More functions in less space19)
+XB205­3
+PROFINET
+Multimode, max. 5 km
+5
+3 × SC
+6GK5205­3BD00­2AB2
+EtherNet/IP 5 6GK5205­3BD00­2TB2
+XB205­3
+PROFINET 5
+3 × ST/BFOC
+6GK5205­3BB00­2AB2
+EtherNet/IP 5 6GK5205­3BB00­2TB2
+XB205­3LD
+PROFINET
+Long Distance, Singlemode, max. 26 km
+5
+3 × SC
+6GK5205­3BF00­2AB2
+EtherNet/IP 5 6GK5205­3BF00­2TB2
+XB208
+PROFINET 8 6GK5208­0BA00­2AB2
+EtherNet/IP 8 6GK5208­0BA00­2TB2
+XB216
+PROFINET 16 6GK5216­0BA00­2AB2
+EtherNet/IP 16 6GK5216­0BA00­2TB2
+XB213­3
+PROFINET
+Multimode, max. 5 km
+13
+3 × SC
+6GK5213­3BD00­2AB2
+EtherNet/IP 13 6GK5213­3BD00­2TB2
+XB213­3
+PROFINET 13
+3 × ST/BFOC
+6GK5213­3BB00­2AB2
+EtherNet/IP 13 6GK5213­3BB00­2TB2
+XB213­3LD
+PROFINET
+Long Distance, Singlemode, max. 26 km
+13
+3 × SC
+6GK5213­3BF00­2AB2
+EtherNet/IP 13 6GK5213­3BF00­2TB2
+SCALANCE X-200IRT – Operating in hard real-time
+X200­4P IRT POF/PCF
+PROFINET with  
+IRT real­time property
+4 × SC RJ 6GK5200­4AH00­2BA3
+X201­3P IRT POF/PCF 1 3 × SC RJ 6GK5201­3BH00­2BA3
+X202­2IRT 2 2 × ST/BFOC 6GK5202­2BB00­2BA3
+X202­2P IRT POF/PCF 2 2 × SC RJ 6GK5202­2BH00­2BA3
+X202­2P IRT PRO POF/PCF, IP65, Push Pull 2 2 × SC RJ 6GK5202­2JR00­2BA6
+X201­3P IRT PRO POF/PCF, IP65, Push Pull 1 3 × SC RJ 6GK5201­3JR00­2BA6
+X204IRT 4 6GK5204­0BA00­2BA3
+X204IRT PRO IP65, Push Pull 4 6GK5204­0JA00­2BA6
+XF204IRT 4 6GK5204­0BA00­2BF2
+XF204­2BA IRT For configuration with 2 × Bus adapter 
+(4 ports in total) 6GK5204­2AA00­2BD2
+XF201­3P IRT Delivered with 2 × Bus adapter 1 3 × SC RJ 6GK5201­3BH00­2BD2
+XF202­2P IRT Delivered with 2 × Bus adapter 2 2 × SC RJ 6GK5202­2BH00­2BD2
+SCALANCE XR-300WG – 19” Work Group Switch20) with low installation depth
+XR324WG
+24 V DC
+24
+6GK5324­0BA00­2AR3
+100 – 240 V AC 6GK5324­0BA00­3AR3
+XR326­2C PoE WG 100 – 240 V AC, 24 × PoE­Ports
+Combo­Ports,  
+Full Gigabit, PoE, 
+2 × 10 Gbps
+26 216)
+6GK5326­2QS00­3AR3
+Combo­Ports,  
+Full Gigabit, PoE,  
+2 × 10 Gbps,  
+w/o cULus
+6GK5326­2QS00­3RR3
+XR328­4C WG21)
+24 V DC Combo­Ports,  
+4 × 1 Gbps
+28 416) 6GK5328­4FS00­2AR3
+100 – 240 V AC 28 416) 6GK5328­4FS00­3AR3
+24 V DC Combo­Ports,  
+4 × 1 Gbps,  
+w/o cULus
+28 416) 6GK5328­4FS00­2RR3
+100 – 240 V AC 28 416) 6GK5328­4FS00­3RR3
+24 V DC Full Gigabit,  
+Combo­Ports
+28 416) 6GK5328­4SS00­2AR3
+100 – 240 V AC 28 416) 6GK5328­4SS00­3AR3
+SCALANCE XR-300 – Flexible and modular in 19” design
+XR324­12M TS 24 V DC, railway approval
+Fully modular,  
+Full Gigabit
+2415) 2415) 6GK5324­0GG10­1CR218)
+XR324­12M
+24 V DC
+2415) 2415)
+6GK5324­0GG10­1AR218)
+110 – 240 V AC 6GK5324­0GG10­3AR218)
+XR324­4M PoE
+24 V DC, Power­over­Ethernet
+Partly modular,  
+Full Gigabit
+2415) 815)
+6GK5324­4QG10­1AR218)
+110 – 240 V AC, Power­over­Ethernet 6GK5324­4QG10­3AR218)
+XR324­4M PoE TS 24 V DC, Power­over­Ethernet,  
+railway approval 2415) 815) 6GK5324­4QG10­1CR218)
+SCALANCE XR-300EEC – Modular for harsh environments
+XR324­4M EEC
+1 × 24 V DC Partly modular,  
+Full Gigabit,  
+extended  
+temperature  
+range
+2415) 815)
+6GK5324­4GG10­1ER218)
+2 × 24 V DC 6GK5324­4GG10­2ER218)
+1 × 100 – 240 AC / 60 – 250 V DC 6GK5324­4GG10­3ER218)
+2 × 100 – 240 AC / 60 – 250 V DC 6GK5324­4GG10­4ER218)
+SCALANCE X-400 – Powerful plant networking20)
+KEY­PLUG XM­400 For SCALANCE XM­400, enables Layer 3 functions 6GK5904­0PA00
+XM408­4C
+Layer 2
+Modular,  
+Full Gigabit 2417)18)
+4 × ST/BFOC  
+oder SC16)17)
+16 × LC16)17)
+6GK5408­4GP00­2AM2
+Layer 3 integrated 6GK5408­4GQ00­2AM2
+XM408­8C
+Layer 2
+24 × LC16)17)
+6GK5408­8GS00­2AM2
+Layer 3 integrated 6GK5408­8GR00­2AM2
+XM416­4C
+Layer 2
+12 × LC16)17)
+6GK5416­4GS00­2AM2
+Layer 3 integrated 6GK5416­4GR00­2AM2
+SCALANCE X-500 – Structuring highly performant plant networks and connecting corporate IT19)
+KEY­PLUG X­500 For SCALANCE X­500, enables Layer 3 functions 6GK5905­0PA00
+XR524­8C
+Layer 2
+24 V DC
+1 height unit (HU),  
+Full Gigabit 2416) 816)
+6GK5524­8GS00­2AR2
+XR524­8C 110 – 240 V AC 6GK5524­8GS00­3AR2
+XR524­8C 2 × 110 – 240 V AC 6GK5524­8GS00­4AR2
+XR524­8C
+Layer 3 integrated
+24 V DC 6GK5524­8GR00­2AR2
+XR524­8C 110 – 240 V AC 6GK5524­8GR00­3AR2
+XR524­8C 2 × 110 – 240 V AC 6GK5524­8GR00­4AR2
+XR526­8C
+Layer 2
+24 V DC, redundant
+1 HU,  
+Full Gigabit 
+2 × 10 Gbps
+2416) 1016)
+6GK5526­8GS00­2AR2
+XR526­8C 230 V AC 6GK5526­8GS00­3AR2
+XR526­8C 230 V AC, redundant 6GK5526­8GS00­4AR2
+XR526­8C
+Layer 3 integrated
+24 V DC, redundant 6GK5526­8GR00­2AR2
+XR526­8C 230 V AC 6GK5526­8GR00­3AR2
+XR526­8C 230 V AC, redundant 6GK5526­8GR00­4AR2
+XR528­6M Layer 2 2 HU, Fully modular,  
+Full Gigabit,  
+4 × 10 Gbps
+2415) 2815)
+6GK5528­0AA00­2AR218)
+XR528­6M Layer 3 integrated 6GK5528­0AR00­2AR218)
+XR552­12M Layer 2 3 HU, Fully modular,  
+Full Gigabit,  
+4 × 10 Gbps
+4815) 5215)
+6GK5552­0AA00­2AR218)
+XR552­12M Layer 3 integrated 6GK5552­0AR00­2AR218)
+1)  Current ordering data can be found on the Internet at:  
+www.siemens.com/industrymall 
+Conditions of sale and delivery can be found at: 
+https://mall.industry.siemens.com/legal/ww/en/ 
+terms_of_trade_en.pdf
+15) Dependent on the media module used
+16) Dependent on the  comboport used
+17) Dependent on the port extender used
+18)  Cable outlet at front; variants with cable outlet at rear are also available
+19) Alternate use of PROFINET or EtherNet/IP diagnostics
+20) Dependent on the bus adapter used
+21) 1 Gbps­SFPs and active SFPs (100 Mbps) pluggable

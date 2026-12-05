@@ -1,0 +1,200 @@
+=== p1
+Product overview
+for SIMATIC HMI Unified Comfort
+Panels
+=== p2
+Page 1 from 4
+Product overview for SIMATIC HMI Unified Comfort Panels
+© Siemens 2012 - 2026 Export date 12/5/2026
+SIMATIC HMI Unified Comfort Panels
+Hardware for the future of visualization
+The new generation of high-end HMI devices that range in size from 7 to 22 inches is part of the SIMATIC Unified system. Compared to the predecessor devices, the new 
+generation offers numerous improvements with regard to performance, openness and ease of use.
+Thanks to the capacitive glass front with multitouch technology, the Unified Comfort Panels are as easy to operate as a smartphone or tablet. Vibrant colors and high 
+contrasts improve the readability of the display and the user friendliness.
+The visualization on the devices is based on SIMATIC WinCC Unified, the new visualization system in the TIA Portal. It offers users many new possibilities and 
+functionalities across all device sizes.
+The option to extend the functionality of the devices through apps is generally new in the SIMATIC HMI product portfolio. Up to now, HMI Panels were used exclusively for 
+visualization software. Thanks to the integration of Siemens Industrial Edge, users can now run other programs at the same time in addition to the standard device 
+functionality. This makes for quick and easy implementation of project-specific requirements.
+https://www.siemens.com/unified-comfort-panels
+Highlights
+Size doesn’t matter
+• All six sizes of the Unified Comfort Panels offer the same number of hardware interfaces as well as the same functionality. All you have to do is choose the panel size.
+Easy to use thanks to multi -touch
+• Smartphone operation is the benchmark: Thanks to multi-touch technology, controlling the Unified Comfort Panels is as simple as it is elegant, offering maximum 
+convenience with high contrast and the best readability.
+Remote access via web client
+• The maintenance-free web client enables flexible remote access to the visualization, independent of local operation at the device. Access is via the web browser 
+without additional software.
+Siemens Industrial Edge -enabled
+• The new SIMATIC HMI Unified Comfort Panels are Edge-enabled. This opens up completely new possibilities, such as functional expansion through apps, and the 
+processing and analysis of data directly at the machine.
+Security Integrated
+• The proprietary operating system – based on SIMATIC Industrial OS – enables maximum security. Unneeded interfaces and system apps can be disabled or 
+uninstalled. Despite openness and expandability, the panels are more secure than ever before.
+=== p3
+Product overview for SIMATIC HMI Unified Comfort Panels
+Page 2 from 4© Siemens 2012 - 2026 Export date 12/5/2026
+: Safety-related component
+* By clicking on the article number, you will be taken to the product in the TIA Selection Tool cloud.
+SIMATIC HMI Unified Comfort Panels
+Article number
+Compare technical specifications online
+SIMATIC HMI Unified Comfort Panels Compare technical specifications online
+6AV2128-3GB06-0AX1SIMATIC HMI MTP700 Unified Comfort
+6AV2128-3GB36-0AX1SIMATIC HMI MTP700 Unified Comfort Neutr
+6AV2128-3KB06-0AX1SIMATIC HMI MTP1000 Unified Comfort
+6AV2128-3KB36-0AX1SIMATIC HMI MTP1000 Unified Comfort Neut
+6AV2128-3MB06-0AX1SIMATIC HMI MTP1200 Unified Comfort
+6AV2128-3MB36-0AX1SIMATIC HMI MTP1200 Unified Comfort Neut
+6AV2128-3QB06-0AX1SIMATIC HMI MTP1500 Unified Comfort
+6AV2128-3QB36-0AX1SIMATIC HMI MTP1500 Unified Comfort Neut
+6AV2128-3UB06-0AX1SIMATIC HMI MTP1900 Unified Comfort
+6AV2128-3UB36-0AX1SIMATIC HMI MTP1900 Unified Comfort Neut
+6AV2128-3XB06-0AX1SIMATIC HMI MTP2200 Unified Comfort
+6AV2128-3XB36-0AX1SIMATIC HMI MTP2200 Unified Comfort Neut
+SIPLUS Compare technical specifications online
+6AG1128-3GB06-4AX1SIPLUS HMI MTP700 Unified Comfort
+6AG1128-3KB06-4AX1SIPLUS HMI MTP1000 Unified Comfort
+6AG1128-3MB06-4AX1SIPLUS HMI MTP1200 Unified Comfort
+SIMATIC HMI Unified Comfort Panels Hygienic Compare technical specifications online
+6AV2128-3GB40-0AX0SIMATIC HMI MTP700 Hygienic
+6AV2128-3GB70-0AX0SIMATIC HMI MTP700 Hygienic Neutral
+6AV2128-3KB40-0AX0SIMATIC HMI MTP1000 Hygienic
+6AV2128-3KB70-0AX0SIMATIC HMI MTP1000 Hygienic Neutral
+6AV2128-3MB40-0AX0SIMATIC HMI MTP1200 Hygienic
+6AV2128-3MB70-0AX0SIMATIC HMI MTP1200 Hygienic Neutral
+6AV2128-3QB40-0AX0SIMATIC HMI MTP1500 Hygienic
+6AV2128-3QB70-0AX0SIMATIC HMI MTP1500 Hygienic Neutral
+6AV2128-3UB40-0AX0SIMATIC HMI MTP1900 Hygienic
+6AV2128-3UB70-0AX0SIMATIC HMI MTP1900 Hygienic Neutral
+6AV2128-3XB40-0AX0SIMATIC HMI MTP2200 Hygienic
+6AV2128-3XB70-0AX0SIMATIC HMI MTP2200 Hygienic Neutral
+SIPLUS Compare technical specifications online
+6AG1128-3GB06-4AX1SIPLUS HMI MTP700 Unified Comfort
+6AG1128-3KB06-4AX1SIPLUS HMI MTP1000 Unified Comfort
+6AG1128-3MB06-4AX1SIPLUS HMI MTP1200 Unified Comfort
+SIMATIC HMI Unified Comfort Panels PRO Compare technical specifications online
+SIMATIC HMI Unified Comfort Panel PRO for support arm
+(not extendable, flange at top)
+Compare technical specifications online
+6AV2128-3MB27-0AX0SIMATIC HMI MTP1200 Unified Comfort PRO
+6AV2128-3MB57-0AX0SIMATIC HMI MTP1200 Unified Comfort PRO
+6AV2128-3QB27-0AX0SIMATIC HMI MTP1500 Unified Comfort PRO
+6AV2128-3QB57-0AX0SIMATIC HMI MTP1500 Unified Comfort PRO
+6AV2128-3UB27-0AX0SIMATIC HMI MTP1900 Unified Comfort PRO
+6AV2128-3UB57-0AX0SIMATIC HMI MTP1900 Unified Comfort PRO
+6AV2128-3XB27-0AX0SIMATIC HMI MTP2200 Unified Comfort PRO
+6AV2128-3XB57-0AX0SIMATIC HMI MTP2200 Unified Comfort PRO
+SIMATIC HMI Unified Comfort Panel PRO for support arm
+(extendable, round tube)
+Compare technical specifications online
+6AV2128-3MB27-0BX0SIMATIC HMI MTP1200 Unified Comfort PRO
+6AV2128-3MB57-0BX0SIMATIC HMI MTP1200 Unified Comfort PRO
+6AV2128-3QB27-0BX0SIMATIC HMI MTP1500 Unified Comfort PRO
+6AV2128-3QB57-0BX0SIMATIC HMI MTP1500 Unified Comfort PRO
+6AV2128-3UB27-0BX0SIMATIC HMI MTP1900 Unified Comfort PRO
+6AV2128-3UB57-0BX0SIMATIC HMI MTP1900 Unified Comfort PRO
+6AV2128-3XB27-0BX0SIMATIC HMI MTP2200 Unified Comfort PRO
+=== p4
+Product overview for SIMATIC HMI Unified Comfort Panels
+Page 3 from 4© Siemens 2012 - 2026 Export date 12/5/2026
+: Safety-related component
+* By clicking on the article number, you will be taken to the product in the TIA Selection Tool cloud.
+SIMATIC HMI Unified Comfort Panels
+Article number
+Compare technical specifications online
+6AV2128-3XB57-0BX0SIMATIC HMI MTP2200 Unified Comfort PRO
+SIMATIC HMI Unified Comfort Panel PRO for pedestal
+(extendable, flange at bottom)
+Compare technical specifications online
+6AV2128-3MB27-1BX0SIMATIC HMI MTP1200 Unified Comfort PRO
+6AV2128-3MB57-1BX0SIMATIC HMI MTP1200 Unified Comfort PRO
+6AV2128-3QB27-1BX0SIMATIC HMI MTP1500 Unified Comfort PRO
+6AV2128-3QB57-1BX0SIMATIC HMI MTP1500 Unified Comfort PRO
+6AV2128-3UB27-1BX0SIMATIC HMI MTP1900 Unified Comfort PRO
+6AV2128-3UB57-1BX0SIMATIC HMI MTP1900 Unified Comfort PRO
+6AV2128-3XB27-1BX0SIMATIC HMI MTP2200 Unified Comfort PRO
+6AV2128-3XB57-1BX0SIMATIC HMI MTP2200 Unified Comfort PRO
+SIMATIC HMI Unified Comfort Panels
+Article number
+Compare technical specifications online
+6AV2128-3GB06-0AX1SIMATIC HMI MTP700 Unified Comfort
+6AV2128-3GB36-0AX1SIMATIC HMI MTP700 Unified Comfort Neutr
+6AV2128-3KB06-0AX1SIMATIC HMI MTP1000 Unified Comfort
+6AV2128-3KB36-0AX1SIMATIC HMI MTP1000 Unified Comfort Neut
+6AV2128-3MB06-0AX1SIMATIC HMI MTP1200 Unified Comfort
+6AV2128-3MB36-0AX1SIMATIC HMI MTP1200 Unified Comfort Neut
+6AV2128-3QB06-0AX1SIMATIC HMI MTP1500 Unified Comfort
+6AV2128-3QB36-0AX1SIMATIC HMI MTP1500 Unified Comfort Neut
+6AV2128-3UB06-0AX1SIMATIC HMI MTP1900 Unified Comfort
+6AV2128-3UB36-0AX1SIMATIC HMI MTP1900 Unified Comfort Neut
+6AV2128-3XB06-0AX1SIMATIC HMI MTP2200 Unified Comfort
+6AV2128-3XB36-0AX1SIMATIC HMI MTP2200 Unified Comfort Neut
+SIPLUS Compare technical specifications online
+SIMATIC HMI Unified Comfort Panels Hygienic
+Article number
+Compare technical specifications online
+6AV2128-3GB40-0AX0SIMATIC HMI MTP700 Hygienic
+6AV2128-3GB70-0AX0SIMATIC HMI MTP700 Hygienic Neutral
+6AV2128-3KB40-0AX0SIMATIC HMI MTP1000 Hygienic
+6AV2128-3KB70-0AX0SIMATIC HMI MTP1000 Hygienic Neutral
+6AV2128-3MB40-0AX0SIMATIC HMI MTP1200 Hygienic
+6AV2128-3MB70-0AX0SIMATIC HMI MTP1200 Hygienic Neutral
+6AV2128-3QB40-0AX0SIMATIC HMI MTP1500 Hygienic
+6AV2128-3QB70-0AX0SIMATIC HMI MTP1500 Hygienic Neutral
+6AV2128-3UB40-0AX0SIMATIC HMI MTP1900 Hygienic
+6AV2128-3UB70-0AX0SIMATIC HMI MTP1900 Hygienic Neutral
+6AV2128-3XB40-0AX0SIMATIC HMI MTP2200 Hygienic
+6AV2128-3XB70-0AX0SIMATIC HMI MTP2200 Hygienic Neutral
+SIPLUS Compare technical specifications online
+=== p5
+Product overview for SIMATIC HMI Unified Comfort Panels
+Page 4 from 4© Siemens 2012 - 2026 Export date 12/5/2026
+: Safety-related component
+* By clicking on the article number, you will be taken to the product in the TIA Selection Tool cloud.
+SIMATIC HMI Unified Comfort Panels PRO
+Article number
+Compare technical specifications online
+SIMATIC HMI Unified Comfort Panel PRO for support arm
+(not extendable, flange at top)
+Compare technical specifications online
+SIMATIC HMI Unified Comfort Panel PRO for support arm
+(extendable, round tube)
+Compare technical specifications online
+SIMATIC HMI Unified Comfort Panel PRO for pedestal
+(extendable, flange at bottom)
+Compare technical specifications online
+=== p6
+© Siemens 2012 - 2026
+For U.S. only:
+Siemens Industry Inc.
+100 Technology Drive
+Alpharetta, GA 30005
+United States
+Published by
+Siemens AG
+Digital Industries
+Factory Automation
+P.O. box 4848
+90026 Nuremberg
+Germany
+The TIA SELECTION TOOL and all its editions are made
+available to you at no charge. We therefore do not assume
+any warranty, in particular for the accuracy, correctness,
+completeness, availability or usability of this tool. Our
+liability for damages resulting from using the examples,
+help notes, programs, configuration and performance
+data, etc. described in this TIA SELECTION TOOL and all its
+editions regardless of the legal background is excluded
+unless required by law, e.g. in cases of willful misconduct,
+gross negligence, personal injury or death, failure to
+achieve guaranteed characteristics or fraudulent
+concealment of a defect or in case of breach of
+fundamental contractual obligations. Distribution or
+reproduction of this TIA SELECTION TOOL and all its
+editions or excerpts from it is prohibited unless expressly
+permitted by Siemens. The latest firmware and hardware
+versions are configured in the TIA Selection Tool.
+Subject to change

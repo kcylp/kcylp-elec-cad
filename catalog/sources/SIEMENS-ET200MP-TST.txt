@@ -1,0 +1,362 @@
+=== p1
+Product overview
+for SIMATIC ET 200MP
+=== p2
+Page 1 from 7
+Product overview for SIMATIC ET 200MP
+© Siemens 2012 - 2026 Export date 12/5/2026
+SIMATIC ET 200MP
+The modular IO system for SIMATIC S7 -1500
+SIMATIC ET 200MP is a modular and scalable distributed I/O system with high channel density and low parts variance.
+SIMATIC ET 200 MP is approved for degree of protection IP20 and designed for installation in a control cabinet. It is used both as central I/O for the Advanced Controller 
+S7-1500 as well as in distributed systems.
+https://www.siemens.com/et200mp
+Highlights
+Easy cabling and tool -free setup make for quick and simple station setup
+• Tool-free cabling with push-in terminal.
+• Shielding terminal for analog signals.
+• Tool-free setup of the station.
+• Low parts variance of the modules.
+Technology modules offer hardware -level signal pre -processing for:
+• Applications with artificial intelligence.
+• Fast counting.
+• Measurement and position detection for different encoders.
+• Energy management.
+• Weighing and dosing tasks.
+• Hydrogen applications.
+Fail-safe modules can be plugged or retrofitted to reduce engineering work or hardware
+• One control system, one engineering, one communication for standard and fail-safe automation.
+• SIL 3 with Safety DI / DQ modules.
+• SIL 2 with Standard AQ / DQ via safe group shutdown.
+Integrated diagnostics ensures quick error localization
+• Uniform display at the module.
+• 1:1 assignment LED to channel.
+• Quick troubleshooting using the display of the S7-1500.
+Robust against external interferences
+• Consistent shielding concept with direct shielding of the analog signals at the module.
+• Separation of signal cables and 24 V DC supply cables.
+High flexibility through covering various functions
+• Digital and analog inputs/outputs.
+• CPUs with full S7-1500 functionality.
+• Motor starters for drives.
+S2 redundancy
+=== p3
+Page 2 from 7
+Product overview for SIMATIC ET 200MP
+© Siemens 2012 - 2026 Export date 12/5/2026
+• SIMATIC ET 200 MP modules can be used in redundant systems such as the high-availability SIMATIC S7-1500R/H ring system, for example, in tunnel applications.
+MultiFieldbus
+• Thanks to the MultiFieldbus function, the SIMATIC ET 200MP can be used in applications in which only Modbus TCP or EtherNet/IP was used previously.
+=== p4
+Product overview for SIMATIC ET 200MP
+Page 3 from 7© Siemens 2012 - 2026 Export date 12/5/2026
+: Safety-related component
+* By clicking on the article number, you will be taken to the product in the TIA Selection Tool cloud.
+Interface modules
+Article number
+Compare technical specifications online
+6ES7155-5AA00-0AA0ET 200MP, IM 155 -5 PN BA (35mm)
+6ES7155-5AA01-0AB0ET 200MP, IM 155 -5 PN ST (35mm)
+6ES7155-5AA00-0AC0ET 200MP, IM 155 -5 PN HF (35mm)
+6ES7155-5MU00-0CN0ET 200MP, IM 155 -5 MF HF (35mm)
+6ES7155-5BA00-0AB0ET 200MP, IM 155 -5 DP ST (35mm)
+SIPLUS Compare technical specifications online
+6AG1155-5AA00-2AC0SIPLUS ET 200MP IM155- 5 PN HF
+6AG1155-5BA00-2AB0SIPLUS ET 200MP IM155- 5 DP ST
+6AG2155-5AA00-1AC0SIPLUS ET 200MP IM 155-5 PN HF T1 RAIL
+6AG2155-5AA01-4AB0SIPLUS ET 200MP IM155- 5 PN ST TX RAIL
+6AG1155-5AA01-7AB0SIPLUS ET 200MP IM 155-5 PN ST
+6AG1155-5MU00-7CN0SIPLUS ET 200MP IM155- 5 MF HF
+Digital modules
+Article number
+Compare technical specifications online
+Digital input Compare technical specifications online
+6ES7521-1BH10-0AA0S7-1500/ ET 200MP, DI 16x24VDC BA (25mm)
+6ES7521-1BH50-0AA0S7-1500/ ET 200MP, DI 16x24VDC SRC BA (35
+6ES7521-7BH00-0AB0S7-1500/ ET 200MP, DI 16x24VDC HS (35mm)
+6ES7521-1BH00-0AB0S7-1500/ ET 200MP, DI 16x24VDC HF (35mm)
+6ES7521-7TH00-0AB0S7-1500/ ET 200MP, DI 16xNAMUR HF (35mm)
+6ES7521-1FH00-0AA0S7-1500/ ET 200MP, DI 16x230VAC BA (35mm)
+6ES7521-7EH00-0AB0S7-1500/ ET 200MP, DI 16 x 24...125V UC H
+6ES7521-1BL10-0AA0S7-1500/ ET 200MP, DI 32x24VDC BA (25mm)
+6ES7521-1BL00-0AB0S7-1500/ ET 200MP, DI 32x24VDC HF (35mm)
+6ES7521-1BP00-0AA0S7-1500/ ET 200MP, DI 64x24VDC SNK/SRC BA
+6ES7526-1BH00-0AB0ET 200MP, F-DI 16X24VDC
+6AG1526-1BH00-2AB0SIPLUS S7-1500 F-DI 16x24VDC
+6AG2526-1BH00-1AB0SIPLUS S7-1500 F-DI 16x24VDC T1 RAIL
+6AG1521-1BH00-7AB0SIPLUS S7-1500 DI 16X24VDC HF
+6AG1521-1BH50-7AA0SIPLUS S7-1500 DI 16X24VDC SRC BA
+6AG1521-1BL00-7AB0SIPLUS S7-1500 DI 32X24VDC HF
+6AG1521-1FH00-7AA0SIPLUS S7-1500 DI 16X230VAC BA
+6AG1521-7EH00-7AB0SIPLUS S7-1500 DI 48VUC/125 VDC HF
+6AG2521-1BH00-4AB0SIPLUS S7-1500 DI 16x24VDC HF TX RAIL
+6AG2521-7EH00-4AB0SIPLUS S7-1500 DI 16x110VDC HF TX RAIL
+Digital output Compare technical specifications online
+6ES7522-1BF00-0AB0S7-1500/ ET 200MP, DQ 8x24VDC/2A HF (35mm
+6ES7522-5BF00-0AB0S7-1500/ ET 200MP, DQ 8x24VDC/5A HS (35mm
+6ES7522-5FF00-0AB0S7-1500/ ET 200MP, DQ 8x230VAC/2A ST (Tri
+6ES7522-5HF00-0AB0S7-1500/ ET 200MP, DQ 8x230VAC/5A ST (Rel
+6ES7522-1BH10-0AA0S7-1500/ ET 200MP, DQ 16x24VDC/0.5A BA (2
+6ES7522-1BH01-0AB0S7-1500/ ET 200MP, DQ 16x24V DC/0.5A HF (
+6ES7522-5FH00-0AB0S7-1500/ ET 200MP, DQ 16x230VAC/1A ST (Tr
+6ES7522-5HH00-0AB0S7-1500/ ET 200MP, DQ 16x230VAC/2A ST (Re
+6ES7522-5EH00-0AB0S7-1500/ ET 200MP, DQ 16x24...48VUC/125VD
+6ES7522-1BL10-0AA0S7-1500/ ET 200MP, DQ 32x24VDC/0.5A BA (2
+6ES7522-1BL01-0AB0S7-1500/ ET 200MP, DQ 32x24VDC/0.5A HF (3
+6ES7522-1BP00-0AA0S7-1500/ ET 200MP, DQ 64x24VDC/0.3A BA (3
+6ES7522-1BP50-0AA0S7-1500/ ET 200MP, DQ 64x24VDC/0.3A SNK B
+6ES7526-2BF00-0AB0ET 200MP, F-DQ 8x24VDC 2A PPM
+6AG1522-5HF00-2AB0SIPLUS S7-1500 DQ 8X230VAC/5A ST (RELAY)
+=== p5
+Product overview for SIMATIC ET 200MP
+Page 4 from 7© Siemens 2012 - 2026 Export date 12/5/2026
+: Safety-related component
+* By clicking on the article number, you will be taken to the product in the TIA Selection Tool cloud.
+Digital modules
+Article number
+Compare technical specifications online
+6AG1526-2BF00-2AB0SIPLUS S7-1500 F-DQ 8x24VDC/2A
+6AG2522-5HF00-1AB0SIPLUS S7-1500 DQ 8x230VAC ST 5A T1 RAIL
+6AG2526-2BF00-1AB0SIPLUS S7-1500 F-DQ 8x24VDC 2A T1 RAIL
+6AG1522-1BF00-7AB0SIPLUS S7-1500 DQ 8X24VDC/2A HF
+6AG1522-1BH01-7AB0SIPLUS S7-1500 DQ 16X24VDC/0.5A HF
+6AG1522-1BL01-7AB0SIPLUS S7-1500 DQ 32X24VDC/0.5A HF
+6AG1522-5EH00-7AB0SIPLUS S7-1500 DQ 16x48VUC/125VDC ST
+6AG1522-5FF00-7AB0SIPLUS S7-1500 DQ 8X230VAC/2A ST (TRIAC)
+6AG1522-5FH00-7AB0SIPLUS S7-1500 16DQ 230VAC 1A ST TRIAC
+6AG1522-5HH00-7AB0SIPLUS S7-1500 16DQ 230VAC 2A RLY
+6AG2522-1BH01-4AB0SIPLUS S7-1500 DQ 16x24VDC HF TX RAIL
+6AG2522-5EH00-4AB0SIPLUS S7-1500 DQ 16x110VDC ST TX RAIL
+Digital inputs/outputs Compare technical specifications online
+6ES7523-1BL00-0AA0S7-1500/ ET 200MP, DI 16x24VDC / DQ 16x24
+6ES7523-1BP50-0AA0S7-1500/ ET 200MP, DI 32x24VDC / DQ 32x24
+Analog modules
+Article number
+Compare technical specifications online
+Analog input Compare technical specifications online
+6ES7531-7QD00-0AB0S7-1500/ ET 200MP, AI 4xU/I/RTD/TC ST (25
+6ES7531-7QF00-0AB0S7-1500/ ET 200MP, AI 8xU/I/R/RTD BA (35m
+6ES7531-7KF00-0AB0S7-1500/ ET 200MP, AI 8xU/I/RTD/TC ST (35
+6ES7531-7NF10-0AB0S7-1500/ ET 200MP, AI 8xU/I HS (35mm)
+6ES7531-7PF00-0AB0S7-1500/ ET 200MP, AI 8 X U/R/RTD/TC HF (
+6ES7531-7NF00-0AB0S7-1500/ ET 200MP, AI 8xU/I HF (35mm)
+6ES7531-7TF00-0AB0S7-1500/ ET 200MP, AI 8xHART HF (35mm)
+6ES7531-7LH00-0AB0S7-1500/ ET 200MP, AI 16xU BA (35mm)
+6ES7531-7MH00-0AB0S7-1500/ ET 200MP, AI 16xI BA (35mm)
+6ES7531-7LK00-0AB0S7-1500/ ET 200MP, AI 24xCVM HF (25mm)
+6ES7536-1MF00-0AB0ET 200MP, F-AI 8xI 0(4)..20mA
+6AG1531-7PF00-4AB0SIPLUS S7-1500 AI 8XU/R/RTD/TC HF
+6AG1531-7KF00-7AB0SIPLUS S7-1500 AI 8XU/I/RTD/TC ST
+6AG1531-7LH00-7AB0SIPLUS S7-1500 AI 16xU BA
+6AG1531-7MH00-7AB0SIPLUS S7-1500 AI 16xI BA
+6AG1531-7NF00-7AB0SIPLUS S7-1500 AI 8XU/I HF
+6AG1531-7NF10-7AB0SIPLUS S7-1500 AI 8XU/I HS
+6AG2531-7KF00-4AB0SIPLUS S7-1500 AI 8xU/ I/RTD/TC TX RAIL
+6AG2531-7NF10-4AB0SIPLUS S7-1500 AI 8xU/ I HS TX RAIL
+Analog output Compare technical specifications online
+6ES7532-5NB00-0AB0S7-1500/ ET 200MP, AQ 2xU/I ST (25mm)
+6ES7532-5HD00-0AB0S7-1500/ ET 200MP, AQ 4xU/I ST (35mm)
+6ES7532-5ND00-0AB0S7-1500, AQ 4xU/I HF
+6ES7532-5HF00-0AB0S7-1500/ ET 200MP, AQ 8xU/I HS (35mm)
+6ES7532-8TF00-0AB0S7-1500/ ET 200MP, AQ 8xHART HF (35mm)
+6AG1532-5HD00-7AB0SIPLUS S7-1500 AQ 4XU/I ST
+6AG1532-5HF00-7AB0SIPLUS S7-1500 AQ 8XU/I HS
+6AG2532-5HD00-4AB0SIPLUS S7-1500 AQ 4xU/I ST TX RAIL
+Analog inputs/outputs Compare technical specifications online
+6ES7534-7QE00-0AB0S7-1500/ ET 200MP, AI 4x U/I/RTD/TC / AQ
+=== p6
+Product overview for SIMATIC ET 200MP
+Page 5 from 7© Siemens 2012 - 2026 Export date 12/5/2026
+: Safety-related component
+* By clicking on the article number, you will be taken to the product in the TIA Selection Tool cloud.
+Communication modules
+Article number
+Compare technical specifications online
+6ES7540-1AD01-0AA0S7-1500, CM PTP RS232 BA
+6ES7540-1AB01-0AA0S7-1500, CM PTP RS422/485 BA
+6ES7541-1AD01-0AB0S7-1500, CM PTP RS232 HF
+6ES7541-1AB01-0AB0S7-1500, CM PTP RS422/485 HF
+6ES7547-1JF00-0AB0S7-1500, CM 8xIO-Link
+SIPLUS Compare technical specifications online
+6AG1540-1AB00-7AA0SIPLUS S7-1500 CM PTP RS422/485 BA
+6AG1540-1AD00-7AA0SIPLUS S7-1500 CM PTP RS232 BA
+6AG1541-1AB00-7AB0SIPLUS S7-1500 CM PTP RS422/485 HF
+6AG1541-1AD00-7AB0SIPLUS S7-1500 CM PTP RS232 HF
+6AG2541-1AB00-4AB0SIPLUS S7-1500 CM PTP RS422/485 TX RAIL
+6AG2541-1AD00-4AB0SIPLUS S7-1500 CM PtP RS232 HF TX RAIL
+6AG1540-1AB01-7AA0SIPLUS S7-1500 CM PTP RS422/485 BA
+6AG1540-1AD01-7AA0SIPLUS S7-1500 CM PTP RS232 BA
+6AG2541-1AB01-4AB0SIPLUS S7-1500 CM PTP RS422/485 RAIL
+6AG2541-1AD01-4AB0SIPLUS S7-1500 CM PTP RS232 HF RAIL
+Technology modules
+Article number
+Compare technical specifications online
+Counting Compare technical specifications online
+6ES7521-1BH00-0AB0S7-1500/ ET 200MP, DI 16x24VDC HF (35mm)
+6ES7521-7BH00-0AB0S7-1500/ ET 200MP, DI 16x24VDC HS (35mm)
+6ES7521-1BL00-0AB0S7-1500/ ET 200MP, DI 32x24VDC HF (35mm)
+6ES7521-7TH00-0AB0S7-1500/ ET 200MP, DI 16xNAMUR HF (35mm)
+6ES7551-1AB01-0AB0S7-1500, TM PosInput 2
+6ES7552-1AA01-0AB0S7-1500, TM Timer DIDQ 24x24V
+6ES7550-1AA01-0AB0S7-1500, TM Count 2x24V
+6AG1521-1BH00-7AB0SIPLUS S7-1500 DI 16X24VDC HF
+6AG1521-1BL00-7AB0SIPLUS S7-1500 DI 32X24VDC HF
+6AG1550-1AA01-7AB0SIPLUS S7-1500 TM COUNT 2X24V
+6AG1551-1AB01-7AB0SIPLUS S7-1500 TM POSINPUT 2
+6AG2521-1BH00-4AB0SIPLUS S7-1500 DI 16x24VDC HF TX RAIL
+Power control / Pulse width modulation Compare technical specifications online
+6ES7522-1BF00-0AB0S7-1500/ ET 200MP, DQ 8x24VDC/2A HF (35mm
+6ES7552-1AA01-0AB0S7-1500, TM Timer DIDQ 24x24V
+6AG1522-1BF00-7AB0SIPLUS S7-1500 DQ 8X24VDC/2A HF
+Weighing Compare technical specifications online
+7MH4980-1AA01SIWAREX WP521 ST Waegebaugruppe
+7MH4980-2AA01SIWAREX WP522 ST Waegebaugruppe
+Position detection Compare technical specifications online
+6ES7551-1AB01-0AB0S7-1500, TM PosInput 2
+6ES7550-1AA01-0AB0S7-1500, TM Count 2x24V
+6AG1550-1AA01-7AB0SIPLUS S7-1500 TM COUNT 2X24V
+6AG1551-1AB01-7AB0SIPLUS S7-1500 TM POSINPUT 2
+Stepper motor control Compare technical specifications online
+6ES7553-1AA01-0AB0S7-1500, TM PTO4
+6ES7558-1AA00-0AB0S7-1500, TM MFP
+Oversampling Compare technical specifications online
+6ES7531-7NF10-0AB0S7-1500/ ET 200MP, AI 8xU/I HS (35mm)
+6ES7532-5HF00-0AB0S7-1500/ ET 200MP, AQ 8xU/I HS (35mm)
+6ES7552-1AA01-0AB0S7-1500, TM Timer DIDQ 24x24V
+6AG1531-7NF10-7AB0SIPLUS S7-1500 AI 8XU/I HS
+=== p7
+Product overview for SIMATIC ET 200MP
+Page 6 from 7© Siemens 2012 - 2026 Export date 12/5/2026
+: Safety-related component
+* By clicking on the article number, you will be taken to the product in the TIA Selection Tool cloud.
+Technology modules
+Article number
+Compare technical specifications online
+6AG1532-5HF00-7AB0SIPLUS S7-1500 AQ 8XU/I HS
+6AG2531-7NF10-4AB0SIPLUS S7-1500 AI 8xU/ I HS TX RAIL
+Cam controller Compare technical specifications online
+6ES7552-1AA01-0AB0S7-1500, TM Timer DIDQ 24x24V
+6AG2552-1AA00-4AB0SIPLUS S7-1500 TM TIMER DIDQ 16x24V RAIL
+Time-based IO Compare technical specifications online
+6ES7552-1AA01-0AB0S7-1500, TM Timer DIDQ 24x24V
+6AG2552-1AA00-4AB0SIPLUS S7-1500 TM TIMER DIDQ 16x24V RAIL
+Programmable high-speed module Compare technical specifications online
+6ES7554-1AA00-0AB0S7-1500, TM FAST
+Applications with artificial intelligence Compare technical specifications online
+6ES7556-1AA00-0AB0S7-1500, TM NPU
+System power supplies
+Article number
+Compare technical specifications online
+6ES7505-0KA00-0AB0S7-1500, PS 25W 24V DC
+6ES7505-0KA01-0AB0S7-1500, PS 25W 24V DC
+6ES7505-0RA00-0AB0S7-1500, PS 60W 24/48/60V DC
+6ES7505-0RB00-0AB0S7-1500, PS 60W 24/48/60V DC HF
+6ES7507-0RA00-0AB0S7-1500, PS 60W 120/230 V AC/DC
+SIPLUS Compare technical specifications online
+6AG1505-0RA00-7AB0SIPLUS S7-1500 PS 60W 24/48/60V DC
+6AG1507-0RA00-7AB0SIPLUS S7-1500 PS 60W 120 /230V AC/DC
+6AG1505-0KA00-7AB0SIPLUS S7-1500 PS 25W 24V DC
+6AG1505-0KA01-7AB0SIPLUS S7-1500 PS 1505 25W 24VDC
+Load current supplies
+Article number
+Compare technical specifications online
+6EP1332-4BA00SIMATIC PM 1507/1AC/24VDC/3A
+6EP1332-4BA00-8AA0SIMATIC PM 1507/1AC/24VDC/3A/EX
+6EP1333-4BA00SIMATIC PM 1507/1AC/24VDC/8A
+6EP1333-4BA00-8AA0SIMATIC PM 1507/1AC/24VDC/8A/EX
+SIPLUS Compare technical specifications online
+6AG1332-4BA00-7AA0SIPLUS S7-1500 PM 1507 24V/3A
+6AG1333-4BA00-7AA0SIPLUS S7-1500 PM 1507 24V/8A
+ 
+Slot protector
+Article number
+Compare technical specifications online
+6ES7590-0CA00-0AA0S7-1500/ ET 200MP, slot cover active back
+ 
+=== p8
+Product overview for SIMATIC ET 200MP
+Page 7 from 7© Siemens 2012 - 2026 Export date 12/5/2026
+: Safety-related component
+* By clicking on the article number, you will be taken to the product in the TIA Selection Tool cloud.
+Accessories
+Article number
+Compare technical specifications online
+Front connector Compare technical specifications online
+6ES7592-1AM00-0XB0S7-1500/ ET 200MP, front connector screw-
+6ES7592-1BM00-0XB0S7-1500/ ET 200MP, front connector push-i
+6ES7592-1BM00-0XA0S7-1500/ ET 200MP, front connector push-i
+Front door Compare technical specifications online
+6ES7528-0AA00-7AA0S7-1500/ ET 200MP, Front door I/O (35mm),
+6ES7528-0AA00-0AA0S7-1500/ ET 200MP, Front door I/O (25mm),
+6ES7528-0AA70-7AA0ET 200MP, Front door IM BA/ST (35mm), 5
+Labeling sheets Compare technical specifications online
+6ES7592-2AX00-0AA0S7-1500/ ET 200MP, labeling sheets (35mm,
+6ES7592-1AX00-0AA0S7-1500/ ET 200MP, labeling sheets (25mm,
+6ES7592-2CX00-0AA0S7-1500/ ET 200MP, labeling sheets (35mm,
+Miscellaneous Compare technical specifications online
+6ES7590-5AA00-0AA0S7-1500/ ET 200MP, grounding screw for mo
+6ES7590-0AA00-0AA0S7-1500/ ET 200MP, U- connector, 5 pcs.
+6ES7590-5CA10-0XA0S7-1500/ ET 200MP, complete I/O infeed an
+6ES7590-5CA00-0AA0S7-1500/ ET 200MP, complete I/O infeed an
+6ES7590-8AA00-0AA0Connector Plug for Power Supply (PS/PM)
+6ES7590-5BA00-0AA0S7-1500/ ET 200MP, shield terminal I/O, 1
+6ES7592-3AA00-0AA0S7-1500/ ET 200MP, potential bridges (35m
+6ES7972-0AA02-0XA0Repeater RS485 f. PROFIBUS /MPI
+6ES7972-0AB01-0XA0Diagnostic repeater f. PROFIBUS-DP,
+6ES7592-6EF00-1AA0ET 200MP, 5 E-coding Elements Type F
+6ES7554-1AA00-5AA0S7-1500, TM FAST Debug Connector
+6AG1592-6EF00-2AA0SIPLUS S7-1500 E-CODING ELEMENTS TYPE F
+6AG1972-0AB01-4XA0SIPLUS Diagnose-Repeater fuer Profibus
+6AG1590-0AA00-7AA0SIPLUS S7-1500 U-Verbinder
+6AG1972-0AA02-7XA0SIPLUS DP RS485 -Repeater
+Accessories M8, M12 Compare technical specifications online
+3RK1901-1KA00AS-INTERFACE, BLANK PLUG
+3RK1902-4HB15-5AA0M12 PROFIBUS SOCKET ANGLED
+3RK1902-4HB50-5AA0M12 PROFIBUS SOCKET ANGLED
+3RK1902-4HC01-5AA0M12 PROFIBUS SOCKET ANGLED
+3RK1902-4PB15-3AA0M12 - M12 CABLE 1.5M 3 POLE
+6ES7194-6KA00-0XA0ET200, Y Cable
+6GT2891-4MH50Conn. Cable IO- Link, 2 X M12-4pin, 5m
+6GT2891-4MN10Conn. Cable IO- Link, 2 X M12-4pin, 10m
+6XV1801-2CControl Cable 5 core cable sold by meter
+6XV1801-2CE50Control Connecting Cable M12/M12, 0,5m
+6XV1801-2CH10Control Connecting Cable M12/M12, 1,0m
+6XV1801-2CH15Control Connecting Cable M12/M12, 1,5m
+6XV1801-2CH20Control Connecting Cable M12/M12, 2,0m
+6XV1801-2CH30Control Connecting Cable M12/M12, 3,0m
+6XV1801-2CH50Control Connecting Cable M12/M12, 5,0m
+6XV1801-2CN10Control Connecting Cable M12/M12, 10,0m
+6XV1801-2CN15Control Connecting Cable M12/M12, 15,0m
+6GK1908-0DC10-6AA0Control M12 Cable Connector PRO
+=== p9
+© Siemens 2012 - 2026
+For U.S. only:
+Siemens Industry Inc.
+100 Technology Drive
+Alpharetta, GA 30005
+United States
+Published by
+Siemens AG
+Digital Industries
+Factory Automation
+P.O. box 4848
+90026 Nuremberg
+Germany
+The TIA SELECTION TOOL and all its editions are made
+available to you at no charge. We therefore do not assume
+any warranty, in particular for the accuracy, correctness,
+completeness, availability or usability of this tool. Our
+liability for damages resulting from using the examples,
+help notes, programs, configuration and performance
+data, etc. described in this TIA SELECTION TOOL and all its
+editions regardless of the legal background is excluded
+unless required by law, e.g. in cases of willful misconduct,
+gross negligence, personal injury or death, failure to
+achieve guaranteed characteristics or fraudulent
+concealment of a defect or in case of breach of
+fundamental contractual obligations. Distribution or
+reproduction of this TIA SELECTION TOOL and all its
+editions or excerpts from it is prohibited unless expressly
+permitted by Siemens. The latest firmware and hardware
+versions are configured in the TIA Selection Tool.
+Subject to change
