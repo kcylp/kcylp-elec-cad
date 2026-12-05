@@ -2,8 +2,8 @@
 name: kcylp-elec-cad
 display_name: 开诚电气施工图（kcylp）
 display_name_en: kcylp Electrical Construction Drawings
-description: "把技术方案 / 技术协议 / 配置清单转成可直接施工的电气与自控施工图：低压配电系统图、PLC 配置图、控制原理图（直接启动/星三角/变频/软起/正反转/双速/电动阀/双电源切换）、端子排图、柜内布置图、主要设备材料表（Excel）与设计说明，输出 DXF（可另存 DWG/PDF）。内置正泰/德力西/西门子/汇川/三菱/明纬等 2300+ 条已核验型号库，型号逐个可溯源，禁止编造型号；支持按参考图纸风格出图，风格与参考图不一致即为不合格。适用于「根据技术方案画电气图」「画配电柜系统图」「出材料表」「按这张参考图的风格画」等请求。"
-description_zh: "把技术方案 / 技术协议 / 配置清单转成可直接施工的电气与自控施工图：低压配电系统图、PLC 配置图、控制原理图（直接启动/星三角/变频/软起/正反转/双速/电动阀/双电源切换）、端子排图、柜内布置图、主要设备材料表（Excel）与设计说明，输出 DXF（可另存 DWG/PDF）。内置正泰/德力西/西门子/汇川/三菱/明纬等 2300+ 条已核验型号库，型号逐个可溯源，禁止编造型号；支持按参考图纸风格出图，风格与参考图不一致即为不合格。适用于「根据技术方案画电气图」「画配电柜系统图」「出材料表」「按这张参考图的风格画」等请求。"
+description: "把技术方案 / 技术协议 / 配置清单转成可直接施工的电气与自控施工图：低压配电系统图、PLC 配置图、控制原理图（直接启动/星三角/变频/软起/正反转/双速/电动阀/双电源切换）、端子排图、柜内布置图、主要设备材料表（Excel）与设计说明，输出 DXF（可另存 DWG/PDF）。内置正泰/德力西/西门子/汇川/三菱/明纬等 14 个系列、30863 个可订货型号（其中 2331 条逐条核对），型号逐个可溯源，禁止编造型号；支持按参考图纸风格出图，风格与参考图不一致即为不合格。适用于「根据技术方案画电气图」「画配电柜系统图」「出材料表」「按这张参考图的风格画」等请求。"
+description_zh: "把技术方案 / 技术协议 / 配置清单转成可直接施工的电气与自控施工图：低压配电系统图、PLC 配置图、控制原理图（直接启动/星三角/变频/软起/正反转/双速/电动阀/双电源切换）、端子排图、柜内布置图、主要设备材料表（Excel）与设计说明，输出 DXF（可另存 DWG/PDF）。内置正泰/德力西/西门子/汇川/三菱/明纬等 14 个系列、30863 个可订货型号（其中 2331 条逐条核对），型号逐个可溯源，禁止编造型号；支持按参考图纸风格出图，风格与参考图不一致即为不合格。适用于「根据技术方案画电气图」「画配电柜系统图」「出材料表」「按这张参考图的风格画」等请求。"
 description_en: "Turn technical proposals, technical agreements and configuration lists into construction-ready electrical drawings: LV distribution single-line diagram, PLC configuration, motor control schematics (DOL/star-delta/VFD/soft starter), terminal diagrams, cabinet layout, bill of materials (Excel) and design notes. Outputs DXF (DWG/PDF via AutoCAD). Verified part-number catalog with per-item sourcing; fabricating model numbers is forbidden. Can follow a reference drawing's style exactly."
 examples_zh:
   - "根据这份技术方案画一套低压配电柜施工图，出材料表"
