@@ -112,8 +112,8 @@ def test_template():
 @case
 def test_build_example():
     from kcylp.build import build
-    src = os.path.join(ROOT, "examples", "_t", "design.xlsx")
-    ok(os.path.isfile(src), "缺少示例工作簿 examples/_t/design.xlsx")
+    src = os.path.join(ROOT, "examples", "basic", "design.xlsx")
+    ok(os.path.isfile(src), "缺少示例工作簿 examples/basic/design.xlsx")
     with tempfile.TemporaryDirectory() as d:
         r = build(src, d, "gb-default", make_preview=False)
         eq(r["error"], 0, "示例出图应 0 错误")
@@ -197,7 +197,7 @@ def test_frame_fit():
     style = "guqiao-dayuan"
     if not os.path.isdir(os.path.join(ROOT, "styles", style)):
         return  # 没装参考风格就不测这一项
-    src = os.path.join(ROOT, "examples", "_t", "design.xlsx")
+    src = os.path.join(ROOT, "examples", "basic", "design.xlsx")
     with tempfile.TemporaryDirectory() as d:
         r = build(src, d, style, make_preview=False)
         eq(r["error"], 0, "参考风格出图应 0 错误")

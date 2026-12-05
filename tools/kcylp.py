@@ -173,7 +173,13 @@ def doctor(full=False, refresh_fonts=False):
         td = tempfile.mkdtemp(prefix="kcylp_doctor_")
         try:
             from kcylp.build import build
-            r = build(os.path.join(ROOT, "examples", "_t", "design.xlsx"), td, "gb-default", True)
+            ex = None
+            for name in ("basic", "ats-switch", "all-types", "motor-types"):
+                cand = os.path.join(ROOT, "examples", name, "design.xlsx")
+                if os.path.isfile(cand):
+                    ex = cand
+                    break
+            r = build(ex, td, "gb-default", True)
             good = r.get("ok", True) and not r.get("error")
             ok = ok and good
             line("OK" if good else "FAIL", f"示例出图：{r.get('pages')} 张，错误 {r.get('error')}，警告 {r.get('warn')}")

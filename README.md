@@ -199,7 +199,7 @@ powershell -ExecutionPolicy Bypass -File tools/to_dwg.ps1 -Src 输出目录\01_�
 | `tools/` | 命令行、样本抓取、型号抽取、风格学习、DWG 转换、打包 |
 | `references/` | 方案解析、选型计算、图纸规范、型号库维护、防爆煤安、错误清单 |
 | `tests/` | 回归自测（12 项，全册 0 错误 0 警告门禁） |
-| `examples/` | 回归示例工作簿（综合示例、四种启动方式、全类型、双电源切换） |
+| `examples/` | 回归示例工作簿：`basic` 综合示例、`motor-types` 四种启动方式、`all-types` 全类型、`ats-switch` 双电源切换 |
 | `docs/` | 本说明与配图 |
 
 > 发布包不含厂家样本 PDF 原件（约 250MB）。每份样本的官方 URL、抓取日期、sha256 登记在 `catalog/sources.csv`，文本摘录在 `catalog/sources/*.txt`，需要时可重新下载核对。`python tools/pack.py --with-pdf` 可打带原件的完整包。
